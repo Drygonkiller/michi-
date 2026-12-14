@@ -1,0 +1,13 @@
+{
+  "indexes": [
+    {"collectionGroup":"content_manifests","queryScope":"COLLECTION","fields":[{"fieldPath":"isPublished","order":"ASCENDING"},{"fieldPath":"exam","order":"ASCENDING"}]},
+    {"collectionGroup":"question_reports","queryScope":"COLLECTION","fields":[{"fieldPath":"status","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"}]},
+    {"collectionGroup":"entries","queryScope":"COLLECTION","fields":[{"fieldPath":"score","order":"DESCENDING"},{"fieldPath":"updatedAt","order":"ASCENDING"}]}
+  ],
+  "fieldOverrides": [
+    {"collectionGroup":"notes","fieldPath":"payload.text","indexes":[]},
+    {"collectionGroup":"content_drafts","fieldPath":"explanation","indexes":[]},
+    {"collectionGroup":"entries","fieldPath":"uid","indexes":[{"order":"ASCENDING","queryScope":"COLLECTION_GROUP"}]},
+    {"collectionGroup":"devices","fieldPath":"topics","indexes":[{"arrayConfig":"CONTAINS","queryScope":"COLLECTION_GROUP"}]}
+  ]
+}

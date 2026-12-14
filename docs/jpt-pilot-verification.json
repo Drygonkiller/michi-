@@ -1,0 +1,82 @@
+{
+  "project": "michi-japan-prep-20261013",
+  "stage": "pilot",
+  "counts": [
+    {
+      "level": "N1",
+      "questions": 0,
+      "imageAudio": 0,
+      "normal": 0
+    },
+    {
+      "level": "N2",
+      "questions": 0,
+      "imageAudio": 0,
+      "normal": 0
+    },
+    {
+      "level": "N3",
+      "questions": 0,
+      "imageAudio": 0,
+      "normal": 0
+    },
+    {
+      "level": "N4",
+      "questions": 11,
+      "imageAudio": 2,
+      "normal": 9
+    },
+    {
+      "level": "N5",
+      "questions": 11,
+      "imageAudio": 2,
+      "normal": 9
+    }
+  ],
+  "questions": 22,
+  "mediaFiles": 8,
+  "mediaBytes": 213867,
+  "mediaBaseUrl": "https://michi-jpt-media-20261013.web.app",
+  "revision": "michi-original-20261214-v2",
+  "verifiedAt": "2026-12-14T08:45:28.884Z",
+  "verifiedQuestionIds": [
+    "michi-jpt-n4-001",
+    "michi-jpt-n4-002",
+    "michi-jpt-n4-003",
+    "michi-jpt-n4-004",
+    "michi-jpt-n4-005",
+    "michi-jpt-n4-006",
+    "michi-jpt-n4-007",
+    "michi-jpt-n4-008",
+    "michi-jpt-n4-009",
+    "michi-jpt-n4-010",
+    "michi-jpt-n4-011",
+    "michi-jpt-n5-001",
+    "michi-jpt-n5-002",
+    "michi-jpt-n5-003",
+    "michi-jpt-n5-004",
+    "michi-jpt-n5-005",
+    "michi-jpt-n5-006",
+    "michi-jpt-n5-007",
+    "michi-jpt-n5-008",
+    "michi-jpt-n5-009",
+    "michi-jpt-n5-010",
+    "michi-jpt-n5-011"
+  ],
+  "remoteActiveQuestions": 22,
+  "levelDocuments": 5,
+  "questionTypes": {
+    "N1": {},
+    "N2": {},
+    "N3": {},
+    "N4": {
+      "normal": 9,
+      "imageAudio": 2
+    },
+    "N5": {
+      "normal": 9,
+      "imageAudio": 2
+    }
+  },
+  "mediaHashReadback": "passed"
+}

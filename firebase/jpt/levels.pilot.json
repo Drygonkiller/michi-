@@ -1,0 +1,47 @@
+[
+  {
+    "level": "N1",
+    "title": "JPT N1",
+    "order": 1,
+    "marksPerQuestion": 0,
+    "questionCount": 0,
+    "isComingSoon": true,
+    "isActive": true
+  },
+  {
+    "level": "N2",
+    "title": "JPT N2",
+    "order": 2,
+    "marksPerQuestion": 0,
+    "questionCount": 0,
+    "isComingSoon": true,
+    "isActive": true
+  },
+  {
+    "level": "N3",
+    "title": "JPT N3",
+    "order": 3,
+    "marksPerQuestion": 0,
+    "questionCount": 0,
+    "isComingSoon": true,
+    "isActive": true
+  },
+  {
+    "level": "N4",
+    "title": "JPT N4",
+    "order": 4,
+    "marksPerQuestion": 3,
+    "questionCount": 11,
+    "isComingSoon": false,
+    "isActive": true
+  },
+  {
+    "level": "N5",
+    "title": "JPT N5",
+    "order": 5,
+    "marksPerQuestion": 2,
+    "questionCount": 11,
+    "isComingSoon": false,
+    "isActive": true
+  }
+]

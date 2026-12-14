@@ -1,0 +1,2349 @@
+{
+  "schemaVersion": 1,
+  "contentLanguage": "en",
+  "lessons": [
+    {
+      "id": "n5-particles",
+      "title": "Small particles, clear meaning",
+      "exam": "jlpt",
+      "level": "N5",
+      "fieldId": "",
+      "category": "Grammar",
+      "subtitle": "は · を · に · で — connect the pieces of a sentence",
+      "minutes": 6,
+      "body": "は introduces a topic: 私は… means 'As for me…'. を marks the direct object of many action verbs, as in パンを食べます. に can mark an exact time or a destination, while で marks the place where an action happens.\n\nFormation: topic + は + object + を + verb. For location, compare 図書館に行きます (go to the library) with 図書館で勉強します (study at the library). Common mistake: using を after the place where you study. Learn a verb together with the particle pattern it needs.",
+      "examples": [
+        {
+          "japanese": "私はお茶を飲みます。",
+          "translation": "I drink tea."
+        },
+        {
+          "japanese": "七時に家を出ます。",
+          "translation": "I leave home at seven."
+        },
+        {
+          "japanese": "公園で友達と話します。",
+          "translation": "I talk with a friend in the park."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n5-003",
+        "jlpt-n5-005"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "small particles, clear meaning",
+        "grammar",
+        "n5",
+        "は introduces a topic: 私は… means 'as for me…'. を marks the direct object of many action verbs, as in パンを食べます. に can mark an exact time or a destination, while で marks the place where an action happens.\n\nformation: topic + は + object + を + verb. for location, compare 図書館に行きます (go to the library) with 図書館で勉強します (study at the library). common mistake: using を after the place where you study. learn a verb together with the particle pattern it needs."
+      ]
+    },
+    {
+      "id": "n5-past",
+      "title": "Yesterday and today",
+      "exam": "jlpt",
+      "level": "N5",
+      "fieldId": "",
+      "category": "Grammar",
+      "subtitle": "Use ます and ました to place an action in time",
+      "minutes": 5,
+      "body": "For polite verbs, ます is non-past: it can describe a habit or a future action. ました is past affirmative; ませんでした is past negative. Time expressions help you select the form: きのう means yesterday, 毎日 every day, and あした tomorrow.\n\nCompare 昨日行きました with 明日行きます. Japanese does not change the verb according to whether the subject is I, she, or they. Avoid treating ます as only present tense; with 明日 it can express the future.",
+      "examples": [
+        {
+          "japanese": "きのう、図書館へ行きました。",
+          "translation": "I went to the library yesterday."
+        },
+        {
+          "japanese": "あした、友達に会います。",
+          "translation": "I will meet a friend tomorrow."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n5-004",
+        "jlpt-n5-012"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "yesterday and today",
+        "grammar",
+        "n5",
+        "for polite verbs, ます is non-past: it can describe a habit or a future action. ました is past affirmative; ませんでした is past negative. time expressions help you select the form: きのう means yesterday, 毎日 every day, and あした tomorrow.\n\ncompare 昨日行きました with 明日行きます. japanese does not change the verb according to whether the subject is i, she, or they. avoid treating ます as only present tense; with 明日 it can express the future."
+      ]
+    },
+    {
+      "id": "n5-words",
+      "title": "Words around you",
+      "exam": "jlpt",
+      "level": "N5",
+      "fieldId": "",
+      "category": "Vocabulary",
+      "subtitle": "Water, cats, mornings, and a first introduction",
+      "minutes": 5,
+      "body": "Learn a small word with a useful phrase rather than in isolation. 水 (みず) is water; 猫 (ねこ) is a cat; 朝 (あさ) is morning and 夜 (よる) is night. For school life, 学校 is がっこう, 先生 is せんせい, and 学生 is がくせい.\n\nNotice the small っ in がっこう: it marks a short closure before the next consonant. Also distinguish つめたい for a cold object from さむい for cold weather or the feeling of cold. Reading practice and spoken vocabulary reinforce one another.",
+      "examples": [
+        {
+          "japanese": "冷たい水をください。",
+          "translation": "Cold water, please."
+        },
+        {
+          "japanese": "先生は学校にいます。",
+          "translation": "The teacher is at school."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n5-001",
+        "jlpt-n5-006",
+        "jlpt-n5-007",
+        "jlpt-n5-011"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "words around you",
+        "vocabulary",
+        "n5",
+        "learn a small word with a useful phrase rather than in isolation. 水 (みず) is water; 猫 (ねこ) is a cat; 朝 (あさ) is morning and 夜 (よる) is night. for school life, 学校 is がっこう, 先生 is せんせい, and 学生 is がくせい.\n\nnotice the small っ in がっこう: it marks a short closure before the next consonant. also distinguish つめたい for a cold object from さむい for cold weather or the feeling of cold. reading practice and spoken vocabulary reinforce one another."
+      ]
+    },
+    {
+      "id": "n5-read",
+      "title": "A day in the park",
+      "exam": "jlpt",
+      "level": "N5",
+      "fieldId": "",
+      "category": "Reading",
+      "subtitle": "Find who, when, where, and what",
+      "minutes": 7,
+      "body": "Before reading, look at the question. 何曜日 asks the day of the week; 何時 asks the time; 何をしますか asks what someone does. Then locate that information in the passage.\n\nParticles are useful signposts: に often follows the day or time; で often follows where an action occurs; と may introduce the person doing it together. For a beginner passage, choose the answer supported by the text rather than an activity that seems likely.",
+      "examples": [
+        {
+          "japanese": "日曜日に公園へ行きます。",
+          "translation": "I go to the park on Sunday."
+        },
+        {
+          "japanese": "公園で友達とお弁当を食べます。",
+          "translation": "I eat a packed lunch with a friend in the park."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n5-008",
+        "jlpt-n5-009"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "a day in the park",
+        "reading",
+        "n5",
+        "before reading, look at the question. 何曜日 asks the day of the week; 何時 asks the time; 何をしますか asks what someone does. then locate that information in the passage.\n\nparticles are useful signposts: に often follows the day or time; で often follows where an action occurs; と may introduce the person doing it together. for a beginner passage, choose the answer supported by the text rather than an activity that seems likely."
+      ]
+    },
+    {
+      "id": "n4-obligation",
+      "title": "Need to, don't need to",
+      "exam": "jlpt",
+      "level": "N4",
+      "fieldId": "",
+      "category": "Grammar",
+      "subtitle": "なければなりません and なくてもいいです",
+      "minutes": 7,
+      "body": "Negative verb stem + なければなりません expresses an obligation. Start with the plain negative form, remove the final い, and add ければなりません: 出さない → 出さなければなりません.\n\nNegative verb stem + なくてもいいです removes an obligation: 出さなくてもいいです means it is not necessary to submit it. That is different from 出さないでください, which asks someone not to submit it. A deadline with までに tells you when an action must be completed.",
+      "examples": [
+        {
+          "japanese": "金曜日までに書類を出さなければなりません。",
+          "translation": "You must submit the documents by Friday."
+        },
+        {
+          "japanese": "今日は来なくてもいいです。",
+          "translation": "You do not have to come today."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n4-003"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "need to, don't need to",
+        "grammar",
+        "n4",
+        "negative verb stem + なければなりません expresses an obligation. start with the plain negative form, remove the final い, and add ければなりません: 出さない → 出さなければなりません.\n\nnegative verb stem + なくてもいいです removes an obligation: 出さなくてもいいです means it is not necessary to submit it. that is different from 出さないでください, which asks someone not to submit it. a deadline with までに tells you when an action must be completed."
+      ]
+    },
+    {
+      "id": "n4-experience",
+      "title": "Have you ever?",
+      "exam": "jlpt",
+      "level": "N4",
+      "fieldId": "",
+      "category": "Grammar",
+      "subtitle": "Talk about experience with たことがある",
+      "minutes": 6,
+      "body": "Past plain verb form + ことがある expresses having had an experience. 京都へ行ったことがあります means 'I have been to Kyoto.' The negative is 行ったことがありません.\n\nAn experience statement usually does not specify the exact time. Compare 去年、京都へ行きました, a particular event last year, with 京都へ行ったことがあります, the fact of experience. Do not use the non-past 行く before ことがある for this meaning.",
+      "examples": [
+        {
+          "japanese": "日本の映画を見たことがあります。",
+          "translation": "I have watched a Japanese film."
+        },
+        {
+          "japanese": "雪を見たことがありません。",
+          "translation": "I have never seen snow."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n4-004",
+        "jlpt-n4-012"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "have you ever?",
+        "grammar",
+        "n4",
+        "past plain verb form + ことがある expresses having had an experience. 京都へ行ったことがあります means 'i have been to kyoto.' the negative is 行ったことがありません.\n\nan experience statement usually does not specify the exact time. compare 去年、京都へ行きました, a particular event last year, with 京都へ行ったことがあります, the fact of experience. do not use the non-past 行く before ことがある for this meaning."
+      ]
+    },
+    {
+      "id": "n4-notices",
+      "title": "Read a simple notice",
+      "exam": "jlpt",
+      "level": "N4",
+      "fieldId": "",
+      "category": "Reading",
+      "subtitle": "Dates, things to bring, and a rainy-day plan",
+      "minutes": 8,
+      "body": "A notice often includes a time, location, items to bring, an application deadline, and a condition. First identify the question's target. Then match it to a phrase in the text.\n\n場合は means 'in the case of'; 雨の場合は introduces the rainy-day arrangement. 翌週 is the following week, not the same afternoon. Watch the difference between event dates and application deadlines. までに asks for completion by a time; まで can describe how long something continues.",
+      "examples": [
+        {
+          "japanese": "雨の場合は翌週に行います。",
+          "translation": "If it rains, it will be held the following week."
+        },
+        {
+          "japanese": "申し込みは金曜日までです。",
+          "translation": "Applications are accepted until Friday."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n4-008",
+        "jlpt-n4-009"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "read a simple notice",
+        "reading",
+        "n4",
+        "a notice often includes a time, location, items to bring, an application deadline, and a condition. first identify the question's target. then match it to a phrase in the text.\n\n場合は means 'in the case of'; 雨の場合は introduces the rainy-day arrangement. 翌週 is the following week, not the same afternoon. watch the difference between event dates and application deadlines. までに asks for completion by a time; まで can describe how long something continues."
+      ]
+    },
+    {
+      "id": "n3-habits",
+      "title": "Make it a habit",
+      "exam": "jlpt",
+      "level": "N3",
+      "fieldId": "",
+      "category": "Grammar",
+      "subtitle": "ようにしている describes a deliberate effort",
+      "minutes": 6,
+      "body": "Dictionary form or negative form + ようにしている describes an ongoing effort to do or avoid something. 毎日歩くようにしています means you make a point of walking each day.\n\nCompare ようになる, which describes a change of ability or habit: 日本語が読めるようになりました means you have become able to read Japanese. Common mistake: using ようになった when you want to emphasize a conscious decision rather than a resulting change.",
+      "examples": [
+        {
+          "japanese": "寝る前に少し読むようにしています。",
+          "translation": "I make a habit of reading a little before bed."
+        },
+        {
+          "japanese": "夜はコーヒーを飲まないようにしています。",
+          "translation": "I try not to drink coffee at night."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n3-003",
+        "jlpt-n3-005"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "make it a habit",
+        "grammar",
+        "n3",
+        "dictionary form or negative form + ようにしている describes an ongoing effort to do or avoid something. 毎日歩くようにしています means you make a point of walking each day.\n\ncompare ようになる, which describes a change of ability or habit: 日本語が読めるようになりました means you have become able to read japanese. common mistake: using ようになった when you want to emphasize a conscious decision rather than a resulting change."
+      ]
+    },
+    {
+      "id": "n3-expectation",
+      "title": "What the evidence suggests",
+      "exam": "jlpt",
+      "level": "N3",
+      "fieldId": "",
+      "category": "Grammar",
+      "subtitle": "Use はずだ for a reasoned expectation",
+      "minutes": 7,
+      "body": "Plain form + はずだ expresses an expectation based on information or reasoning. Nouns and な-adjectives take の and な respectively: 休みのはずだ, 静かなはずだ.\n\n窓が開いているから、だれかが開けたはずだ draws an inference from the open window. はずだ does not guarantee that the inference is correct. Compare つもりだ, which states someone's intention, with はずだ, which states what you expect to be true.",
+      "examples": [
+        {
+          "japanese": "もう出発したので、そろそろ着くはずです。",
+          "translation": "They have already left, so they should arrive soon."
+        },
+        {
+          "japanese": "今日は休みのはずです。",
+          "translation": "Today should be a day off."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n3-004",
+        "jlpt-n3-012"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "what the evidence suggests",
+        "grammar",
+        "n3",
+        "plain form + はずだ expresses an expectation based on information or reasoning. nouns and な-adjectives take の and な respectively: 休みのはずだ, 静かなはずだ.\n\n窓が開いているから、だれかが開けたはずだ draws an inference from the open window. はずだ does not guarantee that the inference is correct. compare つもりだ, which states someone's intention, with はずだ, which states what you expect to be true."
+      ]
+    },
+    {
+      "id": "n3-read",
+      "title": "Why people change habits",
+      "exam": "jlpt",
+      "level": "N3",
+      "fieldId": "",
+      "category": "Reading",
+      "subtitle": "Follow an initial reason and a later reason",
+      "minutes": 8,
+      "body": "Words such as 最初は, 最近は, and そこで organize change over time. First separate what happened at the beginning from what is happening now. Then identify the action taken in response.\n\nA store's discount and a customer's environmental concern can both influence behavior. An answer can be plausible yet wrong if it adds a change that the passage never states. Keep your explanation tied to the sentence that supports it.",
+      "examples": [
+        {
+          "japanese": "最初は値段で選んだが、最近は品質も大切にしている。",
+          "translation": "At first I chose by price, but recently I also value quality."
+        },
+        {
+          "japanese": "そこで、店は新しい方法を試すことにした。",
+          "translation": "The store therefore decided to try a new method."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n3-008",
+        "jlpt-n3-009"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "why people change habits",
+        "reading",
+        "n3",
+        "words such as 最初は, 最近は, and そこで organize change over time. first separate what happened at the beginning from what is happening now. then identify the action taken in response.\n\na store's discount and a customer's environmental concern can both influence behavior. an answer can be plausible yet wrong if it adds a change that the passage never states. keep your explanation tied to the sentence that supports it."
+      ]
+    },
+    {
+      "id": "n2-contrast",
+      "title": "A reason is not the whole story",
+      "exam": "jlpt",
+      "level": "N2",
+      "fieldId": "",
+      "category": "Grammar",
+      "subtitle": "からといって and を問わず",
+      "minutes": 8,
+      "body": "からといって followed by a negative conclusion challenges an assumption: 安いからといって、質が悪いわけではない means something being cheap does not mean it is poor quality. The phrase does not deny that it is cheap; it denies the presumed implication.\n\nNoun + を問わず means 'regardless of' that condition: 年齢を問わず. It includes people across that dimension. Contrast this with に限って or に限り, which restrict scope in suitable contexts. Read both clauses before choosing a connector.",
+      "examples": [
+        {
+          "japanese": "便利だからといって、いつも使うわけではない。",
+          "translation": "Just because it is convenient does not mean I always use it."
+        },
+        {
+          "japanese": "経験を問わず参加できます。",
+          "translation": "You can participate regardless of experience."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n2-003",
+        "jlpt-n2-004"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "a reason is not the whole story",
+        "grammar",
+        "n2",
+        "からといって followed by a negative conclusion challenges an assumption: 安いからといって、質が悪いわけではない means something being cheap does not mean it is poor quality. the phrase does not deny that it is cheap; it denies the presumed implication.\n\nnoun + を問わず means 'regardless of' that condition: 年齢を問わず. it includes people across that dimension. contrast this with に限って or に限り, which restrict scope in suitable contexts. read both clauses before choosing a connector."
+      ]
+    },
+    {
+      "id": "n2-procedures",
+      "title": "After checking, reply",
+      "exam": "jlpt",
+      "level": "N2",
+      "fieldId": "",
+      "category": "Grammar",
+      "subtitle": "Distinguish 上で, 上に, and に応じて",
+      "minutes": 7,
+      "body": "Past verb + 上で introduces an action after a prerequisite: 確認した上で返事をする. 上に adds a further point: 安い上に便利だ means cheap and also convenient.\n\nNoun + に応じて indicates adjustment to a condition: 状況に応じて方法を変える. A common mistake is treating connectors as interchangeable because their English translations are short. Ask whether the relationship is sequence, addition, or adaptation.",
+      "examples": [
+        {
+          "japanese": "内容を読んだ上で、署名してください。",
+          "translation": "Please sign after reading the content."
+        },
+        {
+          "japanese": "人数に応じて部屋を選びます。",
+          "translation": "We choose the room according to the number of people."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n2-005",
+        "jlpt-n2-012"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "after checking, reply",
+        "grammar",
+        "n2",
+        "past verb + 上で introduces an action after a prerequisite: 確認した上で返事をする. 上に adds a further point: 安い上に便利だ means cheap and also convenient.\n\nnoun + に応じて indicates adjustment to a condition: 状況に応じて方法を変える. a common mistake is treating connectors as interchangeable because their english translations are short. ask whether the relationship is sequence, addition, or adaptation."
+      ]
+    },
+    {
+      "id": "n2-read",
+      "title": "Capacity or opportunity?",
+      "exam": "jlpt",
+      "level": "N2",
+      "fieldId": "",
+      "category": "Reading",
+      "subtitle": "Identify a problem, evidence, and a trial solution",
+      "minutes": 9,
+      "body": "A policy passage often follows this structure: an initial change, its measured result, evidence about the problem, and a new response. Do not assume the initial change solved the problem.\n\nIn the library passage, a larger loan allowance does not address the opening-hours barrier. まず and だけ show that the next response is a limited trial. The conclusion connects the trial to the underlying need: creating an opportunity to use the service.",
+      "examples": [
+        {
+          "japanese": "利用者数はほとんど変わらなかった。",
+          "translation": "The number of users barely changed."
+        },
+        {
+          "japanese": "まず二日だけ試し、結果を調べる。",
+          "translation": "First try it on only two days and examine the result."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n2-008",
+        "jlpt-n2-009"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "capacity or opportunity?",
+        "reading",
+        "n2",
+        "a policy passage often follows this structure: an initial change, its measured result, evidence about the problem, and a new response. do not assume the initial change solved the problem.\n\nin the library passage, a larger loan allowance does not address the opening-hours barrier. まず and だけ show that the next response is a limited trial. the conclusion connects the trial to the underlying need: creating an opportunity to use the service."
+      ]
+    },
+    {
+      "id": "n1-commitment",
+      "title": "Commitment and concession",
+      "exam": "jlpt",
+      "level": "N1",
+      "fieldId": "",
+      "category": "Grammar",
+      "subtitle": "からには · といえども · ざるを得ない",
+      "minutes": 9,
+      "body": "からには establishes a fact and the commitment or consequence that follows. 引き受けたからには責任を果たす expresses resolve after accepting a role. といえども introduces a concession, often in formal writing: an expected result need not follow even for this case.\n\nざるを得ない means there is no choice but to act. Use the negative stem without ない; する is irregular: せざるを得ない. Compare this external necessity with ずにはいられない, an impulse one cannot resist. Choose by the reason for the action.",
+      "examples": [
+        {
+          "japanese": "約束したからには、守るべきだ。",
+          "translation": "Now that you have promised, you should keep it."
+        },
+        {
+          "japanese": "経験者といえども、確認は必要だ。",
+          "translation": "Even experienced people need to check."
+        },
+        {
+          "japanese": "計画を変更せざるを得ない。",
+          "translation": "We have no choice but to change the plan."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n1-003",
+        "jlpt-n1-004",
+        "jlpt-n1-012"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "commitment and concession",
+        "grammar",
+        "n1",
+        "からには establishes a fact and the commitment or consequence that follows. 引き受けたからには責任を果たす expresses resolve after accepting a role. といえども introduces a concession, often in formal writing: an expected result need not follow even for this case.\n\nざるを得ない means there is no choice but to act. use the negative stem without ない; する is irregular: せざるを得ない. compare this external necessity with ずにはいられない, an impulse one cannot resist. choose by the reason for the action."
+      ]
+    },
+    {
+      "id": "n1-read",
+      "title": "What does a number measure?",
+      "exam": "jlpt",
+      "level": "N1",
+      "fieldId": "",
+      "category": "Reading",
+      "subtitle": "Distinguish a useful indicator from its underlying purpose",
+      "minutes": 10,
+      "body": "An argument may concede an advantage before describing its limitation. 一方で introduces another aspect; しかし challenges the apparent result; にすぎない reduces a claim to 'nothing more than'.\n\nWhen asked about the author's view, read the conclusion and check it against the whole passage. In this text, indicators are useful but need scrutiny. Reject answers with 必ず or 全面的に when the author makes a qualified claim. For an example-function question, explain what the repeated visits demonstrate, rather than merely restating the example.",
+      "examples": [
+        {
+          "japanese": "数値は比較に役立つ一方で、目的を隠すこともある。",
+          "translation": "Numbers help comparison, but can also conceal the purpose."
+        },
+        {
+          "japanese": "指標を捨てる必要はない。",
+          "translation": "There is no need to discard the indicator."
+        }
+      ],
+      "questionIds": [
+        "jlpt-n1-008",
+        "jlpt-n1-009"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "what does a number measure?",
+        "reading",
+        "n1",
+        "an argument may concede an advantage before describing its limitation. 一方で introduces another aspect; しかし challenges the apparent result; にすぎない reduces a claim to 'nothing more than'.\n\nwhen asked about the author's view, read the conclusion and check it against the whole passage. in this text, indicators are useful but need scrutiny. reject answers with 必ず or 全面的に when the author makes a qualified claim. for an example-function question, explain what the repeated visits demonstrate, rather than merely restating the example."
+      ]
+    },
+    {
+      "id": "jpt-business",
+      "title": "Polite workplace Japanese",
+      "exam": "jpt",
+      "level": "",
+      "fieldId": "",
+      "category": "Grammar",
+      "subtitle": "Requests, inquiries, and error correction",
+      "minutes": 8,
+      "body": "Polite expressions help you explain a request without making it abrupt. お問い合わせください directs someone to ask a question; お願いできますか asks whether a favor is possible. Identify who receives the action and which particle the verb needs.\n\nFor correction practice, first check time expressions against the tense, then check the verb's particle pattern. 働く takes で for its workplace. These are original communication drills. Their raw accuracy is practice feedback and cannot reproduce the official JPT scaled score.",
+      "examples": [
+        {
+          "japanese": "担当者にお問い合わせください。",
+          "translation": "Please contact the person in charge."
+        },
+        {
+          "japanese": "伝言をお願いできますか。",
+          "translation": "Could I leave a message?"
+        }
+      ],
+      "questionIds": [
+        "jpt-003",
+        "jpt-004",
+        "jpt-005"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "polite workplace japanese",
+        "grammar",
+        "",
+        "polite expressions help you explain a request without making it abrupt. お問い合わせください directs someone to ask a question; お願いできますか asks whether a favor is possible. identify who receives the action and which particle the verb needs.\n\nfor correction practice, first check time expressions against the tense, then check the verb's particle pattern. 働く takes で for its workplace. these are original communication drills. their raw accuracy is practice feedback and cannot reproduce the official jpt scaled score."
+      ]
+    },
+    {
+      "id": "jpt-email",
+      "title": "Read the change, keep the details",
+      "exam": "jpt",
+      "level": "",
+      "fieldId": "",
+      "category": "Reading",
+      "subtitle": "Separate venue changes from unchanged times",
+      "minutes": 8,
+      "body": "Business emails often announce one changed detail while keeping the rest. Words such as ではなく identify the replacement; のまま identifies what stays as it was.\n\nRead a deadline separately from the event's starting time. 正午 means noon, and 午後一時 means 1 p.m. For visual notices, convert 24-hour time carefully: 18:00 is 6 p.m., not 8 p.m. These illustrations are original practice notices, not official business or clinic announcements.",
+      "examples": [
+        {
+          "japanese": "会場は二階に変更します。開始時刻は同じです。",
+          "translation": "The venue changes to the second floor. The start time is unchanged."
+        },
+        {
+          "japanese": "欠席の連絡は前日の正午までです。",
+          "translation": "Notify us of an absence by noon the day before."
+        }
+      ],
+      "questionIds": [
+        "jpt-007",
+        "jpt-008",
+        "jpt-011",
+        "jpt-012"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "read the change, keep the details",
+        "reading",
+        "",
+        "business emails often announce one changed detail while keeping the rest. words such as ではなく identify the replacement; のまま identifies what stays as it was.\n\nread a deadline separately from the event's starting time. 正午 means noon, and 午後一時 means 1 p.m. for visual notices, convert 24-hour time carefully: 18:00 is 6 p.m., not 8 p.m. these illustrations are original practice notices, not official business or clinic announcements."
+      ]
+    },
+    {
+      "id": "jft-forms",
+      "title": "A form you can understand",
+      "exam": "jft",
+      "level": "",
+      "fieldId": "",
+      "category": "Vocabulary",
+      "subtitle": "氏名 · 住所 · 生年月日 · 電話番号",
+      "minutes": 6,
+      "body": "Forms repeat a small set of labels. 氏名 (しめい) is full name; 住所 (じゅうしょ) address; 生年月日 (せいねんがっぴ) date of birth; 電話番号 (でんわばんごう) telephone number. Confirm what is requested before writing.\n\nWhen you need clarification, もう一度説明していただけますか asks for another explanation. もう少しゆっくり話してもらえますか asks for slower speech. Learn these phrases so a lack of vocabulary does not stop communication.",
+      "examples": [
+        {
+          "japanese": "この欄に住所を書いてください。",
+          "translation": "Please write your address in this field."
+        },
+        {
+          "japanese": "もう一度説明していただけますか。",
+          "translation": "Could you explain it once more?"
+        }
+      ],
+      "questionIds": [
+        "jft-005",
+        "jft-006"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "a form you can understand",
+        "vocabulary",
+        "",
+        "forms repeat a small set of labels. 氏名 (しめい) is full name; 住所 (じゅうしょ) address; 生年月日 (せいねんがっぴ) date of birth; 電話番号 (でんわばんごう) telephone number. confirm what is requested before writing.\n\nwhen you need clarification, もう一度説明していただけますか asks for another explanation. もう少しゆっくり話してもらえますか asks for slower speech. learn these phrases so a lack of vocabulary does not stop communication."
+      ]
+    },
+    {
+      "id": "jft-daily",
+      "title": "Everyday requests and notices",
+      "exam": "jft",
+      "level": "",
+      "fieldId": "",
+      "category": "Reading",
+      "subtitle": "Shop politely and read a local instruction",
+      "minutes": 7,
+      "body": "このパンを一つください is a simple polite order: this bread + object particle + quantity + please. For a booking, 予約をお願いしたいのですが politely introduces what you would like.\n\nA local notice may name a day, a deadline, or a prohibition. ないでください asks someone not to act. The waste-collection dates in this lesson's question are fictional; real local instructions differ. Read the exact notice rather than generalizing from one practice scenario.",
+      "examples": [
+        {
+          "japanese": "このパンを一つください。",
+          "translation": "One of this bread, please."
+        },
+        {
+          "japanese": "前日の夜には出さないでください。",
+          "translation": "Please do not put it out the night before."
+        }
+      ],
+      "questionIds": [
+        "jft-007",
+        "jft-008",
+        "jft-010"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "everyday requests and notices",
+        "reading",
+        "",
+        "このパンを一つください is a simple polite order: this bread + object particle + quantity + please. for a booking, 予約をお願いしたいのですが politely introduces what you would like.\n\na local notice may name a day, a deadline, or a prohibition. ないでください asks someone not to act. the waste-collection dates in this lesson's question are fictional; real local instructions differ. read the exact notice rather than generalizing from one practice scenario."
+      ]
+    },
+    {
+      "id": "ssw-food-orders",
+      "title": "Listen, check, confirm",
+      "exam": "ssw",
+      "level": "",
+      "fieldId": "food-service",
+      "category": "Workplace",
+      "subtitle": "Food service: quantities and ingredients",
+      "minutes": 8,
+      "body": "注文 (ちゅうもん) is an order. 持ち帰り means takeaway; 店内 means in the shop. Repeat the item and quantity to confirm an order: サンドイッチ二つでよろしいですか.\n\nWhen asked about ingredients you have not confirmed, say 材料を確認してまいります. Guessing does not answer the customer's actual need. Workplace procedures and ingredient records should be checked with the responsible person. This starter lesson practices communication and is not a complete food-service skill course.",
+      "examples": [
+        {
+          "japanese": "ご注文はスープ一つでよろしいですか。",
+          "translation": "Is your order one soup?"
+        },
+        {
+          "japanese": "材料を確認してまいります。",
+          "translation": "I will check the ingredients."
+        }
+      ],
+      "questionIds": [
+        "ssw-food-001",
+        "ssw-food-002",
+        "ssw-food-005"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "listen, check, confirm",
+        "workplace",
+        "",
+        "注文 (ちゅうもん) is an order. 持ち帰り means takeaway; 店内 means in the shop. repeat the item and quantity to confirm an order: サンドイッチ二つでよろしいですか.\n\nwhen asked about ingredients you have not confirmed, say 材料を確認してまいります. guessing does not answer the customer's actual need. workplace procedures and ingredient records should be checked with the responsible person. this starter lesson practices communication and is not a complete food-service skill course."
+      ]
+    },
+    {
+      "id": "ssw-care-communication",
+      "title": "Care starts with understanding",
+      "exam": "ssw",
+      "level": "",
+      "fieldId": "nursing-care",
+      "category": "Workplace",
+      "subtitle": "Nursing care: respectful language and clarification",
+      "minutes": 8,
+      "body": "利用者 (りようしゃ) is a service user, 車いす (くるまいす) a wheelchair, and 手すり (てすり) a handrail. Use respectful offers that allow a person to express a preference: 毛布をお持ちしましょうか.\n\nIf a task or instruction is unclear, ask the responsible staff member for an explanation. Do not pretend you understood. Read the provided workplace scenario's procedure carefully. These are language-learning examples; professional training and the individual's actual care plan govern real care.",
+      "examples": [
+        {
+          "japanese": "毛布をお持ちしましょうか。",
+          "translation": "Shall I bring you a blanket?"
+        },
+        {
+          "japanese": "手順をもう一度説明していただけますか。",
+          "translation": "Could you explain the procedure again?"
+        }
+      ],
+      "questionIds": [
+        "ssw-care-002",
+        "ssw-care-004"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "care starts with understanding",
+        "workplace",
+        "",
+        "利用者 (りようしゃ) is a service user, 車いす (くるまいす) a wheelchair, and 手すり (てすり) a handrail. use respectful offers that allow a person to express a preference: 毛布をお持ちしましょうか.\n\nif a task or instruction is unclear, ask the responsible staff member for an explanation. do not pretend you understood. read the provided workplace scenario's procedure carefully. these are language-learning examples; professional training and the individual's actual care plan govern real care."
+      ]
+    },
+    {
+      "id": "ssw-agri-notices",
+      "title": "Read today's work note",
+      "exam": "ssw",
+      "level": "",
+      "fieldId": "agriculture",
+      "category": "Vocabulary",
+      "subtitle": "Agriculture: seeds, seedlings, and rows",
+      "minutes": 7,
+      "body": "種 (たね) means seed; 苗 (なえ) seedling; 収穫 (しゅうかく) harvest. Distinguish what is planted from what is collected. 水やり means watering, and 列 (れつ) is a row.\n\nA work note may assign a different task to each row. Check the row number and action rather than assuming all rows have the same task. Ask 操作方法を教えてください when unfamiliar with equipment. Language practice supports understanding; it does not replace equipment training or a farm's actual work instructions.",
+      "examples": [
+        {
+          "japanese": "三番の列だけ収穫してください。",
+          "translation": "Please harvest only row three."
+        },
+        {
+          "japanese": "操作方法を教えてください。",
+          "translation": "Please teach me how to operate it."
+        }
+      ],
+      "questionIds": [
+        "ssw-agri-001",
+        "ssw-agri-005"
+      ],
+      "copyrightStatus": "original",
+      "reviewStatus": "starter-reviewed",
+      "searchTerms": [
+        "read today's work note",
+        "vocabulary",
+        "",
+        "種 (たね) means seed; 苗 (なえ) seedling; 収穫 (しゅうかく) harvest. distinguish what is planted from what is collected. 水やり means watering, and 列 (れつ) is a row.\n\na work note may assign a different task to each row. check the row number and action rather than assuming all rows have the same task. ask 操作方法を教えてください when unfamiliar with equipment. language practice supports understanding; it does not replace equipment training or a farm's actual work instructions."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "word-001",
+      "word": "水",
+      "kanji": "水",
+      "kana": "みず",
+      "furigana": "みず",
+      "meaning": "water",
+      "example": "水を一杯飲みます。",
+      "translation": "I drink a glass of water.",
+      "level": "N5",
+      "partOfSpeech": "noun",
+      "difficulty": 1,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "水",
+        "みず",
+        "water",
+        "n5"
+      ]
+    },
+    {
+      "id": "word-002",
+      "word": "猫",
+      "kanji": "猫",
+      "kana": "ねこ",
+      "furigana": "ねこ",
+      "meaning": "cat",
+      "example": "猫が窓のそばにいます。",
+      "translation": "A cat is beside the window.",
+      "level": "N5",
+      "partOfSpeech": "noun",
+      "difficulty": 1,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "猫",
+        "ねこ",
+        "cat",
+        "n5"
+      ]
+    },
+    {
+      "id": "word-003",
+      "word": "朝",
+      "kanji": "朝",
+      "kana": "あさ",
+      "furigana": "あさ",
+      "meaning": "morning",
+      "example": "朝、パンを食べます。",
+      "translation": "I eat bread in the morning.",
+      "level": "N5",
+      "partOfSpeech": "noun",
+      "difficulty": 1,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "朝",
+        "あさ",
+        "morning",
+        "n5"
+      ]
+    },
+    {
+      "id": "word-004",
+      "word": "夜",
+      "kanji": "夜",
+      "kana": "よる",
+      "furigana": "よる",
+      "meaning": "night",
+      "example": "夜は家で勉強します。",
+      "translation": "I study at home at night.",
+      "level": "N5",
+      "partOfSpeech": "noun",
+      "difficulty": 1,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "夜",
+        "よる",
+        "night",
+        "n5"
+      ]
+    },
+    {
+      "id": "word-005",
+      "word": "学校",
+      "kanji": "学校",
+      "kana": "がっこう",
+      "furigana": "がっこう",
+      "meaning": "school",
+      "example": "学校は駅の近くです。",
+      "translation": "The school is near the station.",
+      "level": "N5",
+      "partOfSpeech": "noun",
+      "difficulty": 1,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "学校",
+        "がっこう",
+        "school",
+        "n5"
+      ]
+    },
+    {
+      "id": "word-006",
+      "word": "先生",
+      "kanji": "先生",
+      "kana": "せんせい",
+      "furigana": "せんせい",
+      "meaning": "teacher",
+      "example": "先生に質問します。",
+      "translation": "I ask the teacher a question.",
+      "level": "N5",
+      "partOfSpeech": "noun",
+      "difficulty": 1,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "先生",
+        "せんせい",
+        "teacher",
+        "n5"
+      ]
+    },
+    {
+      "id": "word-007",
+      "word": "食べる",
+      "kanji": "食べる",
+      "kana": "たべる",
+      "furigana": "たべる",
+      "meaning": "to eat",
+      "example": "友達と昼ご飯を食べます。",
+      "translation": "I eat lunch with a friend.",
+      "level": "N5",
+      "partOfSpeech": "verb",
+      "difficulty": 1,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "食べる",
+        "たべる",
+        "to eat",
+        "n5"
+      ]
+    },
+    {
+      "id": "word-008",
+      "word": "冷たい",
+      "kanji": "冷たい",
+      "kana": "つめたい",
+      "furigana": "つめたい",
+      "meaning": "cold to the touch",
+      "example": "この水は冷たいです。",
+      "translation": "This water is cold.",
+      "level": "N5",
+      "partOfSpeech": "い-adjective",
+      "difficulty": 1,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "冷たい",
+        "つめたい",
+        "cold to the touch",
+        "n5"
+      ]
+    },
+    {
+      "id": "word-009",
+      "word": "傘",
+      "kanji": "傘",
+      "kana": "かさ",
+      "furigana": "かさ",
+      "meaning": "umbrella",
+      "example": "雨なので傘を持ちます。",
+      "translation": "I take an umbrella because it is raining.",
+      "level": "N4",
+      "partOfSpeech": "noun",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "傘",
+        "かさ",
+        "umbrella",
+        "n4"
+      ]
+    },
+    {
+      "id": "word-010",
+      "word": "急ぐ",
+      "kanji": "急ぐ",
+      "kana": "いそぐ",
+      "furigana": "いそぐ",
+      "meaning": "to hurry",
+      "example": "電車に間に合うように急ぎます。",
+      "translation": "I hurry to catch the train.",
+      "level": "N4",
+      "partOfSpeech": "verb",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "急ぐ",
+        "いそぐ",
+        "to hurry",
+        "n4"
+      ]
+    },
+    {
+      "id": "word-011",
+      "word": "病院",
+      "kanji": "病院",
+      "kana": "びょういん",
+      "furigana": "びょういん",
+      "meaning": "hospital",
+      "example": "病院で受付を済ませました。",
+      "translation": "I checked in at the hospital.",
+      "level": "N4",
+      "partOfSpeech": "noun",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "病院",
+        "びょういん",
+        "hospital",
+        "n4"
+      ]
+    },
+    {
+      "id": "word-012",
+      "word": "予約",
+      "kanji": "予約",
+      "kana": "よやく",
+      "furigana": "よやく",
+      "meaning": "reservation; appointment",
+      "example": "電話で予約をしました。",
+      "translation": "I made a reservation by phone.",
+      "level": "N4",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "予約",
+        "よやく",
+        "reservation; appointment",
+        "n4"
+      ]
+    },
+    {
+      "id": "word-013",
+      "word": "受付",
+      "kanji": "受付",
+      "kana": "うけつけ",
+      "furigana": "うけつけ",
+      "meaning": "reception; check-in",
+      "example": "受付は一階にあります。",
+      "translation": "Reception is on the first floor.",
+      "level": "N4",
+      "partOfSpeech": "noun",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "受付",
+        "うけつけ",
+        "reception; check-in",
+        "n4"
+      ]
+    },
+    {
+      "id": "word-014",
+      "word": "会計",
+      "kanji": "会計",
+      "kana": "かいけい",
+      "furigana": "かいけい",
+      "meaning": "payment; checkout",
+      "example": "食事の後、会計をしました。",
+      "translation": "I paid after the meal.",
+      "level": "N4",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "会計",
+        "かいけい",
+        "payment; checkout",
+        "n4"
+      ]
+    },
+    {
+      "id": "word-015",
+      "word": "間に合う",
+      "kanji": "間に合う",
+      "kana": "まにあう",
+      "furigana": "まにあう",
+      "meaning": "to be in time",
+      "example": "九時の会議に間に合いました。",
+      "translation": "I was in time for the nine o'clock meeting.",
+      "level": "N4",
+      "partOfSpeech": "verb",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "間に合う",
+        "まにあう",
+        "to be in time",
+        "n4"
+      ]
+    },
+    {
+      "id": "word-016",
+      "word": "経験",
+      "kanji": "経験",
+      "kana": "けいけん",
+      "furigana": "けいけん",
+      "meaning": "experience",
+      "example": "旅行で新しい経験をしました。",
+      "translation": "I had a new experience on the trip.",
+      "level": "N4",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "経験",
+        "けいけん",
+        "experience",
+        "n4"
+      ]
+    },
+    {
+      "id": "word-017",
+      "word": "相談",
+      "kanji": "相談",
+      "kana": "そうだん",
+      "furigana": "そうだん",
+      "meaning": "consultation",
+      "example": "予定について先輩に相談します。",
+      "translation": "I consult a senior colleague about the plan.",
+      "level": "N3",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 3,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "相談",
+        "そうだん",
+        "consultation",
+        "n3"
+      ]
+    },
+    {
+      "id": "word-018",
+      "word": "約束",
+      "kanji": "約束",
+      "kana": "やくそく",
+      "furigana": "やくそく",
+      "meaning": "promise; arrangement",
+      "example": "友達との約束を守ります。",
+      "translation": "I keep my promise to my friend.",
+      "level": "N3",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 3,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "約束",
+        "やくそく",
+        "promise; arrangement",
+        "n3"
+      ]
+    },
+    {
+      "id": "word-019",
+      "word": "中止",
+      "kanji": "中止",
+      "kana": "ちゅうし",
+      "furigana": "ちゅうし",
+      "meaning": "cancellation",
+      "example": "雨で試合が中止になりました。",
+      "translation": "The match was cancelled due to rain.",
+      "level": "N3",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 3,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "中止",
+        "ちゅうし",
+        "cancellation",
+        "n3"
+      ]
+    },
+    {
+      "id": "word-020",
+      "word": "延期",
+      "kanji": "延期",
+      "kana": "えんき",
+      "furigana": "えんき",
+      "meaning": "postponement",
+      "example": "行事を来週に延期します。",
+      "translation": "We postpone the event until next week.",
+      "level": "N3",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 3,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "延期",
+        "えんき",
+        "postponement",
+        "n3"
+      ]
+    },
+    {
+      "id": "word-021",
+      "word": "変更",
+      "kanji": "変更",
+      "kana": "へんこう",
+      "furigana": "へんこう",
+      "meaning": "change",
+      "example": "予約の時間を変更しました。",
+      "translation": "I changed the reservation time.",
+      "level": "N3",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 3,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "変更",
+        "へんこう",
+        "change",
+        "n3"
+      ]
+    },
+    {
+      "id": "word-022",
+      "word": "確認",
+      "kanji": "確認",
+      "kana": "かくにん",
+      "furigana": "かくにん",
+      "meaning": "confirmation; checking",
+      "example": "出発前に時刻を確認します。",
+      "translation": "I check the time before departure.",
+      "level": "N3",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 3,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "確認",
+        "かくにん",
+        "confirmation; checking",
+        "n3"
+      ]
+    },
+    {
+      "id": "word-023",
+      "word": "遅れる",
+      "kanji": "遅れる",
+      "kana": "おくれる",
+      "furigana": "おくれる",
+      "meaning": "to be late; be delayed",
+      "example": "道路が混んで到着が遅れました。",
+      "translation": "Traffic delayed our arrival.",
+      "level": "N3",
+      "partOfSpeech": "verb",
+      "difficulty": 3,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "遅れる",
+        "おくれる",
+        "to be late; be delayed",
+        "n3"
+      ]
+    },
+    {
+      "id": "word-024",
+      "word": "持参",
+      "kanji": "持参",
+      "kana": "じさん",
+      "furigana": "じさん",
+      "meaning": "bringing something with you",
+      "example": "会場には筆記用具を持参します。",
+      "translation": "I bring writing materials to the venue.",
+      "level": "N3",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 3,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "持参",
+        "じさん",
+        "bringing something with you",
+        "n3"
+      ]
+    },
+    {
+      "id": "word-025",
+      "word": "分析",
+      "kanji": "分析",
+      "kana": "ぶんせき",
+      "furigana": "ぶんせき",
+      "meaning": "analysis",
+      "example": "調査結果を分析します。",
+      "translation": "We analyze the survey results.",
+      "level": "N2",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 4,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "分析",
+        "ぶんせき",
+        "analysis",
+        "n2"
+      ]
+    },
+    {
+      "id": "word-026",
+      "word": "柔軟",
+      "kanji": "柔軟",
+      "kana": "じゅうなん",
+      "furigana": "じゅうなん",
+      "meaning": "flexible",
+      "example": "状況に合わせて柔軟に対応します。",
+      "translation": "We respond flexibly to the situation.",
+      "level": "N2",
+      "partOfSpeech": "な-adjective",
+      "difficulty": 4,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "柔軟",
+        "じゅうなん",
+        "flexible",
+        "n2"
+      ]
+    },
+    {
+      "id": "word-027",
+      "word": "貢献",
+      "kanji": "貢献",
+      "kana": "こうけん",
+      "furigana": "こうけん",
+      "meaning": "contribution",
+      "example": "地域の活動に貢献したいです。",
+      "translation": "I want to contribute to local activities.",
+      "level": "N2",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 4,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "貢献",
+        "こうけん",
+        "contribution",
+        "n2"
+      ]
+    },
+    {
+      "id": "word-028",
+      "word": "妥当",
+      "kanji": "妥当",
+      "kana": "だとう",
+      "furigana": "だとう",
+      "meaning": "reasonable; appropriate",
+      "example": "その判断は妥当だと思います。",
+      "translation": "I think that judgment is reasonable.",
+      "level": "N2",
+      "partOfSpeech": "な-adjective",
+      "difficulty": 4,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "妥当",
+        "だとう",
+        "reasonable; appropriate",
+        "n2"
+      ]
+    },
+    {
+      "id": "word-029",
+      "word": "慎重",
+      "kanji": "慎重",
+      "kana": "しんちょう",
+      "furigana": "しんちょう",
+      "meaning": "careful; cautious",
+      "example": "資料を慎重に確認します。",
+      "translation": "I check the materials carefully.",
+      "level": "N2",
+      "partOfSpeech": "な-adjective",
+      "difficulty": 4,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "慎重",
+        "しんちょう",
+        "careful; cautious",
+        "n2"
+      ]
+    },
+    {
+      "id": "word-030",
+      "word": "具体的",
+      "kanji": "具体的",
+      "kana": "ぐたいてき",
+      "furigana": "ぐたいてき",
+      "meaning": "specific; concrete",
+      "example": "具体的な例を示してください。",
+      "translation": "Please give a specific example.",
+      "level": "N2",
+      "partOfSpeech": "な-adjective",
+      "difficulty": 4,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "具体的",
+        "ぐたいてき",
+        "specific; concrete",
+        "n2"
+      ]
+    },
+    {
+      "id": "word-031",
+      "word": "見直す",
+      "kanji": "見直す",
+      "kana": "みなおす",
+      "furigana": "みなおす",
+      "meaning": "to reconsider; review",
+      "example": "時間の使い方を見直します。",
+      "translation": "I review how I use my time.",
+      "level": "N2",
+      "partOfSpeech": "verb",
+      "difficulty": 4,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "見直す",
+        "みなおす",
+        "to reconsider; review",
+        "n2"
+      ]
+    },
+    {
+      "id": "word-032",
+      "word": "配分",
+      "kanji": "配分",
+      "kana": "はいぶん",
+      "furigana": "はいぶん",
+      "meaning": "allocation",
+      "example": "予算の配分を考えます。",
+      "translation": "We consider the budget allocation.",
+      "level": "N2",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 4,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "配分",
+        "はいぶん",
+        "allocation",
+        "n2"
+      ]
+    },
+    {
+      "id": "word-033",
+      "word": "緻密",
+      "kanji": "緻密",
+      "kana": "ちみつ",
+      "furigana": "ちみつ",
+      "meaning": "meticulous; detailed",
+      "example": "緻密な計画を立てました。",
+      "translation": "We made a meticulous plan.",
+      "level": "N1",
+      "partOfSpeech": "な-adjective",
+      "difficulty": 5,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "緻密",
+        "ちみつ",
+        "meticulous; detailed",
+        "n1"
+      ]
+    },
+    {
+      "id": "word-034",
+      "word": "妥協",
+      "kanji": "妥協",
+      "kana": "だきょう",
+      "furigana": "だきょう",
+      "meaning": "compromise",
+      "example": "話し合いで妥協点を探ります。",
+      "translation": "We seek a compromise through discussion.",
+      "level": "N1",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 5,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "妥協",
+        "だきょう",
+        "compromise",
+        "n1"
+      ]
+    },
+    {
+      "id": "word-035",
+      "word": "示唆",
+      "kanji": "示唆",
+      "kana": "しさ",
+      "furigana": "しさ",
+      "meaning": "suggestion; implication",
+      "example": "結果は新しい可能性を示唆しています。",
+      "translation": "The results suggest a new possibility.",
+      "level": "N1",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 5,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "示唆",
+        "しさ",
+        "suggestion; implication",
+        "n1"
+      ]
+    },
+    {
+      "id": "word-036",
+      "word": "懸念",
+      "kanji": "懸念",
+      "kana": "けねん",
+      "furigana": "けねん",
+      "meaning": "concern",
+      "example": "担当者は費用への懸念を示しました。",
+      "translation": "The person in charge expressed concern about costs.",
+      "level": "N1",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 5,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "懸念",
+        "けねん",
+        "concern",
+        "n1"
+      ]
+    },
+    {
+      "id": "word-037",
+      "word": "是正",
+      "kanji": "是正",
+      "kana": "ぜせい",
+      "furigana": "ぜせい",
+      "meaning": "correction of an improper state",
+      "example": "不公平な制度の是正を求めます。",
+      "translation": "We call for correction of the unfair system.",
+      "level": "N1",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 5,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "是正",
+        "ぜせい",
+        "correction of an improper state",
+        "n1"
+      ]
+    },
+    {
+      "id": "word-038",
+      "word": "早計",
+      "kanji": "早計",
+      "kana": "そうけい",
+      "furigana": "そうけい",
+      "meaning": "hasty judgment",
+      "example": "結論を出すのは早計です。",
+      "translation": "It is premature to draw a conclusion.",
+      "level": "N1",
+      "partOfSpeech": "noun; な-adjective",
+      "difficulty": 5,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "早計",
+        "そうけい",
+        "hasty judgment",
+        "n1"
+      ]
+    },
+    {
+      "id": "word-039",
+      "word": "曖昧",
+      "kanji": "曖昧",
+      "kana": "あいまい",
+      "furigana": "あいまい",
+      "meaning": "vague; ambiguous",
+      "example": "曖昧な説明を避けます。",
+      "translation": "We avoid vague explanations.",
+      "level": "N1",
+      "partOfSpeech": "な-adjective",
+      "difficulty": 5,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "曖昧",
+        "あいまい",
+        "vague; ambiguous",
+        "n1"
+      ]
+    },
+    {
+      "id": "word-040",
+      "word": "余地",
+      "kanji": "余地",
+      "kana": "よち",
+      "furigana": "よち",
+      "meaning": "room; scope",
+      "example": "改善の余地があります。",
+      "translation": "There is room for improvement.",
+      "level": "N1",
+      "partOfSpeech": "noun",
+      "difficulty": 5,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "余地",
+        "よち",
+        "room; scope",
+        "n1"
+      ]
+    },
+    {
+      "id": "word-041",
+      "word": "注文",
+      "kanji": "注文",
+      "kana": "ちゅうもん",
+      "furigana": "ちゅうもん",
+      "meaning": "order",
+      "example": "ご注文を確認します。",
+      "translation": "I will confirm your order.",
+      "level": "",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "注文",
+        "ちゅうもん",
+        "order",
+        ""
+      ]
+    },
+    {
+      "id": "word-042",
+      "word": "利用者",
+      "kanji": "利用者",
+      "kana": "りようしゃ",
+      "furigana": "りようしゃ",
+      "meaning": "service user",
+      "example": "利用者の希望を確認します。",
+      "translation": "We confirm the service user's preference.",
+      "level": "",
+      "partOfSpeech": "noun",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "利用者",
+        "りようしゃ",
+        "service user",
+        ""
+      ]
+    },
+    {
+      "id": "word-043",
+      "word": "手すり",
+      "kanji": "手すり",
+      "kana": "てすり",
+      "furigana": "てすり",
+      "meaning": "handrail",
+      "example": "廊下に手すりがあります。",
+      "translation": "There is a handrail in the corridor.",
+      "level": "",
+      "partOfSpeech": "noun",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "手すり",
+        "てすり",
+        "handrail",
+        ""
+      ]
+    },
+    {
+      "id": "word-044",
+      "word": "収穫",
+      "kanji": "収穫",
+      "kana": "しゅうかく",
+      "furigana": "しゅうかく",
+      "meaning": "harvest",
+      "example": "今日は三番の列を収穫します。",
+      "translation": "Today we harvest row three.",
+      "level": "",
+      "partOfSpeech": "noun; する-verb",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "収穫",
+        "しゅうかく",
+        "harvest",
+        ""
+      ]
+    },
+    {
+      "id": "word-045",
+      "word": "苗",
+      "kanji": "苗",
+      "kana": "なえ",
+      "furigana": "なえ",
+      "meaning": "seedling",
+      "example": "苗を丁寧に植えます。",
+      "translation": "We plant the seedlings carefully.",
+      "level": "",
+      "partOfSpeech": "noun",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "苗",
+        "なえ",
+        "seedling",
+        ""
+      ]
+    },
+    {
+      "id": "word-046",
+      "word": "種",
+      "kanji": "種",
+      "kana": "たね",
+      "furigana": "たね",
+      "meaning": "seed",
+      "example": "袋に種が入っています。",
+      "translation": "The bag contains seeds.",
+      "level": "",
+      "partOfSpeech": "noun",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "種",
+        "たね",
+        "seed",
+        ""
+      ]
+    },
+    {
+      "id": "word-047",
+      "word": "氏名",
+      "kanji": "氏名",
+      "kana": "しめい",
+      "furigana": "しめい",
+      "meaning": "full name",
+      "example": "ここに氏名を書いてください。",
+      "translation": "Please write your full name here.",
+      "level": "",
+      "partOfSpeech": "noun",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "氏名",
+        "しめい",
+        "full name",
+        ""
+      ]
+    },
+    {
+      "id": "word-048",
+      "word": "住所",
+      "kanji": "住所",
+      "kana": "じゅうしょ",
+      "furigana": "じゅうしょ",
+      "meaning": "address",
+      "example": "住所を確認しました。",
+      "translation": "I confirmed the address.",
+      "level": "",
+      "partOfSpeech": "noun",
+      "difficulty": 2,
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "住所",
+        "じゅうしょ",
+        "address",
+        ""
+      ]
+    }
+  ],
+  "kanji": [
+    {
+      "id": "kanji-001",
+      "character": "水",
+      "onyomi": "スイ",
+      "kunyomi": "みず",
+      "meaning": "water",
+      "compounds": "水曜日（すいようび）Wednesday; 水（みず）water",
+      "example": "水を飲みます。",
+      "translation": "I drink water.",
+      "level": "N5",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "水",
+        "water",
+        "スイ",
+        "みず"
+      ]
+    },
+    {
+      "id": "kanji-002",
+      "character": "日",
+      "onyomi": "ニチ・ジツ",
+      "kunyomi": "ひ・か",
+      "meaning": "day; sun",
+      "compounds": "日曜日（にちようび）Sunday; 毎日（まいにち）every day",
+      "example": "日曜日に休みます。",
+      "translation": "I rest on Sunday.",
+      "level": "N5",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "日",
+        "day; sun",
+        "ニチ・ジツ",
+        "ひ・か"
+      ]
+    },
+    {
+      "id": "kanji-003",
+      "character": "学",
+      "onyomi": "ガク",
+      "kunyomi": "まなぶ",
+      "meaning": "learn; study",
+      "compounds": "学校（がっこう）school; 学生（がくせい）student",
+      "example": "学校で日本語を学びます。",
+      "translation": "I learn Japanese at school.",
+      "level": "N5",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "学",
+        "learn; study",
+        "ガク",
+        "まなぶ"
+      ]
+    },
+    {
+      "id": "kanji-004",
+      "character": "時",
+      "onyomi": "ジ",
+      "kunyomi": "とき",
+      "meaning": "time; hour",
+      "compounds": "八時（はちじ）eight o'clock; 時間（じかん）time",
+      "example": "八時に出発します。",
+      "translation": "We leave at eight.",
+      "level": "N5",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "時",
+        "time; hour",
+        "ジ",
+        "とき"
+      ]
+    },
+    {
+      "id": "kanji-005",
+      "character": "急",
+      "onyomi": "キュウ",
+      "kunyomi": "いそぐ",
+      "meaning": "hurry; urgent",
+      "compounds": "急ぐ（いそぐ）hurry; 急行（きゅうこう）express train",
+      "example": "駅へ急ぎます。",
+      "translation": "I hurry to the station.",
+      "level": "N4",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "急",
+        "hurry; urgent",
+        "キュウ",
+        "いそぐ"
+      ]
+    },
+    {
+      "id": "kanji-006",
+      "character": "病",
+      "onyomi": "ビョウ",
+      "kunyomi": "やむ・やまい",
+      "meaning": "illness",
+      "compounds": "病院（びょういん）hospital; 病気（びょうき）illness",
+      "example": "病院は駅の近くです。",
+      "translation": "The hospital is near the station.",
+      "level": "N4",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "病",
+        "illness",
+        "ビョウ",
+        "やむ・やまい"
+      ]
+    },
+    {
+      "id": "kanji-007",
+      "character": "予",
+      "onyomi": "ヨ",
+      "kunyomi": "—",
+      "meaning": "beforehand",
+      "compounds": "予約（よやく）reservation; 予定（よてい）plan",
+      "example": "予定を確認します。",
+      "translation": "I check the plan.",
+      "level": "N4",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "予",
+        "beforehand",
+        "ヨ",
+        "—"
+      ]
+    },
+    {
+      "id": "kanji-008",
+      "character": "院",
+      "onyomi": "イン",
+      "kunyomi": "—",
+      "meaning": "institution",
+      "compounds": "病院（びょういん）hospital; 大学院（だいがくいん）graduate school",
+      "example": "病院で予約をしました。",
+      "translation": "I made an appointment at the hospital.",
+      "level": "N4",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "院",
+        "institution",
+        "イン",
+        "—"
+      ]
+    },
+    {
+      "id": "kanji-009",
+      "character": "相",
+      "onyomi": "ソウ・ショウ",
+      "kunyomi": "あい",
+      "meaning": "mutual; appearance",
+      "compounds": "相談（そうだん）consultation; 相手（あいて）other person",
+      "example": "先生に相談しました。",
+      "translation": "I consulted the teacher.",
+      "level": "N3",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "相",
+        "mutual; appearance",
+        "ソウ・ショウ",
+        "あい"
+      ]
+    },
+    {
+      "id": "kanji-010",
+      "character": "談",
+      "onyomi": "ダン",
+      "kunyomi": "—",
+      "meaning": "talk; discussion",
+      "compounds": "相談（そうだん）consultation; 面談（めんだん）interview",
+      "example": "午後に面談があります。",
+      "translation": "There is an interview in the afternoon.",
+      "level": "N3",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "談",
+        "talk; discussion",
+        "ダン",
+        "—"
+      ]
+    },
+    {
+      "id": "kanji-011",
+      "character": "約",
+      "onyomi": "ヤク",
+      "kunyomi": "—",
+      "meaning": "promise; approximate",
+      "compounds": "約束（やくそく）promise; 予約（よやく）reservation",
+      "example": "約束を守ります。",
+      "translation": "I keep my promise.",
+      "level": "N3",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "約",
+        "promise; approximate",
+        "ヤク",
+        "—"
+      ]
+    },
+    {
+      "id": "kanji-012",
+      "character": "変",
+      "onyomi": "ヘン",
+      "kunyomi": "かわる・かえる",
+      "meaning": "change",
+      "compounds": "変更（へんこう）change; 変化（へんか）change in state",
+      "example": "時刻が変更されました。",
+      "translation": "The time has been changed.",
+      "level": "N3",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "変",
+        "change",
+        "ヘン",
+        "かわる・かえる"
+      ]
+    },
+    {
+      "id": "kanji-013",
+      "character": "柔",
+      "onyomi": "ジュウ・ニュウ",
+      "kunyomi": "やわらかい",
+      "meaning": "soft; flexible",
+      "compounds": "柔軟（じゅうなん）flexible; 柔道（じゅうどう）judo",
+      "example": "柔軟な考え方が必要です。",
+      "translation": "Flexible thinking is necessary.",
+      "level": "N2",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "柔",
+        "soft; flexible",
+        "ジュウ・ニュウ",
+        "やわらかい"
+      ]
+    },
+    {
+      "id": "kanji-014",
+      "character": "軟",
+      "onyomi": "ナン",
+      "kunyomi": "やわらかい",
+      "meaning": "soft",
+      "compounds": "柔軟（じゅうなん）flexibility; 軟化（なんか）softening",
+      "example": "態度が軟化しました。",
+      "translation": "The attitude softened.",
+      "level": "N2",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "軟",
+        "soft",
+        "ナン",
+        "やわらかい"
+      ]
+    },
+    {
+      "id": "kanji-015",
+      "character": "貢",
+      "onyomi": "コウ・ク",
+      "kunyomi": "みつぐ",
+      "meaning": "contribute",
+      "compounds": "貢献（こうけん）contribution",
+      "example": "地域に貢献します。",
+      "translation": "I contribute to the community.",
+      "level": "N2",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "貢",
+        "contribute",
+        "コウ・ク",
+        "みつぐ"
+      ]
+    },
+    {
+      "id": "kanji-016",
+      "character": "慎",
+      "onyomi": "シン",
+      "kunyomi": "つつしむ",
+      "meaning": "careful; restrained",
+      "compounds": "慎重（しんちょう）careful; 慎む（つつしむ）refrain",
+      "example": "慎重に判断します。",
+      "translation": "We judge carefully.",
+      "level": "N2",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "慎",
+        "careful; restrained",
+        "シン",
+        "つつしむ"
+      ]
+    },
+    {
+      "id": "kanji-017",
+      "character": "緻",
+      "onyomi": "チ",
+      "kunyomi": "—",
+      "meaning": "fine; detailed",
+      "compounds": "緻密（ちみつ）meticulous; 精緻（せいち）elaborate",
+      "example": "緻密な計画です。",
+      "translation": "It is a meticulous plan.",
+      "level": "N1",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "緻",
+        "fine; detailed",
+        "チ",
+        "—"
+      ]
+    },
+    {
+      "id": "kanji-018",
+      "character": "妥",
+      "onyomi": "ダ",
+      "kunyomi": "—",
+      "meaning": "appropriate",
+      "compounds": "妥当（だとう）reasonable; 妥協（だきょう）compromise",
+      "example": "妥当な結論だと思います。",
+      "translation": "I think the conclusion is reasonable.",
+      "level": "N1",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "妥",
+        "appropriate",
+        "ダ",
+        "—"
+      ]
+    },
+    {
+      "id": "kanji-019",
+      "character": "懸",
+      "onyomi": "ケン・ケ",
+      "kunyomi": "かける・かかる",
+      "meaning": "suspend; concern",
+      "compounds": "懸念（けねん）concern; 懸命（けんめい）earnest",
+      "example": "懸念を伝えました。",
+      "translation": "I communicated my concern.",
+      "level": "N1",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "懸",
+        "suspend; concern",
+        "ケン・ケ",
+        "かける・かかる"
+      ]
+    },
+    {
+      "id": "kanji-020",
+      "character": "是",
+      "onyomi": "ゼ",
+      "kunyomi": "—",
+      "meaning": "right; this",
+      "compounds": "是正（ぜせい）correction; 是非（ぜひ）by all means; right and wrong",
+      "example": "問題の是正を求めます。",
+      "translation": "We request correction of the problem.",
+      "level": "N1",
+      "copyrightStatus": "original",
+      "searchTerms": [
+        "是",
+        "right; this",
+        "ゼ",
+        "—"
+      ]
+    }
+  ],
+  "sswFields": [
+    {
+      "id": "food-service",
+      "title": "Food Service",
+      "subtitle": "Orders, ingredients, and clear workplace communication",
+      "overview": "Practice the Japanese used to confirm orders, read a kitchen notice, and ask about ingredients. These original scenarios introduce language and terminology; they do not constitute a full industry skill course or eligibility advice.",
+      "topics": [
+        "Orders and quantities",
+        "Ingredients and confirmation",
+        "Workplace notices",
+        "Procedure reading"
+      ],
+      "sourceIds": [
+        "ssw-support"
+      ],
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "nursing-care",
+      "title": "Nursing Care",
+      "subtitle": "Respectful requests, equipment words, and clarification",
+      "overview": "Build language for respectful offers, understanding a service user's preference, and confirming an unfamiliar instruction. Real care follows professional training and each person's care plan.",
+      "topics": [
+        "Care equipment vocabulary",
+        "Respectful communication",
+        "Clarifying instructions",
+        "Record terminology"
+      ],
+      "sourceIds": [
+        "ssw-support"
+      ],
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "agriculture",
+      "title": "Agriculture",
+      "subtitle": "Seeds, seedlings, harvests, and daily work notes",
+      "overview": "Learn agricultural terms and read simple task assignments. Practice asking for equipment instructions and understanding a supervisor's message. Real procedures depend on the equipment and farm.",
+      "topics": [
+        "Crop vocabulary",
+        "Daily work notes",
+        "Instruction requests",
+        "Break announcements"
+      ],
+      "sourceIds": [
+        "ssw-support"
+      ],
+      "enabled": true,
+      "order": 3
+    }
+  ],
+  "sources": [
+    {
+      "id": "jlpt-structure",
+      "organization": "The Japan Foundation / Japan Educational Exchanges and Services",
+      "title": "JLPT test sections and items",
+      "officialDomain": "jlpt.jp",
+      "url": "https://www.jlpt.jp/e/guideline/testsections.html",
+      "exam": "jlpt",
+      "examType": "jlpt",
+      "lastChecked": "2026-10-06",
+      "lastVerified": "2026-10-06",
+      "active": true,
+      "notes": "Organizer information about sections and timing. Check local hosts separately for registration and schedules. No question text was copied."
+    },
+    {
+      "id": "jpt-structure",
+      "organization": "JPT examination organizer",
+      "title": "JPT test question composition",
+      "officialDomain": "jptest.jp",
+      "url": "https://www.jptest.jp/en/test/composition.php",
+      "exam": "jpt",
+      "examType": "jpt",
+      "lastChecked": "2026-10-06",
+      "lastVerified": "2026-10-06",
+      "active": true,
+      "notes": "Organizer reference for section composition and timing. Practice accuracy does not reproduce the official scaled score."
+    },
+    {
+      "id": "jft-about",
+      "organization": "The Japan Foundation",
+      "title": "About the JFT-Basic",
+      "officialDomain": "jpf.go.jp",
+      "url": "https://www.jpf.go.jp/jft-basic/e/about/index.html",
+      "exam": "jft",
+      "examType": "jft",
+      "lastChecked": "2026-10-06",
+      "lastVerified": "2026-10-06",
+      "active": true,
+      "notes": "Official test overview. Check the organizer and test provider for current procedures and schedules."
+    },
+    {
+      "id": "ssw-support",
+      "organization": "Immigration Services Agency of Japan",
+      "title": "Support website for the Specified Skilled Worker program",
+      "officialDomain": "ssw.go.jp",
+      "url": "https://www.ssw.go.jp/en/",
+      "exam": "ssw",
+      "examType": "ssw",
+      "lastChecked": "2026-10-06",
+      "lastVerified": "2026-10-06",
+      "active": true,
+      "notes": "Government entry point for current system and test information. The starter study fields are a content selection, not a complete current legal field list."
+    }
+  ],
+  "examConfigs": [
+    {
+      "id": "jlpt-n5",
+      "exam": "jlpt",
+      "level": "N5",
+      "enabled": true,
+      "title": "JLPT N5",
+      "sections": [
+        {
+          "name": "Vocabulary",
+          "minutes": 20
+        },
+        {
+          "name": "Grammar + Reading",
+          "minutes": 40
+        },
+        {
+          "name": "Listening",
+          "minutes": 30
+        }
+      ],
+      "sourceId": "jlpt-structure",
+      "lastVerified": "2026-10-06",
+      "notes": "Organizer reference timing. The starter bank cannot provide a full official-length mock. Listening requires recorded audio."
+    },
+    {
+      "id": "jlpt-n4",
+      "exam": "jlpt",
+      "level": "N4",
+      "enabled": true,
+      "title": "JLPT N4",
+      "sections": [
+        {
+          "name": "Vocabulary",
+          "minutes": 25
+        },
+        {
+          "name": "Grammar + Reading",
+          "minutes": 55
+        },
+        {
+          "name": "Listening",
+          "minutes": 35
+        }
+      ],
+      "sourceId": "jlpt-structure",
+      "lastVerified": "2026-10-06",
+      "notes": "Organizer reference timing. The starter bank cannot provide a full official-length mock. Listening requires recorded audio."
+    },
+    {
+      "id": "jlpt-n3",
+      "exam": "jlpt",
+      "level": "N3",
+      "enabled": true,
+      "title": "JLPT N3",
+      "sections": [
+        {
+          "name": "Vocabulary",
+          "minutes": 30
+        },
+        {
+          "name": "Grammar + Reading",
+          "minutes": 70
+        },
+        {
+          "name": "Listening",
+          "minutes": 40
+        }
+      ],
+      "sourceId": "jlpt-structure",
+      "lastVerified": "2026-10-06",
+      "notes": "Organizer reference timing. The starter bank cannot provide a full official-length mock. Listening requires recorded audio."
+    },
+    {
+      "id": "jlpt-n2",
+      "exam": "jlpt",
+      "level": "N2",
+      "enabled": true,
+      "title": "JLPT N2",
+      "sections": [
+        {
+          "name": "Language Knowledge + Reading",
+          "minutes": 105
+        },
+        {
+          "name": "Listening",
+          "minutes": 50
+        }
+      ],
+      "sourceId": "jlpt-structure",
+      "lastVerified": "2026-10-06",
+      "notes": "Organizer reference timing. The starter bank cannot provide a full official-length mock. Listening requires recorded audio."
+    },
+    {
+      "id": "jlpt-n1",
+      "exam": "jlpt",
+      "level": "N1",
+      "enabled": true,
+      "title": "JLPT N1",
+      "sections": [
+        {
+          "name": "Language Knowledge + Reading",
+          "minutes": 110
+        },
+        {
+          "name": "Listening",
+          "minutes": 55
+        }
+      ],
+      "sourceId": "jlpt-structure",
+      "lastVerified": "2026-10-06",
+      "notes": "Organizer reference timing. The starter bank cannot provide a full official-length mock. Listening requires recorded audio."
+    },
+    {
+      "id": "jpt",
+      "exam": "jpt",
+      "level": "",
+      "title": "JPT",
+      "enabled": true,
+      "sections": [
+        {
+          "name": "Listening",
+          "minutes": 45,
+          "questionCount": 100
+        },
+        {
+          "name": "Reading",
+          "minutes": 50,
+          "questionCount": 100
+        }
+      ],
+      "sourceId": "jpt-structure",
+      "lastVerified": "2026-10-06",
+      "notes": "Practice Estimate — Not an Official JPT Score. Listening length may vary. No complete listening pack is bundled."
+    },
+    {
+      "id": "jft",
+      "exam": "jft",
+      "level": "",
+      "title": "JFT-Basic",
+      "enabled": true,
+      "sections": [
+        {
+          "name": "Script and Vocabulary"
+        },
+        {
+          "name": "Conversation and Expression"
+        },
+        {
+          "name": "Listening Comprehension"
+        },
+        {
+          "name": "Reading Comprehension"
+        }
+      ],
+      "sourceId": "jft-about",
+      "lastVerified": "2026-10-06",
+      "notes": "Learning-section labels; verify current organizer test details. No complete listening pack is bundled."
+    },
+    {
+      "id": "ssw",
+      "exam": "ssw",
+      "level": "",
+      "title": "SSW",
+      "enabled": true,
+      "sourceId": "ssw-support",
+      "lastVerified": "2026-10-06",
+      "notes": "Field metadata is editable. No single timing or legal field-count assumption applies across all field exams."
+    }
+  ],
+  "contentNotice": "Original starter collection. Levels are editorial estimates. Independent educator and native-speaker review required before public release. Listening material is transcript study; recorded audio is not bundled."
+}

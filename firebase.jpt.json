@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "site": "michi-jpt-media-20261013",
+    "public": "hosting/jpt-media/public",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "headers": [
+      {"source": "/jpt/**", "headers": [{"key": "Cache-Control", "value": "public,max-age=3600"}, {"key": "Access-Control-Allow-Origin", "value": "*"}]},
+      {"source": "/ATTRIBUTION.txt", "headers": [{"key": "Cache-Control", "value": "public,max-age=3600"}, {"key": "Access-Control-Allow-Origin", "value": "*"}]}
+    ]
+  },
+  "firestore": {"rules": "firestore.rules", "indexes": "firestore.indexes.json"}
+}

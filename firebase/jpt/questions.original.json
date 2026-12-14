@@ -1,0 +1,902 @@
+{
+  "schemaVersion": 2,
+  "revision": "michi-original-20261214-v2",
+  "mediaBaseUrl": "https://michi-jpt-media-20261013.web.app",
+  "rightsStatement": "All question wording, illustrations and speech scripts in this dataset were authored for Michi. No YBM content was imported. Synthetic speech uses Mei/Open JTalk; see hosted ATTRIBUTION.txt.",
+  "questions": [
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-001",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 1,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 3,
+      "promptText": "天気予報で聞きました。明日は雨が降る（　）です。",
+      "options": [
+        "つもり",
+        "そう",
+        "ところ",
+        "ため"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "A plain verb + そうです reports something you heard.",
+        "ne": "साधारण क्रियारूपपछि そうです राख्दा सुनेको कुरा बताइन्छ।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-002",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 2,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 3,
+      "promptText": "日本に来てから、一度も富士山を見た（　）がありません。",
+      "options": [
+        "もの",
+        "よう",
+        "こと",
+        "はず"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "た-form + ことがある describes an experience. ことがありません means no such experience.",
+        "ne": "た रूप + ことがある ले अनुभव जनाउँछ। ことがありません ले त्यस्तो अनुभव छैन भन्छ।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-003",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 3,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 3,
+      "promptText": "忘れない（　）、手帳に書いておきます。",
+      "options": [
+        "ような",
+        "ための",
+        "ことの",
+        "ように"
+      ],
+      "correctIndex": 3,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "ないように expresses a goal of preventing an action: so that I do not forget.",
+        "ne": "ないように ले काम नहोस् भन्ने उद्देश्य जनाउँछ: नबिर्सियोस् भनेर।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-004",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 4,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 3,
+      "promptText": "このボタンを押す（　）、ドアが自動で開きます。",
+      "options": [
+        "と",
+        "ながら",
+        "ため",
+        "ばかり"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "と describes an automatic or regular result: press the button and the door opens.",
+        "ne": "と ले स्वाभाविक वा नियमित परिणाम जनाउँछ: बटन थिच्दा ढोका खुल्छ।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-005",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 5,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 3,
+      "promptText": "約束の時間に遅れない（　）、早く出発しましょう。",
+      "options": [
+        "そうで",
+        "ために",
+        "ながら",
+        "ところで"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "ないために gives a purpose: to avoid being late.",
+        "ne": "ないために ले उद्देश्य जनाउँछ: ढिलो नहोस् भनेर।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-006",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 6,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 3,
+      "promptText": "部長は今、電話をして（　）です。",
+      "options": [
+        "みる",
+        "おく",
+        "いるところ",
+        "しまう"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "ているところです means an action is in progress right now.",
+        "ne": "ているところです ले अहिले नै काम भइरहेको छ भन्ने जनाउँछ।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-007",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 7,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 3,
+      "promptText": "この漢字は難し（　）て、読めません。",
+      "options": [
+        "すぎ",
+        "そう",
+        "がり",
+        "らし"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "Adjective stem + すぎる means too much: 難しすぎる, too difficult.",
+        "ne": "विशेषणको मूलपछि すぎる राख्दा अत्यधिक भन्ने अर्थ हुन्छ: अति गाह्रो।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-008",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 8,
+      "questionType": "normal",
+      "category": "reading",
+      "marksPerQuestion": 3,
+      "promptText": "「財布を電車に忘れてしまいました。」話し手の気持ちはどれですか。",
+      "options": [
+        "楽しみにしています",
+        "ほっとしています",
+        "うれしいです",
+        "困っています"
+      ],
+      "correctIndex": 3,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "てしまいました can express regret about an unwanted completed action. Losing a wallet causes trouble.",
+        "ne": "てしまいました ले अनिच्छित काम भइसकेकोमा पछुतो जनाउन सक्छ। पर्स छुट्दा समस्या हुन्छ।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-009",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 9,
+      "questionType": "normal",
+      "category": "reading",
+      "marksPerQuestion": 3,
+      "promptText": "今日は大切な約束があります。残業を頼まれましたが、できません。\nこの人は今日、どうしますか。",
+      "options": [
+        "残業をします",
+        "約束へ行きます",
+        "会社に泊まります",
+        "約束を忘れます"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "The person cannot work overtime because they have an important appointment.",
+        "ne": "महत्त्वपूर्ण भेट भएकाले उनी अतिरिक्त काम गर्न सक्दैनन् र भेटमा जान्छन्।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-010",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 10,
+      "questionType": "imageAudio",
+      "marksPerQuestion": 3,
+      "promptText": "時刻を見て、音声の質問に答えてください。",
+      "options": [
+        "四十分",
+        "四十五分",
+        "五十分",
+        "六十分"
+      ],
+      "correctIndex": 2,
+      "imagePath": "/jpt/N4/images/michi-jpt-n4-010.png",
+      "audioPath": "/jpt/N4/audio/michi-jpt-n4-010.mp3",
+      "explanation": {
+        "en": "From 08:15 to 09:05 is 50 minutes: 45 minutes to 09:00 plus 5 minutes.",
+        "ne": "८:१५ देखि ९:०५ सम्म ५० मिनेट हुन्छ: ९ बजेसम्म ४५ मिनेट र थप ५ मिनेट।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-011",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 11,
+      "questionType": "imageAudio",
+      "marksPerQuestion": 3,
+      "promptText": "店の案内を見て、音声の質問に答えてください。",
+      "options": [
+        "はい、十時からです。",
+        "はい、十八時までです。",
+        "いいえ、明日は休みです。",
+        "いいえ、今日は休みです。"
+      ],
+      "correctIndex": 2,
+      "imagePath": "/jpt/N4/images/michi-jpt-n4-011.png",
+      "audioPath": "/jpt/N4/audio/michi-jpt-n4-011.mp3",
+      "explanation": {
+        "en": "Tomorrow is Tuesday. The sign says the shop is closed on Tuesdays, so it is closed tomorrow.",
+        "ne": "आज सोमबार भएकाले भोलि मंगलबार हो। पसल मंगलबार बन्द हुने भएकाले भोलि जान मिल्दैन।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-012",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 12,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 3,
+      "promptText": "雨がやんだ（　）、散歩に出かけましょう。",
+      "options": [
+        "ながら",
+        "ばかり",
+        "ら",
+        "のに"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "た-form + ら gives a condition: when the rain stops.",
+        "ne": "た रूप + ら ले सर्त जनाउँछ: पानी रोकिएपछि।"
+      },
+      "releaseStage": "final"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-013",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 13,
+      "questionType": "normal",
+      "category": "reading",
+      "marksPerQuestion": 3,
+      "promptText": "この薬は、一日に二回、食事の後で飲んでください。\nいつ薬を飲みますか。",
+      "options": [
+        "食事の前に二回",
+        "寝る前に一回",
+        "食事の後に一日二回",
+        "一時間ごと"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "The instructions say twice a day, after meals.",
+        "ne": "निर्देशनअनुसार औषधि दिनमा दुई पटक खाना खाएपछि खानुपर्छ।"
+      },
+      "releaseStage": "final"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-014",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 14,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 3,
+      "promptText": "アパートの窓から、海が（　）。",
+      "options": [
+        "見えます",
+        "見せます",
+        "見ます",
+        "見ています"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "見える describes something being visible. It takes が for the visible thing.",
+        "ne": "見える ले कुनै कुरा देखिने अवस्था जनाउँछ। देखिने वस्तुसँग が प्रयोग हुन्छ।"
+      },
+      "releaseStage": "final"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n4-015",
+      "level": "N4",
+      "hasStar": false,
+      "sourceTest": "michi-original-elementary-n4-20261211",
+      "sourceQuestionNo": 15,
+      "questionType": "imageAudio",
+      "marksPerQuestion": 3,
+      "promptText": "路線図を見て、音声の質問に答えてください。",
+      "options": [
+        "十四時十八分",
+        "十四時二十分",
+        "十四時二十二分",
+        "十四時二十四分"
+      ],
+      "correctIndex": 3,
+      "imagePath": "/jpt/N4/images/michi-jpt-n4-015.png",
+      "audioPath": "/jpt/N4/audio/michi-jpt-n4-015.mp3",
+      "explanation": {
+        "en": "10 minutes travelling + 6 waiting + 8 travelling = 24 minutes, so arrival is 14:24.",
+        "ne": "यात्रा १० मिनेट, प्रतीक्षा ६ मिनेट र अर्को यात्रा ८ मिनेट गरी २४ मिनेट लाग्छ। पुग्ने समय १४:२४ हो।"
+      },
+      "releaseStage": "final"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-001",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 1,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 2,
+      "promptText": "毎朝、七時（　）起きます。",
+      "options": [
+        "を",
+        "に",
+        "が",
+        "と"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "Use に with a specific time: 七時に起きます.",
+        "ne": "निश्चित समय बताउँदा に प्रयोग हुन्छ: 七時に起きます।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-002",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 2,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 2,
+      "promptText": "この白いかさは、私（　）です。",
+      "options": [
+        "の",
+        "を",
+        "へ",
+        "で"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "の can replace a possessed noun: 私の means mine.",
+        "ne": "の ले स्वामित्व जनाउँछ। 私の को अर्थ मेरो हो।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-003",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 3,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 2,
+      "promptText": "昨日、友達と公園（　）行きました。",
+      "options": [
+        "の",
+        "が",
+        "へ",
+        "と"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "へ marks the destination of 行く.",
+        "ne": "へ ले 行く क्रियाको गन्तव्य जनाउँछ।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-004",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 4,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 2,
+      "promptText": "「これは（　）ですか。」「りんごです。」",
+      "options": [
+        "いつ",
+        "だれ",
+        "どこ",
+        "何"
+      ],
+      "correctIndex": 3,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "何 asks what something is. The reply names an apple.",
+        "ne": "何 ले के हो भनेर सोध्छ। उत्तरमा स्याउको नाम दिइएको छ।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-005",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 5,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 2,
+      "promptText": "「食べます」の辞書形はどれですか。",
+      "options": [
+        "食べた",
+        "食べる",
+        "食べて",
+        "食べない"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "The dictionary form of 食べます is 食べる.",
+        "ne": "食べます को शब्दकोश रूप 食べる हो।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-006",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 6,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 2,
+      "promptText": "「寒いです」の過去の形を選んでください。",
+      "options": [
+        "寒いでした",
+        "寒かったです",
+        "寒くです",
+        "寒いかった"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "An い-adjective changes its final い to かった in the past.",
+        "ne": "い विशेषणको भूतकालमा अन्तिम い लाई かった बनाइन्छ।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-007",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 7,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 2,
+      "promptText": "教室で写真を撮って（　）ですか。",
+      "options": [
+        "いい",
+        "いる",
+        "ある",
+        "なる"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "て-form + もいい asks permission; 撮っていいですか is also a natural shortened form.",
+        "ne": "て रूपपछि いいですか राखेर अनुमति सोध्न सकिन्छ।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-008",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 8,
+      "questionType": "normal",
+      "category": "reading",
+      "marksPerQuestion": 2,
+      "promptText": "月曜日の次の日は何曜日ですか。",
+      "options": [
+        "水曜日",
+        "日曜日",
+        "土曜日",
+        "火曜日"
+      ],
+      "correctIndex": 3,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "Tuesday, 火曜日, is the day after Monday.",
+        "ne": "सोमबारपछिको दिन मंगलबार, 火曜日, हो।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-009",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 9,
+      "questionType": "normal",
+      "category": "reading",
+      "marksPerQuestion": 2,
+      "promptText": "三百円のノートを二冊買います。全部でいくらですか。",
+      "options": [
+        "三百円",
+        "五百円",
+        "六百円",
+        "九百円"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "300 yen × 2 notebooks = 600 yen.",
+        "ne": "३०० येनका दुई कापीको मूल्य ६०० येन हुन्छ।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-010",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 10,
+      "questionType": "imageAudio",
+      "marksPerQuestion": 2,
+      "promptText": "絵を見て、音声の質問に答えてください。",
+      "options": [
+        "一つ",
+        "二つ",
+        "三つ",
+        "四つ"
+      ],
+      "correctIndex": 2,
+      "imagePath": "/jpt/N5/images/michi-jpt-n5-010.png",
+      "audioPath": "/jpt/N5/audio/michi-jpt-n5-010.mp3",
+      "explanation": {
+        "en": "There are three red apples and one green apple. Count only the red apples.",
+        "ne": "चित्रमा तीन रातो र एउटा हरियो स्याउ छन्। रातो स्याउ मात्र गन्नुहोस्।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-011",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 11,
+      "questionType": "imageAudio",
+      "marksPerQuestion": 2,
+      "promptText": "時計を見て、音声の質問に答えてください。",
+      "options": [
+        "七時",
+        "七時半",
+        "八時半",
+        "六時半"
+      ],
+      "correctIndex": 1,
+      "imagePath": "/jpt/N5/images/michi-jpt-n5-011.png",
+      "audioPath": "/jpt/N5/audio/michi-jpt-n5-011.mp3",
+      "explanation": {
+        "en": "The minute hand points to 6, and the hour hand is halfway between 7 and 8: 7:30.",
+        "ne": "मिनेट सुई ६ मा र घण्टा सुई ७ र ८ को बीचमा छ। समय साढे सात हो।"
+      },
+      "releaseStage": "pilot"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-012",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 12,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 2,
+      "promptText": "ここは図書館です。大きな声で話さ（　）ください。",
+      "options": [
+        "ないで",
+        "なくて",
+        "ないと",
+        "ないに"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "ないでください politely asks someone not to do an action.",
+        "ne": "ないでください ले कुनै काम नगर्न विनम्र अनुरोध गर्छ।"
+      },
+      "releaseStage": "final"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-013",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 13,
+      "questionType": "normal",
+      "category": "grammar",
+      "marksPerQuestion": 2,
+      "promptText": "猫は箱の中に（　）。",
+      "options": [
+        "あります",
+        "います",
+        "します",
+        "読みます"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "Use います for the existence of people and animals.",
+        "ne": "मानिस र जनावरको अस्तित्व बताउन います प्रयोग हुन्छ।"
+      },
+      "releaseStage": "final"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-014",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 14,
+      "questionType": "normal",
+      "category": "reading",
+      "marksPerQuestion": 2,
+      "promptText": "ミナさんは学校へ行く日は、バスに乗ります。日曜日は学校へ行きません。\nミナさんは日曜日に学校へ行きますか。",
+      "options": [
+        "バスで行きます",
+        "友達と行きます",
+        "はい、行きます",
+        "いいえ、行きません"
+      ],
+      "correctIndex": 3,
+      "imagePath": null,
+      "audioPath": null,
+      "explanation": {
+        "en": "The passage explicitly says she does not go to school on Sunday.",
+        "ne": "अनुच्छेदमा उनी आइतबार विद्यालय जाँदिनन् भनिएको छ।"
+      },
+      "releaseStage": "final"
+    },
+    {
+      "exam": "JPT",
+      "isActive": true,
+      "sourceType": "original",
+      "rightsStatus": "original",
+      "copyrightNotice": "Original Michi practice question; not an official JPT/YBM item.",
+      "id": "michi-jpt-n5-015",
+      "level": "N5",
+      "hasStar": true,
+      "sourceTest": "michi-original-elementary-n5-20261211",
+      "sourceQuestionNo": 15,
+      "questionType": "imageAudio",
+      "marksPerQuestion": 2,
+      "promptText": "絵を見て、音声の質問に答えてください。",
+      "options": [
+        "机の上",
+        "机の下",
+        "いすの上",
+        "いすの下"
+      ],
+      "correctIndex": 1,
+      "imagePath": "/jpt/N5/images/michi-jpt-n5-015.png",
+      "audioPath": "/jpt/N5/audio/michi-jpt-n5-015.mp3",
+      "explanation": {
+        "en": "The red bag is under the desk: 机の下.",
+        "ne": "रातो झोला टेबलमुनि छ: 机の下।"
+      },
+      "releaseStage": "final"
+    }
+  ]
+}

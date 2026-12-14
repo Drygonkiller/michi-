@@ -1,0 +1,19 @@
+{
+  "id": "michi-starter",
+  "title": "Michi · Starter collection",
+  "exam": "all",
+  "level": "all",
+  "category": "Mixed",
+  "version": 1,
+  "filePath": "content/michi-starter-v1.json.gz",
+  "fileSize": 37349,
+  "checksum": "4deb4f47c5d0a619a1f5bfaf729bf7526a638961492768e4d184c9550ac2a24b",
+  "questionCount": 100,
+  "published": true,
+  "isPublished": true,
+  "minimumAppVersion": "1.0.0",
+  "createdAt": "2026-10-06T00:00:00Z",
+  "releaseNotes": "100 original starter practice questions; four explanation languages; human/ licensed listening audio pending.",
+  "reviewStatus": "starter-reviewed",
+  "academicReviewRequired": true
+}

@@ -1,0 +1,47 @@
+{
+  "mediaBaseUrl": "https://michi-jpt-media-20261013.web.app",
+  "items": [
+    {
+      "id": "michi-jpt-n5-010",
+      "level": "N5",
+      "scene": "apples",
+      "text": "絵を見てください。赤いりんごは、いくつありますか。",
+      "releaseStage": "pilot"
+    },
+    {
+      "id": "michi-jpt-n5-011",
+      "level": "N5",
+      "scene": "clock",
+      "text": "時計を見てください。今、何時ですか。",
+      "releaseStage": "pilot"
+    },
+    {
+      "id": "michi-jpt-n5-015",
+      "level": "N5",
+      "scene": "desk",
+      "text": "赤いかばんは、どこにありますか。",
+      "releaseStage": "final"
+    },
+    {
+      "id": "michi-jpt-n4-010",
+      "level": "N4",
+      "scene": "bus",
+      "text": "このバスは、八時十五分に出発して、九時五分に着きます。何分かかりますか。",
+      "releaseStage": "pilot"
+    },
+    {
+      "id": "michi-jpt-n4-011",
+      "level": "N4",
+      "scene": "shop",
+      "text": "今日は月曜日です。この店は、火曜日が休みです。明日、この店に行けますか。",
+      "releaseStage": "pilot"
+    },
+    {
+      "id": "michi-jpt-n4-015",
+      "level": "N4",
+      "scene": "train",
+      "text": "十四時に、エー駅を出ます。ビー駅まで十分、そこで六分待って、シー駅まで八分です。シー駅には、何時に着きますか。",
+      "releaseStage": "final"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function signedIn() { return request.auth != null; }
+    function admin() {
+      return signedIn() && request.auth.token.admin == true
+        && firestore.exists(/databases/(default)/documents/admins/$(request.auth.uid))
+        && firestore.get(/databases/(default)/documents/admins/$(request.auth.uid)).data.enabled == true;
+    }
+    match /packages/{packageId}/{version}/{fileName} {
+      allow read: if firestore.exists(/databases/(default)/documents/content_manifests/$(packageId))
+        && firestore.get(/databases/(default)/documents/content_manifests/$(packageId)).data.isPublished == true
+        && firestore.get(/databases/(default)/documents/content_manifests/$(packageId)).data.version == int(version);
+      allow write: if false; // Trusted validation function is the only publisher.
+    }
+    match /staging/{uid}/{fileName} {
+      allow read, delete: if admin() && request.auth.uid == uid;
+      allow create, update: if admin() && request.auth.uid == uid
+        && request.resource.size <= 32 * 1024 * 1024
+        && request.resource.contentType in ['application/gzip', 'application/json'];
+    }
+    match /media/{packageId}/{allPaths=**} {
+      allow read: if firestore.exists(/databases/(default)/documents/content_manifests/$(packageId))
+        && firestore.get(/databases/(default)/documents/content_manifests/$(packageId)).data.isPublished == true;
+      allow write: if false; // Licensed/original assets uploaded by trusted seed tool.
+    }
+    match /users/{uid}/{allPaths=**} {
+      allow read, delete: if signedIn() && request.auth.uid == uid;
+      allow create, update: if signedIn() && request.auth.uid == uid
+        && request.resource.size <= 5 * 1024 * 1024
+        && request.resource.contentType in ['image/png', 'image/jpeg', 'image/webp'];
+    }
+    match /{allPaths=**} { allow read, write: if false; }
+  }
+}

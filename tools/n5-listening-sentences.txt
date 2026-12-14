@@ -1,0 +1,353 @@
+# Original Japanese/English listening pairs. A vertical bar separates lexical chunks.
+# A lexical chunk must match an N5 entry. A colon applies a checked inflection.
+# An @ chunk is a grammar-only particle or copula validated against the N5 grammar IDs.
+
+[breaks-and-drinks | de-place,o,mashita]
+今朝|台所|@で|牛乳|@を|飲む:past :: I drank milk in the kitchen this morning.
+午後|喫茶店|@で|紅茶|@を|飲む:past :: I drank black tea at a café in the afternoon.
+昨日|公園|@で|水|@を|飲む:past :: I drank water at the park yesterday.
+今朝|家|@で|コーヒー|@を|飲む:past :: I drank coffee at home this morning.
+昨日|食堂|@で|お茶|@を|飲む:past :: I drank green tea in the cafeteria yesterday.
+
+[shared-meals | to-with,o,mashita]
+兄|@と|朝ごはん|@を|食べる:past :: I ate breakfast with my older brother.
+姉|@と|お弁当|@を|食べる:past :: I ate a boxed lunch with my older sister.
+友達|@と|カレー|@を|食べる:past :: I ate curry with a friend.
+弟|@と|お菓子|@を|食べる:past :: I ate sweets with my younger brother.
+妹|@と|パン|@を|食べる:past :: I ate bread with my younger sister.
+
+[shopping | de-place,o,mashita]
+デパート|@で|傘|@を|買う:past :: I bought an umbrella at a department store.
+八百屋|@で|野菜|@を|買う:past :: I bought vegetables at a greengrocer's.
+駅|@で|切符|@を|買う:past :: I bought a ticket at the station.
+郵便局|@で|葉書|@を|買う:past :: I bought a postcard at the post office.
+店|@で|ノート|@を|買う:past :: I bought a notebook at a shop.
+
+[transport | de-means,ni-destination,masu]
+明日|地下鉄|@で|学校|@に|行く:polite :: Tomorrow I'll go to school by subway.
+今日|自転車|@で|図書館|@に|行く:polite :: Today I'll go to the library by bicycle.
+明日|タクシー|@で|ホテル|@に|行く:polite :: Tomorrow I'll go to the hotel by taxi.
+今日|バス|@で|病院|@に|行く:polite :: Today I'll go to the hospital by bus.
+明日|車|@で|公園|@に|行く:polite :: Tomorrow I'll go to the park by car.
+
+[outings | to-with,ni-destination,masu]
+日曜日|妹|@と|映画館|@に|行く:polite :: On Sunday I'll go to the cinema with my younger sister.
+土曜日|兄|@と|公園|@に|行く:polite :: On Saturday I'll go to the park with my older brother.
+月曜日|友達|@と|図書館|@に|行く:polite :: On Monday I'll go to the library with a friend.
+日曜日|両親|@と|レストラン|@に|行く:polite :: On Sunday I'll go to a restaurant with my parents.
+金曜日|姉|@と|喫茶店|@に|行く:polite :: On Friday I'll go to a café with my older sister.
+
+[loans-and-returns | ni-indirect-object,o,mashita]
+昨日|友達|@に|傘|@を|貸す:past :: I lent my friend an umbrella yesterday.
+今朝|先生|@に|ノート|@を|渡す:past :: I handed a notebook to the teacher this morning.
+昨日|兄|@に|カメラ|@を|返す:past :: I returned the camera to my older brother yesterday.
+今朝|姉|@に|辞書|@を|貸す:past :: I lent my older sister a dictionary this morning.
+昨日|妹|@に|かぎ|@を|渡す:past :: I handed a key to my younger sister yesterday.
+
+[object-locations | no,ni-location,ga-aru-ga-iru,masu]
+机|@の|下|@に|かばん|@が|ある:polite :: There is a bag under the desk.
+冷蔵庫|@の|中|@に|牛乳|@が|ある:polite :: There is milk inside the refrigerator.
+玄関|@の|外|@に|傘|@が|ある:polite :: There is an umbrella outside the entrance.
+テーブル|@の|上|@に|手紙|@が|ある:polite :: There is a letter on the table.
+ベッド|@の|横|@に|箱|@が|ある:polite :: There is a box beside the bed.
+
+[people-and-animals | no,ni-location,ga-aru-ga-iru,masu]
+庭|@の|木|@の|下|@に|猫|@が|いる:polite :: There is a cat under the tree in the garden.
+学校|@の|門|@の|前|@に|先生|@が|いる:polite :: There is a teacher in front of the school gate.
+池|@の|そば|@に|女の子|@が|いる:polite :: There is a girl beside the pond.
+店|@の|入口|@に|男の子|@が|いる:polite :: There is a boy at the shop entrance.
+駅|@の|出口|@に|おまわりさん|@が|いる:polite :: There is a police officer at the station exit.
+
+[class-and-work | no,wa,ni-time,masu]
+今日|@の|テスト|@は|午後|@に|始まる:polite :: Today's test starts in the afternoon.
+明日|@の|授業|@は|午前|@に|始まる:polite :: Tomorrow's class starts in the morning.
+土曜日|@の|仕事|@は|昼|@に|終る:polite :: Saturday's work ends at noon.
+明日|@の|パーティー|@は|夕方|@に|始まる:polite :: Tomorrow's party starts in the evening.
+今日|@の|練習|@は|夕方|@に|終る:polite :: Today's practice ends in the evening.
+
+[meeting-places | de-place,o,ni-indirect-object,masu]
+今晩|ホテル|@の|玄関|@で|友達|@を|待つ:polite :: I'll wait for my friend at the hotel entrance this evening.
+明日|駅|@の|出口|@で|姉|@に|会う:polite :: I'll meet my older sister at the station exit tomorrow.
+今日|公園|@の|入口|@で|兄|@を|待つ:polite :: I'll wait for my older brother at the park entrance today.
+明日|学校|@の|門|@の|前|@で|先生|@に|会う:polite :: I'll meet the teacher in front of the school gate tomorrow.
+今晩|喫茶店|@の|前|@で|弟|@を|待つ:polite :: I'll wait for my younger brother in front of the café this evening.
+
+[weather | wa,ga-subject,desu,deshou]
+今晩|@は|雪|@が|降る:dictionary|@でしょう :: It will probably snow this evening.
+明日|@の|朝|@は|寒い|@でしょう :: Tomorrow morning will probably be cold.
+今日|@の|午後|@は|暑い|@でしょう :: This afternoon will probably be hot.
+明日|@の|昼|@は|晴れる:dictionary|@でしょう :: It will probably be sunny at noon tomorrow.
+今晩|@は|雨|@が|降る:dictionary|@でしょう :: It will probably rain this evening.
+
+[preferences | wa,ga-suki-ga-kirai,desu]
+兄|@は|辛い|カレー|@が|好き|@です :: My older brother likes spicy curry.
+妹|@は|冷たい|牛乳|@が|嫌い|@です :: My younger sister dislikes cold milk.
+友達|@は|紅茶|@が|大好き|@です :: My friend loves black tea.
+弟|@は|辛い|食べ物|@が|嫌い|@です :: My younger brother dislikes spicy food.
+姉|@は|甘い|お菓子|@が|好き|@です :: My older sister likes sweet snacks.
+
+[wanted-items | ga-hoshii,desu]
+新しい|かばん|@が|欲しい|@です :: I want a new bag.
+白い|シャツ|@が|欲しい|@です :: I want a white shirt.
+軽い|カメラ|@が|欲しい|@です :: I want a lightweight camera.
+青い|傘|@が|欲しい|@です :: I want a blue umbrella.
+小さい|時計|@が|欲しい|@です :: I want a small watch.
+
+[clothes-now | wa,o,te-iru,masu]
+兄|@は|黒い|コート|@を|着る:progressive :: My older brother is wearing a black coat.
+弟|@は|白い|靴下|@を|はく:progressive :: My younger brother is wearing white socks.
+姉|@は|赤い|スカート|@を|はく:progressive :: My older sister is wearing a red skirt.
+妹|@は|黄色い|セーター|@を|着る:progressive :: My younger sister is wearing a yellow sweater.
+友達|@は|青い|上着|@を|着る:progressive :: My friend is wearing a blue jacket.
+
+[directions | no,o,ni-destination,te-kudasai]
+次|@の|角|@を|右|@に|曲る:request :: Please turn right at the next corner.
+銀行|@の|前|@で|左|@に|曲る:request :: Please turn left in front of the bank.
+この|橋|@を|まっすぐ|渡る:request :: Please go straight across this bridge.
+交番|@の|前|@で|右|@に|曲る:request :: Please turn right in front of the police box.
+駅|@の|前|@の|道|@を|まっすぐ|歩く:request :: Please walk straight along the street in front of the station.
+
+[everyday-requests | no,o,te-kudasai]
+台所|@の|窓|@を|開ける:request :: Please open the kitchen window.
+玄関|@の|ドア|@を|閉める:request :: Please close the front door.
+この|紙|@に|名前|@を|書く:request :: Please write your name on this sheet of paper.
+その|箱|@を|机|@の|上|@に|置く:request :: Please put that box on the desk.
+この|葉書|@を|ポスト|@に|入れる:request :: Please put this postcard in the mailbox.
+
+[negative-requests | de-place,o,naide-kudasai]
+ここ|@で|たばこ|@を|吸う:negativeRequest :: Please don't smoke here.
+教室|@で|お菓子|@を|食べる:negativeRequest :: Please don't eat sweets in the classroom.
+この|窓|@を|開ける:negativeRequest :: Please don't open this window.
+図書館|@で|走る:negativeRequest :: Please don't run in the library.
+その|ボタン|@を|押す:negativeRequest :: Please don't press that button.
+
+[asking-permission | te-mo-ii,ka-question]
+ここ|@に|かばん|@を|置く:permission :: May I put my bag here?
+この|ペン|@を|使う:permission :: May I use this pen?
+その|窓|@を|閉める:permission :: May I close that window?
+庭|@で|写真|@を|撮る:permission :: May I take a photo in the garden?
+この|いす|@に|座る:permission :: May I sit on this chair?
+
+[house-rules | de-place,o,te-wa-ikenai]
+病院|@で|たばこ|@を|吸う:prohibited :: You must not smoke in the hospital.
+この|部屋|@で|電話|@を|かける:prohibited :: You must not make a phone call in this room.
+電車|@で|お酒|@を|飲む:prohibited :: You must not drink alcohol on the train.
+あそこ|@で|写真|@を|撮る:prohibited :: You must not take photos over there.
+ここ|@に|荷物|@を|置く:prohibited :: You must not leave luggage here.
+
+[ordered-actions | o,de-place,te,mashita]
+電気|@を|つける:link|本|@を|読む:past :: I turned on the light and read a book.
+窓|@を|開ける:link|外|@を|見る:past :: I opened the window and looked outside.
+テレビ|@を|消す:link|新聞|@を|読む:past :: I turned off the TV and read the newspaper.
+駅|@で|切符|@を|買う:link|電車|@に|乗る:past :: I bought a ticket at the station and got on the train.
+店|@で|パン|@を|買う:link|家|@に|帰る:past :: I bought bread at a shop and went home.
+
+[after-first-action | o,te-kara,mashita]
+朝ごはん|@を|食べる:link|@から|歯|@を|磨く:past :: I brushed my teeth after eating breakfast.
+手|@を|洗う:link|@から|お弁当|@を|食べる:past :: I ate my boxed lunch after washing my hands.
+手紙|@を|書く:link|@から|郵便局|@に|行く:past :: I went to the post office after writing the letter.
+家|@に|帰る:link|@から|シャワー|@を|あびる:past :: I took a shower after getting home.
+教室|@を|掃除|@する-link|@から|窓|@を|閉める:past :: I closed the windows after cleaning the classroom.
+
+[before-an-event | o,mae-ni,masu]
+学校|@に|行く|前|@に|朝ごはん|@を|食べる:polite :: I eat breakfast before going to school.
+寝る|前|@に|窓|@を|閉める:polite :: I close the window before going to bed.
+出かける|前|@に|テレビ|@を|消す:polite :: I turn off the TV before going out.
+晩御飯|@を|食べる|前|@に|手|@を|洗う:polite :: I wash my hands before eating dinner.
+テスト|@の|前|@に|漢字|@を|練習|@する-polite :: I practice kanji before the test.
+
+[after-an-event | de-place,ato-de,mashita]
+授業|@の|後|@で|先生|@に|質問|@する-past :: I asked the teacher a question after class.
+昼御飯|@の|後|@で|公園|@を|散歩|@する-past :: I took a walk through the park after lunch.
+仕事|@の|後|@で|銀行|@に|行く:past :: I went to the bank after work.
+映画|@の|後|@で|喫茶店|@に|行く:past :: I went to a café after the movie.
+テスト|@の|後|@で|図書館|@に|行く:past :: I went to the library after the test.
+
+[daily-routines | o,de-place,masu]
+毎朝|台所|@で|コーヒー|@を|入れる:polite :: I make coffee in the kitchen every morning.
+毎晩|部屋|@で|音楽|@を|聞く:polite :: I listen to music in my room every evening.
+毎週|図書館|@で|本|@を|借りる:polite :: I borrow books at the library every week.
+毎朝|庭|@で|花|@を|見る:polite :: I look at flowers in the garden every morning.
+毎日|食堂|@で|昼御飯|@を|食べる:polite :: I eat lunch in the cafeteria every day.
+
+[right-now | de-place,o,te-iru,masu]
+兄|@は|今|庭|@で|車|@を|洗う:progressive :: My older brother is washing the car in the yard now.
+妹|@は|今|教室|@で|作文|@を|書く:progressive :: My younger sister is writing an essay in the classroom now.
+姉|@は|今|部屋|@で|ギター|@を|弾く:progressive :: My older sister is playing guitar in her room now.
+友達|@は|今|プール|@で|泳ぐ:progressive :: My friend is swimming in the pool now.
+弟|@は|今|公園|@で|走る:progressive :: My younger brother is running in the park now.
+
+[yesterday-did-not | o,de-place,masen-deshita]
+昨日|@は|家|@で|テレビ|@を|見る:negativePast :: I didn't watch TV at home yesterday.
+今朝|@は|牛乳|@を|飲む:negativePast :: I didn't drink milk this morning.
+先週|@は|図書館|@に|行く:negativePast :: I didn't go to the library last week.
+昨日|@は|友達|@に|電話|@を|かける:negativePast :: I didn't call my friend yesterday.
+今朝|@は|朝ごはん|@を|食べる:negativePast :: I didn't eat breakfast this morning.
+
+[regular-negatives | wa,o,masen]
+兄|@は|朝|コーヒー|@を|飲む:negativePolite :: My older brother doesn't drink coffee in the morning.
+妹|@は|夜|新聞|@を|読む:negativePolite :: My younger sister doesn't read newspapers at night.
+弟|@は|学校|@で|お菓子|@を|食べる:negativePolite :: My younger brother doesn't eat sweets at school.
+姉|@は|日曜日|自転車|@に|乗る:negativePolite :: My older sister doesn't ride a bicycle on Sundays.
+友達|@は|家|@で|ラジオ|@を|聞く:negativePolite :: My friend doesn't listen to the radio at home.
+
+[past-descriptions | wa,no,ku-nai-katta-ku-nakatta,desu]
+昨日|@の|カレー|@は|辛い:adjectivePast|@です :: Yesterday's curry was spicy.
+今朝|@の|コーヒー|@は|熱い:adjectivePast|@です :: This morning's coffee was hot.
+昨日|@の|映画|@は|おもしろい:adjectivePast|@です :: Yesterday's movie was interesting.
+先週|@の|テスト|@は|難しい:adjectivePast|@です :: Last week's test was difficult.
+今朝|@の|牛乳|@は|冷たい:adjectivePast|@です :: This morning's milk was cold.
+
+[negative-descriptions | wa,ku-nai-katta-ku-nakatta,desu]
+この|かばん|@は|重い:adjectiveNegative|@です :: This bag isn't heavy.
+その|映画|@は|長い:adjectiveNegative|@です :: That movie isn't long.
+あの|店|@の|カレー|@は|辛い:adjectiveNegative|@です :: The curry at that shop over there isn't spicy.
+この|部屋|@は|広い:adjectiveNegative|@です :: This room isn't spacious.
+その|漢字|@は|難しい:adjectiveNegative|@です :: That kanji isn't difficult.
+
+[two-descriptions | wa,kute-de,desu]
+この|部屋|@は|明るい:adjectiveLink|広い|@です :: This room is bright and spacious.
+この|ペン|@は|短い:adjectiveLink|軽い|@です :: This pen is short and light.
+その|机|@は|古い:adjectiveLink|重い|@です :: That desk is old and heavy.
+この|お茶|@は|熱い:adjectiveLink|おいしい|@です :: This tea is hot and tasty.
+あの|店|@の|パン|@は|安い:adjectiveLink|おいしい|@です :: The bread at that shop over there is inexpensive and tasty.
+
+[comparisons | no-hou-ga-yori,no,desu]
+牛乳|@より|水|@の|@ほう|@が|冷たい|@です :: The water is colder than the milk.
+電車|@より|飛行機|@の|@ほう|@が|速い|@です :: A plane is faster than a train.
+川|@より|池|@の|@ほう|@が|近い|@です :: The pond is closer than the river.
+その|机|@より|この|テーブル|@の|@ほう|@が|重い|@です :: This table is heavier than that desk.
+この|かばん|@より|その|かばん|@の|@ほう|@が|軽い|@です :: That bag is lighter than this one.
+
+[skills | wa,ga-jouzu-ga-heta,desu]
+姉|@は|料理|@が|上手|@です :: My older sister is good at cooking.
+弟|@は|ギター|@が|下手|@です :: My younger brother is bad at playing guitar.
+妹|@は|歌|@が|上手|@です :: My younger sister is good at singing.
+兄|@は|英語|@が|下手|@です :: My older brother is bad at English.
+友達|@は|絵|@が|上手|@です :: My friend is good at drawing.
+
+[orders-and-choices | wa,ni-suru,masu]
+昼御飯|@は|カレー|@に|する:polite :: I'll have curry for lunch.
+飲み物|@は|紅茶|@に|する:polite :: I'll have black tea as my drink.
+朝ごはん|@は|パン|@に|する:polite :: I'll have bread for breakfast.
+晩御飯|@は|魚|@に|する:polite :: I'll have fish for dinner.
+飲み物|@は|牛乳|@に|する:polite :: I'll have milk as my drink.
+
+[hopes-and-plans | o,tai,desu]
+今晩|この|映画|@を|見る:want|@です :: I want to watch this movie this evening.
+明日|公園|@で|写真|@を|撮る:want|@です :: I want to take photos at the park tomorrow.
+来年|外国|@に|行く:want|@です :: I want to go abroad next year.
+今|冷たい|水|@を|飲む:want|@です :: I want to drink cold water now.
+来週|友達|@に|会う:want|@です :: I want to meet my friend next week.
+
+[going-to-do-something | o,ni-iku,ni-destination,masu]
+明日|図書館|@に|本|@を|借りる:stem|@に|行く:polite :: Tomorrow I'll go to the library to borrow books.
+今日|郵便局|@に|切手|@を|買う:stem|@に|行く:polite :: Today I'll go to the post office to buy stamps.
+今日|プール|@に|泳ぐ:stem|@に|行く:polite :: Today I'll go to the pool to swim.
+明日|映画館|@に|映画|@を|見る:stem|@に|行く:polite :: Tomorrow I'll go to the cinema to see a movie.
+明日|公園|@に|写真|@を|撮る:stem|@に|行く:polite :: Tomorrow I'll go to the park to take photos.
+
+[when-questions | wa,ka-question,masu]
+次|@の|授業|@は|いつ|始まる:polite|@か :: When does the next class start?
+この|店|@は|いつ|閉まる:polite|@か :: When does this shop close?
+あなた|@の|友達|@は|いつ|来る:polite|@か :: When is your friend coming?
+夏休み|@は|いつ|終る:polite|@か :: When does summer break end?
+次|@の|テスト|@は|いつ|@です|@か :: When is the next test?
+
+[invitations | to-with,de-place,masen-ka]
+日曜日|一緒|@に|映画|@を|見る:invite :: Would you like to watch a movie together on Sunday?
+今晩|一緒|@に|晩御飯|@を|食べる:invite :: Would you like to have dinner together this evening?
+明日|一緒|@に|公園|@で|散歩|@する-invite :: Would you like to take a walk in the park together tomorrow?
+土曜日|一緒|@に|プール|@で|泳ぐ:invite :: Would you like to swim at the pool together on Saturday?
+今日|一緒|@に|喫茶店|@で|紅茶|@を|飲む:invite :: Would you like to drink black tea at a café together today?
+
+[suggestions | de-place,ni-destination,mashou]
+今日|@は|バス|@で|駅|@に|行く:suggest :: Let's take the bus to the station today.
+暑い|@です|@から|冷たい|水|@を|飲む:suggest :: It's hot, so let's drink some cold water.
+今晩|@は|家|@で|音楽|@を|聞く:suggest :: Let's listen to music at home this evening.
+ここ|@で|友達|@を|待つ:suggest :: Let's wait for our friend here.
+明日|@の|朝|@は|公園|@で|歩く:suggest :: Let's walk in the park tomorrow morning.
+
+[only | de-place,dake,o,mashita]
+今朝|水|@だけ|飲む:past :: I drank only water this morning.
+店|@で|卵|@だけ|買う:past :: I bought only eggs at the shop.
+昼御飯|@に|パン|@だけ|食べる:past :: I ate only bread for lunch.
+郵便局|@で|切手|@だけ|買う:past :: I bought only stamps at the post office.
+図書館|@で|新聞|@だけ|読む:past :: I read only the newspaper at the library.
+
+[not-often | wa,amari-nai,o,masen]
+兄|@は|あまり|ラジオ|@を|聞く:negativePolite :: My older brother doesn't listen to the radio much.
+弟|@は|あまり|魚|@を|食べる:negativePolite :: My younger brother doesn't eat fish often.
+妹|@は|あまり|コーヒー|@を|飲む:negativePolite :: My younger sister doesn't drink coffee often.
+姉|@は|あまり|テレビ|@を|見る:negativePolite :: My older sister doesn't watch much TV.
+友達|@は|あまり|写真|@を|撮る:negativePolite :: My friend doesn't take many photos.
+
+[from-and-until | kara-from,made,de-place,masu]
+月曜日|@から|金曜日|@まで|会社|@で|働く:polite :: I work at the company from Monday through Friday.
+朝|@から|昼|@まで|図書館|@で|勉強|@する-polite :: I study at the library from morning until noon.
+火曜日|@から|木曜日|@まで|ホテル|@に|いる:polite :: I'll be at the hotel from Tuesday through Thursday.
+朝|@から|夕方|@まで|家|@で|仕事|@を|する:polite :: I work at home from morning until evening.
+金曜日|@から|日曜日|@まで|学校|@は|休み|@です :: The school is closed from Friday through Sunday.
+
+[possessions | wa,no,desu]
+この|青い|傘|@は|姉|@の|傘|@です :: This blue umbrella belongs to my older sister.
+その|白い|自転車|@は|弟|@の|自転車|@です :: That white bicycle belongs to my younger brother.
+この|黒い|コート|@は|兄|@の|コート|@です :: This black coat belongs to my older brother.
+その|カメラ|@は|友達|@の|カメラ|@です :: That camera belongs to my friend.
+この|小さい|かばん|@は|妹|@の|かばん|@です :: This small bag belongs to my younger sister.
+
+[identifying-places | kono-sono-ano-dono,wa,desu]
+あの|白い|建物|@は|郵便局|@です :: That white building over there is the post office.
+この|大きな|建物|@は|病院|@です :: This large building is the hospital.
+あの|小さな|建物|@は|交番|@です :: That small building over there is the police box.
+この|古い|建物|@は|銀行|@です :: This old building is the bank.
+あの|新しい|建物|@は|図書館|@です :: That new building over there is the library.
+
+[choices | to-and,to-to-dochira-ga,ka-question]
+甘い|お菓子|@と|辛い|カレー|@と|どちら|@が|好き|@です|@か :: Which do you prefer, sweet snacks or spicy curry?
+赤い|傘|@と|青い|傘|@と|どちら|@が|欲しい|@です|@か :: Which would you like, the red umbrella or the blue umbrella?
+駅|@と|銀行|@と|どちら|@が|近い|@です|@か :: Which is closer, the station or the bank?
+スカート|@と|ズボン|@と|どちら|@が|好き|@です|@か :: Which do you like better, skirts or trousers?
+自転車|@と|地下鉄|@と|どちら|@が|速い|@です|@か :: Which is faster, a bicycle or the subway?
+
+[where-questions | wa,koko-soko-asoko-doko,ka-question]
+この|部屋|@の|窓|@は|どこ|@です|@か :: Where is the window in this room?
+図書館|@の|入口|@は|どこ|@です|@か :: Where is the library entrance?
+この|デパート|@の|エレベーター|@は|どこ|@です|@か :: Where is the elevator in this department store?
+駅|@の|トイレ|@は|どこ|@です|@か :: Where is the restroom at the station?
+あなた|@の|車|@は|どこ|@です|@か :: Where is your car?
+
+[small-details | ni-indirect-object,o,mashita]
+姉|@に|新しい|靴|@を|見せる:past :: I showed my new shoes to my older sister.
+友達|@に|駅|@へ|@の|道|@を|教える:past :: I told my friend how to get to the station.
+昨日|弟|@に|野菜|@を|上げる:past :: I gave vegetables to my younger brother yesterday.
+先生|@に|作文|@を|見せる:past :: I showed my essay to the teacher.
+妹|@に|自転車|@の|かぎ|@を|渡す:past :: I handed the bicycle key to my younger sister.
+
+[simultaneous-actions | o,nagara,masu]
+音楽|@を|聞く:stem|@ながら|部屋|@を|掃除|@する-polite :: I clean my room while listening to music.
+ラジオ|@を|聞く:stem|@ながら|車|@を|洗う:polite :: I wash the car while listening to the radio.
+紅茶|@を|飲む:stem|@ながら|雑誌|@を|読む:polite :: I read a magazine while drinking black tea.
+妹|@と|話す:stem|@ながら|公園|@を|歩く:polite :: I walk through the park while talking with my younger sister.
+テレビ|@を|見る:stem|@ながら|お菓子|@を|食べる:polite :: I eat sweets while watching TV.
+
+[past-experiences | o,ni-destination,ta-koto-ga-aru]
+外国|@で|地下鉄|@に|乗る:experience :: I've ridden the subway abroad before.
+外国|@の|海|@で|泳ぐ:experience :: I've swum in the sea abroad before.
+夜|@に|飛行機|@に|乗る:experience :: I've flown at night before.
+冬|@に|山|@に|登る:experience :: I've climbed a mountain in winter before.
+友達|@と|ギター|@を|弾く:experience :: I've played guitar with a friend before.
+
+[reason-and-result | kara-reason,masu,masen]
+寒い|@です|@から|コート|@を|着る:polite :: It's cold, so I'm putting on a coat.
+今朝|@は|忙しい|@です|@から|新聞|@を|読む:negativePolite :: I'm busy this morning, so I won't read the newspaper.
+部屋|@が|暗い|@です|@から|電気|@を|つける:polite :: The room is dark, so I'll turn on the light.
+この|かばん|@は|重い|@です|@から|持つ:negativePolite :: This bag is heavy, so I won't carry it.
+この|店|@の|パン|@は|おいしい|@です|@から|よく|買う:polite :: The bread from this shop is tasty, so I buy it often.
+
+[unfinished-and-finished | mada-te-inai,te-iru,masu]
+まだ|晩御飯|@を|食べる:notYet :: I haven't eaten dinner yet.
+まだ|手紙|@を|書く:notYet :: I haven't written the letter yet.
+まだ|切符|@を|買う:notYet :: I haven't bought the ticket yet.
+まだ|窓|@を|閉める:notYet :: I haven't closed the window yet.
+まだ|宿題|@を|する:notYet :: I haven't done my homework yet.
