@@ -10,13 +10,6 @@ class AppShell extends ConsumerWidget {
   const AppShell({super.key, required this.child, required this.location});
   final Widget child;
   final String location;
-  static const paths = [
-    '/home',
-    '/learn',
-    '/practice',
-    '/progress',
-    '/profile',
-  ];
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final app = ref.watch(appProvider);
@@ -24,15 +17,34 @@ class AppShell extends ConsumerWidget {
     final homeVisible =
         location == '/home' &&
         app.onlineReady &&
+        (!app.useBundledQuestions || app.networkAvailable) &&
         (ModalRoute.of(context)?.isCurrent ?? true);
-    final index = paths.indexWhere((p) => location.startsWith(p));
     final destinations = [
-      (Icons.home_outlined, Icons.home_rounded, 'Home'),
-      (Icons.auto_stories_outlined, Icons.auto_stories_rounded, 'Learn'),
-      (Icons.edit_note_outlined, Icons.edit_note_rounded, 'Practice'),
-      (Icons.bar_chart_outlined, Icons.bar_chart_rounded, 'Progress'),
-      (Icons.person_outline, Icons.person_rounded, 'Profile'),
+      ('/home', Icons.home_outlined, Icons.home_rounded, 'Home'),
+      if (!app.useBundledQuestions) ...[
+        (
+          '/learn',
+          Icons.auto_stories_outlined,
+          Icons.auto_stories_rounded,
+          'Learn',
+        ),
+        (
+          '/practice',
+          Icons.edit_note_outlined,
+          Icons.edit_note_rounded,
+          'Practice',
+        ),
+        (
+          '/progress',
+          Icons.bar_chart_outlined,
+          Icons.bar_chart_rounded,
+          'Progress',
+        ),
+      ],
+      ('/profile', Icons.person_outline, Icons.person_rounded, 'Profile'),
     ];
+    final index = destinations.indexWhere((item) => location == item.$1);
+    void openDestination(int i) => context.go(destinations[i].$1);
     return LayoutBuilder(
       builder: (context, constraints) {
         final wide = constraints.maxWidth > 1000;
@@ -59,14 +71,14 @@ class AppShell extends ConsumerWidget {
                         Expanded(
                           child: NavigationRail(
                             selectedIndex: index < 0 ? 0 : index,
-                            onDestinationSelected: (i) => context.go(paths[i]),
+                            onDestinationSelected: openDestination,
                             labelType: NavigationRailLabelType.all,
                             destinations: destinations
                                 .map(
                                   (e) => NavigationRailDestination(
-                                    icon: Icon(e.$1),
-                                    selectedIcon: Icon(e.$2),
-                                    label: Text(app.t(e.$3)),
+                                    icon: Icon(e.$2),
+                                    selectedIcon: Icon(e.$3),
+                                    label: Text(app.t(e.$4)),
                                   ),
                                 )
                                 .toList(),
@@ -94,13 +106,13 @@ class AppShell extends ConsumerWidget {
               ? null
               : NavigationBar(
                   selectedIndex: index < 0 ? 0 : index,
-                  onDestinationSelected: (i) => context.go(paths[i]),
+                  onDestinationSelected: openDestination,
                   destinations: destinations
                       .map(
                         (e) => NavigationDestination(
-                          icon: Icon(e.$1),
-                          selectedIcon: Icon(e.$2),
-                          label: app.t(e.$3),
+                          icon: Icon(e.$2),
+                          selectedIcon: Icon(e.$3),
+                          label: app.t(e.$4),
                         ),
                       )
                       .toList(),

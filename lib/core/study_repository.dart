@@ -27,6 +27,7 @@ class StudyRepository {
     Future<String> Function()? starterLoader,
     DateTime Function()? clock,
     this.seedStarter = true,
+    this.preserveExistingLibrary = false,
   }) : database = database ?? StudyDatabase(),
        _starterLoader =
            starterLoader ??
@@ -36,6 +37,7 @@ class StudyRepository {
   final Future<String> Function() _starterLoader;
   final DateTime Function() _clock;
   final bool seedStarter;
+  final bool preserveExistingLibrary;
   Future<void>? _initializing;
   final _random = Random.secure();
 
@@ -117,6 +119,13 @@ class StudyRepository {
 
   Future<void> _initialize() async {
     if (!seedStarter) return;
+    if (preserveExistingLibrary &&
+        (await _select(
+          'SELECT 1 FROM packages UNION ALL SELECT 1 FROM local_state '
+          "WHERE id='session' OR id GLOB 'paused-session:*' LIMIT 1",
+        )).isNotEmpty) {
+      return;
+    }
     final raw = jsonDecode(await _starterLoader()) as Map;
     final json = Map<String, dynamic>.from(raw);
     final manifest = PackageManifest.fromJson(
@@ -690,6 +699,30 @@ class StudyRepository {
     await _importValidated(validated);
   }
 
+  Future<bool> isBundledSectionDownloaded(String id) async {
+    await initialize();
+    return (await _select(
+      'SELECT 1 FROM packages p JOIN content_state s '
+      'ON s.id = p.id WHERE p.id = ?',
+      [id],
+    )).isNotEmpty;
+  }
+
+  /// Registers question IDs for review, notes and bookmarks. An explicit
+  /// download also records the learner's offline selection atomically.
+  Future<void> saveBundledSection(
+    PackageManifest manifest,
+    List<StudyQuestion> questions, {
+    required bool downloaded,
+  }) async {
+    await initialize();
+    await _importValidated(
+      ValidatedPack(manifest, questions),
+      bundledSection: true,
+      markBundledDownload: downloaded,
+    );
+  }
+
   /// A validated server snapshot is required by the app before calling
   /// this. SQLite holds the validated session data and durable learner records;
   /// it does not grant permission to use the app without an internet connection.
@@ -774,12 +807,21 @@ class StudyRepository {
   Future<void> _importValidated(
     ValidatedPack pack, {
     bool preserveCompatibleOnlineSession = false,
+    bool bundledSection = false,
+    bool markBundledDownload = false,
   }) async {
     await database.transaction(() async {
       final existing = await _select(
         'SELECT version,json FROM packages WHERE id=?',
         [pack.manifest.id],
       );
+      if (markBundledDownload) {
+        await database.customStatement(
+          'INSERT INTO content_state(id,version) VALUES(?,?) '
+          'ON CONFLICT(id) DO UPDATE SET version=excluded.version',
+          [pack.manifest.id, pack.manifest.version],
+        );
+      }
       if (existing.isNotEmpty) {
         final old = PackageManifest.fromJson(
           jsonDecode(existing.first.read<String>('json')),
@@ -790,16 +832,19 @@ class StudyRepository {
           ]);
         }
         if (old.version == pack.manifest.version) {
-          if (old.checksum != pack.manifest.checksum) {
+          if (old.checksum == pack.manifest.checksum) return;
+          if (!bundledSection) {
             throw ContentValidationException([
               'Content changed without a version increase',
             ]);
           }
-          return;
         }
       }
-      if (!preserveCompatibleOnlineSession ||
-          !await _onlineLibraryPreservesActiveSession(pack)) {
+      // A first-time bundled section adds separate IDs. Replacements still
+      // verify saved sessions before changing any of their questions.
+      if ((!bundledSection || existing.isNotEmpty) &&
+          (!(preserveCompatibleOnlineSession || bundledSection) ||
+              !await _onlineLibraryPreservesActiveSession(pack))) {
         await _ensureNoActiveSession();
       }
       await _deleteQuestionIndexes(pack.manifest.id);
@@ -842,7 +887,8 @@ class StudyRepository {
                 q.category,
                 q.fieldId,
                 q.type,
-                questionFingerprint(q),
+                // Distinct listening recordings can share an option set.
+                bundledSection ? 'bundled:${q.id}' : questionFingerprint(q),
                 jsonEncode(q.toJson()),
               ],
             );
@@ -923,6 +969,11 @@ class StudyRepository {
       await _ensureNoActiveSession();
       await _deleteQuestionIndexes(id);
       await database.customStatement('DELETE FROM packages WHERE id=?', [id]);
+      if (id.startsWith('bundled-')) {
+        await database.customStatement('DELETE FROM content_state WHERE id=?', [
+          id,
+        ]);
+      }
     });
   }
 

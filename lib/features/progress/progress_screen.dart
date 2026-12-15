@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../core/app_controller.dart';
+import '../../core/models.dart';
 import '../../core/theme/app_theme.dart';
 import '../../shared/widgets.dart';
 import '../../shared/localized_text.dart';
@@ -20,88 +21,7 @@ class ProgressScreen extends ConsumerWidget {
     final readiness = (s.accuracy * min(1, s.total / 200) * 100).round();
     return PageBody(
       children: [
-        const SizedBox(height: 14),
-        Text(
-          app.t('Look how far\nyou can go.'),
-          style: Theme.of(context).textTheme.headlineLarge,
-        ),
-        const SizedBox(height: 12),
-        const LocalizedText('Every small effort leaves a mark.'),
-        const SizedBox(height: 24),
-        SurfaceCard(
-          color: Theme.of(context).brightness == Brightness.dark
-              ? const Color(0xff303d2b)
-              : MichiColors.lime,
-          child: Row(
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Pill('YOUR JOURNEY'),
-                    const SizedBox(height: 14),
-                    Text(
-                      'Level ${s.xp ~/ 200 + 1}',
-                      style: Theme.of(context).textTheme.headlineMedium,
-                    ),
-                    Text(
-                      '${s.xp} total XP · ${200 - s.xp % 200} to the next level',
-                    ),
-                    const SizedBox(height: 14),
-                    LinearProgressIndicator(
-                      value: (s.xp % 200) / 200,
-                      minHeight: 5,
-                      borderRadius: BorderRadius.circular(5),
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(width: 20),
-              const Icon(
-                Icons.eco_outlined,
-                size: 62,
-                color: MichiColors.green,
-              ),
-            ],
-          ),
-        ),
-        SectionTitle('Your effort, in numbers'),
-        LayoutBuilder(
-          builder: (context, c) => GridView(
-            gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-              crossAxisCount: 2,
-              mainAxisExtent:
-                  140 +
-                  130 *
-                      (MediaQuery.textScalerOf(context).scale(1) - 1).clamp(
-                        0,
-                        2,
-                      ),
-              crossAxisSpacing: 12,
-              mainAxisSpacing: 12,
-            ),
-            shrinkWrap: true,
-            physics: const NeverScrollableScrollPhysics(),
-            children: [
-              _Metric('${s.total}', 'Questions answered', Icons.edit_note),
-              _Metric(
-                '${(s.accuracy * 100).round()}%',
-                'Practice accuracy',
-                Icons.check_circle_outline,
-              ),
-              _Metric(
-                '${s.minutes} min',
-                'Recorded study time',
-                Icons.schedule,
-              ),
-              _Metric(
-                '${s.streak} days',
-                'Meaningful study streak',
-                Icons.local_fire_department_outlined,
-              ),
-            ],
-          ),
-        ),
+        JourneyOverview(stats: s),
         SectionTitle('Your practice trend'),
         SurfaceCard(
           child: s.history.isEmpty
@@ -271,6 +191,105 @@ class ProgressScreen extends ConsumerWidget {
           onPressed: () => context.push('/leaderboard'),
           icon: const Icon(Icons.emoji_events_outlined),
           label: const LocalizedText('Weekly community leaderboard'),
+        ),
+      ],
+    );
+  }
+}
+
+class JourneyOverview extends ConsumerWidget {
+  const JourneyOverview({super.key, required this.stats});
+
+  final StudyStats stats;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final app = ref.watch(appProvider);
+    final s = stats;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const SizedBox(height: 14),
+        Text(
+          app.t('Look how far\nyou can go.'),
+          style: Theme.of(context).textTheme.headlineLarge,
+        ),
+        const SizedBox(height: 12),
+        const LocalizedText('Every small effort leaves a mark.'),
+        const SizedBox(height: 24),
+        SurfaceCard(
+          color: Theme.of(context).brightness == Brightness.dark
+              ? const Color(0xff303d2b)
+              : MichiColors.lime,
+          child: Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Pill('YOUR JOURNEY'),
+                    const SizedBox(height: 14),
+                    Text(
+                      'Level ${s.xp ~/ 200 + 1}',
+                      style: Theme.of(context).textTheme.headlineMedium,
+                    ),
+                    Text(
+                      '${s.xp} total XP · ${200 - s.xp % 200} to the next level',
+                    ),
+                    const SizedBox(height: 14),
+                    LinearProgressIndicator(
+                      value: (s.xp % 200) / 200,
+                      minHeight: 5,
+                      borderRadius: BorderRadius.circular(5),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: 20),
+              const Icon(
+                Icons.eco_outlined,
+                size: 62,
+                color: MichiColors.green,
+              ),
+            ],
+          ),
+        ),
+        SectionTitle('Your effort, in numbers'),
+        LayoutBuilder(
+          builder: (context, c) => GridView(
+            gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+              crossAxisCount: 2,
+              mainAxisExtent:
+                  140 +
+                  130 *
+                      (MediaQuery.textScalerOf(context).scale(1) - 1).clamp(
+                        0,
+                        2,
+                      ),
+              crossAxisSpacing: 12,
+              mainAxisSpacing: 12,
+            ),
+            shrinkWrap: true,
+            physics: const NeverScrollableScrollPhysics(),
+            children: [
+              _Metric('${s.total}', 'Questions answered', Icons.edit_note),
+              _Metric(
+                '${(s.accuracy * 100).round()}%',
+                'Practice accuracy',
+                Icons.check_circle_outline,
+              ),
+              _Metric(
+                '${s.minutes} min',
+                'Recorded study time',
+                Icons.schedule,
+              ),
+              _Metric(
+                '${s.streak} days',
+                'Meaningful study streak',
+                Icons.local_fire_department_outlined,
+              ),
+            ],
+          ),
         ),
       ],
     );

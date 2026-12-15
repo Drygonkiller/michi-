@@ -26,15 +26,18 @@ class AppController extends ChangeNotifier {
     this.gateway,
     this.prefs, {
     this.requireInternet = false,
+    this.useBundledQuestions = false,
     InternetAccess? internetAccess,
-  }) : _internet = internetAccess;
+  }) : assert(!requireInternet || !useBundledQuestions),
+       _internet = internetAccess;
   final StudyRepository repo;
   final FirebaseGateway gateway;
   final SharedPreferences prefs;
 
-  /// The native app sets this true. Isolated guest QA fixtures remain explicit
-  /// local fixtures and do not stand in for the production connectivity gate.
+  /// The former online-library entry point still supports its explicit mode.
   final bool requireInternet;
+  final bool useBundledQuestions;
+  bool get _monitorsConnectivity => requireInternet || useBundledQuestions;
   InternetAccess? _internet;
   bool _internetListening = false, _libraryReady = false;
   bool _disposed = false, _onlinePaused = false;
@@ -60,6 +63,8 @@ class AppController extends ChangeNotifier {
   ];
   bool get onlineReady =>
       !requireInternet || (_internet?.online == true && _libraryReady);
+  bool get networkAvailable =>
+      useBundledQuestions ? _internet?.online == true : onlineReady;
   bool get checkingInternet =>
       cloudBusy ||
       onlineLibraryLoading ||
@@ -111,7 +116,7 @@ class AppController extends ChangeNotifier {
         : jsonDecode(await rootBundle.loadString('assets/content/catalog.json'))
               as Map<String, dynamic>;
     final cached = prefs.getString('onlineCatalog');
-    if (!requireInternet && cached != null) {
+    if (!requireInternet && !useBundledQuestions && cached != null) {
       try {
         final metadata = jsonDecode(cached) as Map;
         for (final key in ['sswFields', 'sources', 'examConfigs']) {
@@ -142,6 +147,7 @@ class AppController extends ChangeNotifier {
     if (requireInternet) {
       return; // The complete server library owns its catalog.
     }
+    if (useBundledQuestions) return;
     if (!gateway.configured || _catalogRefreshing) return;
     final last = DateTime.tryParse(prefs.getString('catalogFetchedAt') ?? '');
     if (!force &&
@@ -203,12 +209,17 @@ class AppController extends ChangeNotifier {
   }
 
   Future<Uint8List> media(String path) async {
-    if (path.startsWith('assets/')) {
+    if (isBundledStudyMedia(path)) {
       final data = await rootBundle.load(path);
       return data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
     }
     final cached = await repo.readMedia(path);
     if (cached != null) return cached;
+    if (useBundledQuestions) {
+      throw StateError(
+        'This recording or image is unavailable on this device.',
+      );
+    }
     if (isMichiHostedMedia(path)) {
       final bytes = await fetchMichiHostedMedia(path);
       await repo.saveMedia(path, bytes);
@@ -231,13 +242,15 @@ class AppController extends ChangeNotifier {
   }
 
   Future<void> connectCloud() async {
-    if (_disposed || cloudBusy || (requireInternet && _onlinePaused)) return;
+    if (_disposed || cloudBusy || (_monitorsConnectivity && _onlinePaused)) {
+      return;
+    }
     _cancelCloudInitializationRetry();
     cloudBusy = true;
     notifyListeners();
     Future<void>? checkingConnection;
     try {
-      if (requireInternet) {
+      if (_monitorsConnectivity) {
         // Keep monitoring a verified connection even when SDK initialization
         // fails before the study library can start. A later reconnect can then
         // recover without requiring an app restart or a manual Retry tap.
@@ -250,7 +263,9 @@ class AppController extends ChangeNotifier {
       if (gateway.configured) {
         _cancelCloudInitializationRetry(resetAttempts: true);
         _cloudInitializationAwaitingReconnect = false;
-        if (!requireInternet) unawaited(refreshOnlineCatalog(force: true));
+        if (!requireInternet && !useBundledQuestions) {
+          unawaited(refreshOnlineCatalog(force: true));
+        }
         _activeAccountUid = gateway.user?.uid;
         _authSubscription ??= gateway.authChanges.listen((_) {
           final uid = gateway.user?.uid;
@@ -266,6 +281,9 @@ class AppController extends ChangeNotifier {
           if (!_onlinePaused && _internet!.online) {
             await _activateOnlineLibrary();
           }
+        } else if (useBundledQuestions) {
+          await checkingConnection;
+          if (gateway.user != null) unawaited(sync());
         }
       }
     } catch (e) {
@@ -292,7 +310,7 @@ class AppController extends ChangeNotifier {
 
   void _scheduleCloudInitializationRetry() {
     if (_disposed ||
-        !requireInternet ||
+        !_monitorsConnectivity ||
         _onlinePaused ||
         cloudBusy ||
         gateway.configured ||
@@ -333,6 +351,10 @@ class AppController extends ChangeNotifier {
         _cancelCloudInitializationRetry(resetAttempts: true);
       }
       _scheduleCloudInitializationRetry();
+      if (useBundledQuestions) notifyListeners();
+    } else if (useBundledQuestions) {
+      notifyListeners();
+      if (!cloudBusy) unawaited(sync());
     } else if (!_libraryReady) {
       unawaited(_activateOnlineLibrary());
     }
@@ -469,7 +491,7 @@ class AppController extends ChangeNotifier {
   }
 
   void pauseOnlineAccess() {
-    if (!requireInternet || _disposed) return;
+    if (!_monitorsConnectivity || _disposed) return;
     _onlinePaused = true;
     _cancelCloudInitializationRetry(resetAttempts: true);
     _onlineEpoch++;
@@ -481,7 +503,7 @@ class AppController extends ChangeNotifier {
   }
 
   Future<void> resumeOnlineAccess() async {
-    if (_disposed || !requireInternet) return;
+    if (_disposed || !_monitorsConnectivity) return;
     _onlinePaused = false;
     _cancelCloudInitializationRetry(resetAttempts: true);
     if (!gateway.configured) {
@@ -489,17 +511,19 @@ class AppController extends ChangeNotifier {
     } else {
       _prepareInternet();
       await _internet!.start();
-      if (_internet?.online == true) await _activateOnlineLibrary();
+      if (requireInternet && _internet?.online == true) {
+        await _activateOnlineLibrary();
+      }
     }
+    if (useBundledQuestions) await refresh();
   }
 
   Future<void> sync() async {
-    if (_disposed) return;
-    if (requireInternet && !onlineReady) return;
+    if (_disposed || !networkAvailable) return;
     if (!gateway.configured || gateway.user == null) return;
     try {
       await gateway.sync();
-      cloudReachable = true;
+      cloudReachable = !useBundledQuestions || networkAvailable;
       cloudError = null;
       await refresh();
     } catch (e) {
@@ -578,6 +602,9 @@ class AppController extends ChangeNotifier {
     super.dispose();
   }
 }
+
+bool isBundledStudyMedia(String path) =>
+    path.startsWith('assets/') || path.startsWith('content/');
 
 String examLabelLocal(String value) => switch (value) {
   'jlpt' => 'JLPT',

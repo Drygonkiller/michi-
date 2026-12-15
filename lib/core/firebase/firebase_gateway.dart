@@ -45,8 +45,9 @@ class GoogleAccountSignInFailure implements Exception {
 /// The local repository is always usable. No Firebase instance is accessed until
 /// native registration files or complete real Dart configuration initialize.
 class FirebaseGateway {
-  FirebaseGateway(this.repo);
+  FirebaseGateway(this.repo, {this.remoteQuestionContentEnabled = true});
   final StudyRepository repo;
+  final bool remoteQuestionContentEnabled;
   bool _configured = false;
   String? _initializationError;
   Future<void>? _syncing;
@@ -217,10 +218,17 @@ class FirebaseGateway {
     }
   }
 
+  void _requireRemoteQuestionContent() {
+    if (!remoteQuestionContentEnabled) {
+      throw StateError('Practice content is supplied by the app.');
+    }
+    _requireConfigured();
+  }
+
   /// A real published Firestore response is the app's online permission check.
   /// Source.server deliberately rejects cache-only responses on airplane mode.
   Future<void> checkServerConnection() async {
-    _requireConfigured();
+    _requireRemoteQuestionContent();
     final snapshot = await firestore
         .doc('online_library/current')
         .get(const GetOptions(source: Source.server))
@@ -236,7 +244,7 @@ class FirebaseGateway {
       _loadOnlineLibrary().whenComplete(() => _loadingOnlineLibrary = null);
 
   Future<OnlineLibraryReceipt> _loadOnlineLibrary() async {
-    _requireConfigured();
+    _requireRemoteQuestionContent();
     final snapshot = await firestore
         .doc('online_library/current')
         .get(const GetOptions(source: Source.server))
@@ -833,6 +841,7 @@ class FirebaseGateway {
       if (user?.uid != uid) {
         throw StateError('Account changed during package sync.');
       }
+      if (pack.manifest.filePath.startsWith('content/')) continue;
       present.add(pack.manifest.id);
       if (previous[pack.manifest.id] == pack.manifest.version) continue;
       await firestore
@@ -868,6 +877,7 @@ class FirebaseGateway {
   }
 
   Future<List<PackageManifest>> manifests() async {
+    if (!remoteQuestionContentEnabled) return const [];
     final docs = await _published('content_manifests');
     return docs.map(PackageManifest.fromJson).toList();
   }
@@ -876,7 +886,7 @@ class FirebaseGateway {
     PackageManifest manifest, {
     void Function(double)? onProgress,
   }) async {
-    _requireConfigured();
+    _requireRemoteQuestionContent();
     if (!manifest.published ||
         manifest.fileSize <= 0 ||
         manifest.fileSize > 32 * 1024 * 1024 ||

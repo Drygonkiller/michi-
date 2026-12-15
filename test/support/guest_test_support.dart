@@ -20,6 +20,7 @@ class GuestFixture {
   static Future<GuestFixture> create({
     bool onboarded = false,
     StudyDatabase? database,
+    bool useBundledQuestions = false,
   }) async {
     await _loadFonts();
     SharedPreferences.setMockInitialValues({
@@ -31,7 +32,12 @@ class GuestFixture {
       database: database ?? StudyDatabase.forTesting(NativeDatabase.memory()),
     );
     await repo.initialize();
-    final app = AppController(repo, FirebaseGateway(repo), prefs);
+    final app = AppController(
+      repo,
+      FirebaseGateway(repo, remoteQuestionContentEnabled: !useBundledQuestions),
+      prefs,
+      useBundledQuestions: useBundledQuestions,
+    );
     await app.load();
     return GuestFixture(repo, app);
   }

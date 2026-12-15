@@ -93,7 +93,6 @@ GoogleService-Info.*.plist
 /docs/jpt-rules-before.rules
 /docs/study-track-update.json
 /docs/online-library-*.json
-/DEVICE-TEST-REPORT.md
 /tools/jpt-write-report.cjs
 /tools/write-study-track-report.cjs
 

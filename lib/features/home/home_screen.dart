@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../core/app_controller.dart';
+import '../../core/content_bank.dart';
 import '../../core/theme/app_theme.dart';
 import '../../shared/widgets.dart';
 import '../practice/session_screen.dart';
@@ -146,15 +147,25 @@ class HomeScreen extends ConsumerWidget {
                         ],
                       ),
                     ),
-                    const SizedBox(width: 14),
-                    ProgressRing(
-                      value: today / dailyTarget,
-                      label:
-                          '${(today / dailyTarget * 100).clamp(0, 100).round()}%',
-                      size: 84,
-                    ),
+                    if (!app.useBundledQuestions) ...[
+                      const SizedBox(width: 14),
+                      ProgressRing(
+                        value: today / dailyTarget,
+                        label:
+                            '${(today / dailyTarget * 100).clamp(0, 100).round()}%',
+                        size: 84,
+                      ),
+                    ],
                   ],
                 ),
+                if (app.useBundledQuestions) ...[
+                  const SizedBox(height: 14),
+                  LinearProgressIndicator(
+                    value: (today / dailyTarget).clamp(0.0, 1.0),
+                    minHeight: 5,
+                    borderRadius: BorderRadius.circular(5),
+                  ),
+                ],
                 const SizedBox(height: 18),
                 FilledButton(
                   onPressed: () =>
@@ -191,70 +202,77 @@ class HomeScreen extends ConsumerWidget {
               ),
             ],
           ),
-          SectionTitle(
-            app.t('Your learning path'),
-            action: app.t('Explore'),
-            onAction: () => context.go('/learn'),
-          ),
-          SurfaceCard(
-            onTap: () => context.push('/exam/${app.exam}'),
-            child: Row(
-              children: [
-                Container(
-                  width: 56,
-                  height: 56,
-                  decoration: BoxDecoration(
-                    color: Theme.of(context)
-                        .colorScheme
-                        .surfaceContainerHighest,
-                    borderRadius: BorderRadius.circular(16),
-                  ),
-                  alignment: Alignment.center,
-                  child: Text(
-                    app.exam == 'jlpt' ? app.level : '道',
-                    style: const TextStyle(
-                      fontSize: 25,
-                      fontWeight: FontWeight.w700,
+          if (app.useBundledQuestions) ...[
+            SectionTitle(app.t('Your study tracks')),
+            const ExamCards(),
+          ] else ...[
+            SectionTitle(
+              app.t('Your learning path'),
+              action: app.t('Explore'),
+              onAction: () => context.go('/learn'),
+            ),
+            SurfaceCard(
+              onTap: () => context.push('/exam/${app.exam}'),
+              child: Row(
+                children: [
+                  Container(
+                    width: 56,
+                    height: 56,
+                    decoration: BoxDecoration(
+                      color: Theme.of(context)
+                          .colorScheme
+                          .surfaceContainerHighest,
+                      borderRadius: BorderRadius.circular(16),
+                    ),
+                    alignment: Alignment.center,
+                    child: Text(
+                      app.exam == 'jlpt' ? app.level : '道',
+                      style: const TextStyle(
+                        fontSize: 25,
+                        fontWeight: FontWeight.w700,
+                      ),
                     ),
                   ),
-                ),
-                const SizedBox(width: 16),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        '${app.target} ${app.t('preparation')}',
-                        style: Theme.of(context).textTheme.titleMedium,
-                      ),
-                      const SizedBox(height: 3),
-                      Text(
-                        app.t(
-                          app.exam == 'ssw'
-                              ? 'Workplace Japanese · skills · safety'
-                              : 'Vocabulary · grammar · reading',
+                  const SizedBox(width: 16),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          '${app.target} ${app.t('preparation')}',
+                          style: Theme.of(context).textTheme.titleMedium,
                         ),
-                        style: TextStyle(
-                          fontSize: 12,
-                          color: Theme.of(context).colorScheme.onSurfaceVariant,
+                        const SizedBox(height: 3),
+                        Text(
+                          app.t(
+                            app.exam == 'ssw'
+                                ? 'Workplace Japanese · skills · safety'
+                                : 'Vocabulary · grammar · reading',
+                          ),
+                          style: TextStyle(
+                            fontSize: 12,
+                            color: Theme.of(context)
+                                .colorScheme
+                                .onSurfaceVariant,
+                          ),
                         ),
-                      ),
-                      const SizedBox(height: 12),
-                      LinearProgressIndicator(
-                        value: stats == null || stats.total == 0
-                            ? 0
-                            : (stats.total / 100).clamp(0, 1),
-                        minHeight: 4,
-                        borderRadius: BorderRadius.circular(4),
-                      ),
-                    ],
+                        const SizedBox(height: 12),
+                        LinearProgressIndicator(
+                          value: stats == null || stats.total == 0
+                              ? 0
+                              : (stats.total / 100).clamp(0, 1),
+                          minHeight: 4,
+                          borderRadius: BorderRadius.circular(4),
+                        ),
+                      ],
+                    ),
                   ),
-                ),
-                const SizedBox(width: 12),
-                const Icon(Icons.arrow_forward_rounded, size: 20),
-              ],
+                  const SizedBox(width: 12),
+                  const Icon(Icons.arrow_forward_rounded, size: 20),
+                ],
+              ),
             ),
-          ),
+          ],
           SectionTitle(app.t('Make time for a little Japanese')),
           LayoutBuilder(
             builder: (context, c) => GridView(
@@ -334,36 +352,38 @@ class HomeScreen extends ConsumerWidget {
               ),
             ),
           ],
-          const SizedBox(height: 26),
-          SurfaceCard(
-            color: Theme.of(context).brightness == Brightness.dark
-                ? null
-                : const Color(0xffeef0e9),
-            onTap: () => context.push('/downloads'),
-            padding: const EdgeInsets.all(16),
-            child: Row(
-              children: [
-                Icon(
-                  app.requireInternet
-                      ? Icons.cloud_outlined
-                      : Icons.offline_pin_outlined,
-                  size: 20,
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Text(
+          if (!app.useBundledQuestions) ...[
+            const SizedBox(height: 26),
+            SurfaceCard(
+              color: Theme.of(context).brightness == Brightness.dark
+                  ? null
+                  : const Color(0xffeef0e9),
+              onTap: () => context.push('/downloads'),
+              padding: const EdgeInsets.all(16),
+              child: Row(
+                children: [
+                  Icon(
                     app.requireInternet
-                        ? '${app.t('Online question library')} · ${app.onlineQuestionCount} ${app.t('questions')}'
-                        : app.gateway.configured
-                        ? 'Downloaded lessons stay with you, even offline.'
-                        : 'Starter collection installed · ready to study offline',
-                    style: const TextStyle(fontSize: 12),
+                        ? Icons.cloud_outlined
+                        : Icons.offline_pin_outlined,
+                    size: 20,
                   ),
-                ),
-                const Icon(Icons.chevron_right, size: 18),
-              ],
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      app.requireInternet
+                          ? '${app.t('Online question library')} · ${app.onlineQuestionCount} ${app.t('questions')}'
+                          : app.gateway.configured
+                          ? 'Downloaded lessons stay with you, even offline.'
+                          : 'Starter collection installed · ready to study offline',
+                      style: const TextStyle(fontSize: 12),
+                    ),
+                  ),
+                  const Icon(Icons.chevron_right, size: 18),
+                ],
+              ),
             ),
-          ),
+          ],
           const SizedBox(height: 14),
           Text(
             '自分のペースで、一歩ずつ。',
@@ -377,6 +397,90 @@ class HomeScreen extends ConsumerWidget {
       ),
     );
   }
+}
+
+class ExamCards extends ConsumerWidget {
+  const ExamCards({super.key});
+
+  static const jlptLevels = [
+    BankCourse.n5,
+    BankCourse.n4,
+    BankCourse.n3,
+    BankCourse.n2,
+    BankCourse.n1,
+  ];
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final app = ref.watch(appProvider);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        SurfaceCard(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _ExamCardTitle(
+                title: app.t('JLPT'),
+                icon: Icons.menu_book_outlined,
+              ),
+              const SizedBox(height: 8),
+              Wrap(
+                spacing: 8,
+                runSpacing: 4,
+                children: [
+                  for (final course in jlptLevels)
+                    ActionChip(
+                      label: Text(course.slug.toUpperCase()),
+                      tooltip: course.title,
+                      onPressed: () => context.push('/study/${course.slug}'),
+                    ),
+                ],
+              ),
+            ],
+          ),
+        ),
+        for (final (course, icon) in const [
+          (BankCourse.jpt, Icons.hearing_outlined),
+          (BankCourse.jft, Icons.chat_bubble_outline_rounded),
+          (BankCourse.ssw, Icons.work_outline_rounded),
+        ]) ...[
+          const SizedBox(height: 10),
+          SurfaceCard(
+            onTap: () => context.push('/study/${course.slug}'),
+            padding: const EdgeInsets.all(16),
+            child: Row(
+              children: [
+                Expanded(
+                  child: _ExamCardTitle(title: course.title, icon: icon),
+                ),
+                const Icon(Icons.chevron_right_rounded, size: 20),
+              ],
+            ),
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+class _ExamCardTitle extends StatelessWidget {
+  const _ExamCardTitle({required this.title, required this.icon});
+
+  final String title;
+  final IconData icon;
+
+  @override
+  Widget build(BuildContext context) => Row(
+    children: [
+      Icon(icon, size: 22, color: Theme.of(context).colorScheme.secondary),
+      const SizedBox(width: 12),
+      Expanded(
+        child: Text(title, style: Theme.of(context).textTheme.titleLarge),
+      ),
+    ],
+  );
 }
 
 class _Stat extends StatelessWidget {

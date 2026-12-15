@@ -8,10 +8,12 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'core/app_controller.dart';
 import 'core/ads/ads_controller.dart';
+import 'core/content_bank.dart';
 import 'core/firebase/firebase_gateway.dart';
 import 'core/study_repository.dart';
 import 'core/theme/app_theme.dart';
 import 'features/admin/admin_screen.dart';
+import 'features/exam_bank/exam_bank_screen.dart';
 import 'features/home/home_screen.dart';
 import 'features/jpt/jpt_entry.dart';
 import 'features/learn/learn_screen.dart';
@@ -25,6 +27,7 @@ import 'features/downloads/online_library_screen.dart';
 import 'features/sources/sources_screen.dart';
 import 'shared/app_shell.dart';
 import 'shared/online_gate.dart';
+import 'shared/widgets.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -50,13 +53,13 @@ class _BootstrapState extends State<Bootstrap> {
     setState(() => error = null);
     try {
       final prefs = await SharedPreferences.getInstance();
-      final repository = StudyRepository(seedStarter: false);
+      final repository = StudyRepository(preserveExistingLibrary: true);
       await repository.initialize();
       final app = AppController(
         repository,
-        FirebaseGateway(repository),
+        FirebaseGateway(repository, remoteQuestionContentEnabled: false),
         prefs,
-        requireInternet: true,
+        useBundledQuestions: true,
       );
       await app.load();
       if (!mounted) return;
@@ -137,7 +140,9 @@ class _MichiAppState extends ConsumerState<MichiApp>
 
   void _prepareAds() {
     final app = _app;
-    if (!app.onlineReady || !app.onboarded) {
+    if (!app.onlineReady ||
+        (app.useBundledQuestions && !app.networkAvailable) ||
+        !app.onboarded) {
       _adsStartedForConnection = false;
       return;
     }
@@ -199,16 +204,37 @@ class _MichiAppState extends ConsumerState<MichiApp>
         ),
         GoRoute(
           path: '/jpt',
+          redirect: (context, state) =>
+              app.useBundledQuestions ? '/study/jpt' : null,
           builder: (context, state) => const JptEntryScreen(),
         ),
         GoRoute(
+          path: '/study/:course',
+          redirect: (context, state) =>
+              BankCourse.values.asNameMap().containsKey(
+                state.pathParameters['course'],
+              )
+              ? null
+              : '/downloads',
+          builder: (context, state) => ExamBankSectionsScreen(
+            key: ValueKey(state.pathParameters['course']),
+            course: BankCourse.values.byName(state.pathParameters['course']!),
+          ),
+        ),
+        GoRoute(
           path: '/exam/:exam',
+          redirect: (context, state) => app.useBundledQuestions
+              ? _bundledExamRoute(app, state.pathParameters['exam']!)
+              : null,
           builder: (context, state) => state.pathParameters['exam'] == 'jpt'
               ? const JptEntryScreen()
               : ExamScreen(exam: state.pathParameters['exam']!),
         ),
         GoRoute(
           path: '/exam/:exam/:field',
+          redirect: (context, state) => app.useBundledQuestions
+              ? _bundledExamRoute(app, state.pathParameters['exam']!)
+              : null,
           builder: (context, state) => ExamScreen(
             exam: state.pathParameters['exam']!,
             fieldId: state.pathParameters['field'],
@@ -257,9 +283,17 @@ class _MichiAppState extends ConsumerState<MichiApp>
         ),
         GoRoute(
           path: '/downloads',
-          builder: (context, state) => app.requireInternet
-              ? const OnlineLibraryScreen()
-              : const DownloadsScreen(),
+          builder: (context, state) {
+            if (app.useBundledQuestions) {
+              return Scaffold(
+                appBar: AppBar(title: Text(app.t('Downloads'))),
+                body: PageBody(children: const [ExamCards()]),
+              );
+            }
+            return app.requireInternet
+                ? const OnlineLibraryScreen()
+                : const DownloadsScreen();
+          },
         ),
         GoRoute(
           path: '/notifications',
@@ -312,7 +346,7 @@ class _MichiAppState extends ConsumerState<MichiApp>
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
       final app = ref.read(appProvider);
-      if (app.requireInternet) {
+      if (app.requireInternet || app.useBundledQuestions) {
         unawaited(app.resumeOnlineAccess());
         return;
       }
@@ -356,3 +390,9 @@ class _MichiAppState extends ConsumerState<MichiApp>
     );
   }
 }
+
+String _bundledExamRoute(AppController app, String exam) => switch (exam) {
+  'jlpt' => '/study/${app.level.toLowerCase()}',
+  'jft' || 'ssw' || 'jpt' => '/study/$exam',
+  _ => '/home',
+};

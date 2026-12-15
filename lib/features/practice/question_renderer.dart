@@ -66,7 +66,7 @@ class _RendererState extends ConsumerState<QuestionRenderer> {
 
   Widget image(StudyQuestion q) {
     final path = q.imageAsset!;
-    if (path.startsWith('assets/')) {
+    if (isBundledStudyMedia(path)) {
       return Image.asset(
         path,
         height: 180,
@@ -438,7 +438,7 @@ class _AudioState extends ConsumerState<StudyAudioPlayer> {
 
   Future<void> load() async {
     try {
-      if (widget.asset.startsWith('assets/')) {
+      if (isBundledStudyMedia(widget.asset)) {
         await player.setAsset(widget.asset);
       } else {
         final bytes = await ref.read(appProvider).media(widget.asset);

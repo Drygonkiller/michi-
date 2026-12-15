@@ -2,11 +2,11 @@
 
 A native Flutter application for independent JLPT N5–N1, JPT, JFT-Basic and SSW preparation. Android, iOS and web share the Dart application; the mobile projects are native Flutter apps.
 
-## Study tracks and JPT practice
+## Offline study tracks (version `1.0.7+12`)
 
-Learners can switch tracks during practice. JLPT, JFT-Basic and SSW sessions retain their place and answers. JPT retains answered progress and begins a new quiz after leaving. The question library includes downloadable sets. JPT has a separate N1–N5 picker, mixed text and listening questions, and level-specific scoring.
+Home opens JLPT N5–N1, JPT, JFT-Basic and SSW. Every course includes 500 vocabulary questions, 500 kanji questions, and 250 listening questions with MP3s. The [GitHub question bank](content/) is bundled with the app. A section's **Download** action saves its questions for offline practice. Listening choices pair Japanese sentences with their English meanings.
 
-The live JPT bank contains original exercises. Third-party source recordings and test documents stay outside the app and this repository.
+Profile shows XP, level, accuracy, study minutes and streak. The existing local study records and optional Google or email account sync support the new practice flow. JPT uses original Michi practice material.
 
 ## Reliability and banner recovery (version `1.0.3+8`)
 
@@ -36,9 +36,9 @@ On Samsung, both Google's sample banner and the supplied banner unit rendered wi
 
 Updated **2026-10-15, Asia/Tokyo**. Version **`1.0.0+4`** requires internet and adds **200 original questions**, taking the collection from **100 to 300**. Firestore **revision 2** is published, and all nine pages passed anonymous server readback/checksums. That version's APK built and installed on Samsung: its library showed **300**, the existing Google account and saved-session Resume card remained, running-app/offline-cold-start access was blocked, and reconnect restored Home automatically. Its full Flutter suite passed **87/87**, security-rule emulator tests **12/12**, and analysis found no issues. See [version +4 APK/device verification](docs/android-internet-required-verification.json), [publication](docs/online-library-publication.json) and [server verification](docs/online-library-server-verification.json).
 
-The canonical `main` app now requires a fresh HTTPS connectivity check and a validated Firestore library before showing study screens. It opens an internet-required screen when access is unavailable; cached questions do not provide offline study. A lost network interface blocks access immediately. Wi-Fi without working internet is detected by a check every 15 seconds, with bounded request timeouts. Startup, resume and reconnect recheck the service. See [INTERNET_REQUIRED.md](docs/INTERNET_REQUIRED.md) for the exact behavior and verification status.
+That version required a fresh HTTPS connectivity check and a validated Firestore library before showing study screens. It detected a lost network interface immediately and checked internet reachability again every 15 seconds. See the [historical verification](docs/INTERNET_REQUIRED.md).
 
-Questions and the study catalog come from a versioned Firestore library. Future reviewed pilot updates can be published without replacing the APK. **Question library → Refresh questions** requests the latest version. Compatible question additions can apply while a saved session exists, provided every active question remains exactly unchanged. Changed or missing active questions defer the update until the saved session finishes; saved answers and choice order are never rewritten. Local SQLite remains for integrity checks, account isolation, history and session persistence; it does not grant offline access. Existing study data is preserved by the update.
+In that release, **Question library → Refresh questions** requested a versioned Firestore snapshot. Compatible changes could apply during a saved session. Changed or missing questions deferred the import to preserve saved answers and choice order.
 
 ## Run and build
 
@@ -50,7 +50,7 @@ flutter devices
 flutter run -d YOUR_ANDROID_DEVICE_ID
 ```
 
-Set up the Android or iOS Firebase client file locally using [Firebase setup](FIREBASE_SETUP.md). Git excludes these files. A complete published online library and working project access are required to use the app.
+Set up the Android or iOS Firebase client file locally for sign-in and sync. Git excludes these files. Guest practice can use the bundled bank without cloud access. See [Firebase setup](FIREBASE_SETUP.md).
 
 For the direct-install Android debug pilot:
 
@@ -70,7 +70,7 @@ The icon flag avoids this Windows machine's blocked font-subset utility. Without
 
 Users can tap **Sign in with Google** and choose their Gmail/Google account on the phone without creating a Michi password. Email/password remains available. The Oct 13 `1.0.0+3` Samsung pilot verified Google login, initial Firestore study preferences and staying signed in after cold reopen. Its **65/65** host-test result is historical evidence, not a result for the current change. See [GOOGLE_SIGN_IN.md](docs/GOOGLE_SIGN_IN.md) and [the receipt](docs/android-google-verification.json).
 
-The owner selected free Firebase services. Authentication, Firestore and the deployed Hosting connectivity endpoint are used. **Billing is not linked; Storage and Cloud Functions are not deployed.** The new question library uses Firestore documents, so it does not require Storage or Functions. The optional Storage package publisher, trusted deletion, server rankings and announcement dispatch remain unavailable. `MICHI_ENABLE_CLOUD_FUNCTIONS` defaults to false. See [FIREBASE_SETUP.md](FIREBASE_SETUP.md) and [LIVE_ONLINE_STATUS.md](docs/LIVE_ONLINE_STATUS.md).
+Michi uses the existing Firebase project for Authentication and account progress sync. The app reads exam questions and audio from its bundled copy of this repository's bank. See [Firebase setup](FIREBASE_SETUP.md).
 
 ## Study features and content limits
 
@@ -78,11 +78,11 @@ Vocabulary and kanji data: OpenJLPT (<https://github.com/evanclan/OpenJLPT>), [C
 
 See the [OpenJLPT source notice](https://github.com/evanclan/OpenJLPT/blob/main/NOTICE.md) for credits to JMdict, KANJIDIC2, Jonathan Waller's JLPT lists and Tatoeba.
 
-The [JLPT N5 question bank](content/jlpt/n5/) contains 500 vocabulary, 500 kanji, and 250 listening questions with MP3s. It is kept outside the app assets for a later import. The [N5 QA report](QA-REPORT.md#michi-jlpt-n5-question-qa) records the checks and review limits, and the [content credits](content/jlpt/n5/ATTRIBUTION.md) cover the dataset and listening voice.
+The bundled bank contains 10,000 questions and 2,000 listening clips across eight courses. The [N5 QA report](QA-REPORT.md#michi-jlpt-n5-question-qa) records checks and review limits. Each course folder includes its content credits, including the [N5 credits](content/jlpt/n5/ATTRIBUTION.md) for the dataset and listening voice.
 
 The app includes onboarding and track selection; lessons, vocabulary, kanji, flashcards and search; configurable practice; shuffled choices with stable answer IDs; saved timed sessions and answer review; mistakes, bookmarks, notes, spaced review, goals and history; four interface/explanation languages and light/dark appearance. Google/Email accounts sync study data through Firestore. Full mocks remain blocked when required section counts or recorded listening content are missing.
 
-The published general library contains **300 original pilot questions**, 22 lessons, 48 vocabulary cards, 20 kanji cards and references to original notice images. Server readback verified all question IDs and four explanation languages. Lesson bodies and card meanings remain English. The separate JPT bank contains original listening exercises. Independent educator, native-speaker and translation review remains required. See [CONTENT_REVIEW.md](docs/CONTENT_REVIEW.md).
+The earlier online pilot contained 300 questions and supporting lessons and cards. Lesson bodies and card meanings remain English. Independent educator, native-speaker and translation review of practice material remains required. See [content review](docs/CONTENT_REVIEW.md).
 
 ## Verification and tooling
 

@@ -9,6 +9,7 @@ import '../../core/theme/app_theme.dart';
 import '../../shared/widgets.dart';
 import '../../shared/localized_text.dart';
 import '../../shared/ad_privacy_options.dart';
+import '../progress/progress_screen.dart';
 
 class ProfileScreen extends ConsumerWidget {
   const ProfileScreen({super.key});
@@ -17,11 +18,16 @@ class ProfileScreen extends ConsumerWidget {
     final app = ref.watch(appProvider);
     return PageBody(
       children: [
-        const SizedBox(height: 14),
-        Text(
-          app.t('Your own\nway forward.'),
-          style: Theme.of(context).textTheme.headlineLarge,
-        ),
+        if (app.useBundledQuestions) ...[
+          if (app.stats case final stats?) JourneyOverview(stats: stats),
+          const SectionTitle('Your profile'),
+        ] else ...[
+          const SizedBox(height: 14),
+          Text(
+            app.t('Your own\nway forward.'),
+            style: Theme.of(context).textTheme.headlineLarge,
+          ),
+        ],
         const SizedBox(height: 24),
         SurfaceCard(
           child: Row(
@@ -80,6 +86,13 @@ class ProfileScreen extends ConsumerWidget {
         ...[
           ('Study target & daily goal', Icons.flag_outlined, '/planner'),
           ('Settings & language', Icons.tune, '/settings'),
+          if (app.useBundledQuestions) ...[
+            ('Bookmarks', Icons.bookmark_border, '/collection/bookmarks'),
+            ('Practice history', Icons.history, '/history'),
+            ('Learn', Icons.auto_stories_outlined, '/learn'),
+            ('Practice', Icons.edit_note_outlined, '/practice'),
+            ('Progress', Icons.bar_chart_outlined, '/progress'),
+          ],
           (
             app.requireInternet ? 'Question library' : 'Downloads',
             app.requireInternet
@@ -149,7 +162,9 @@ class ProfileScreen extends ConsumerWidget {
         const SizedBox(height: 22),
         LocalizedText(
           app.gateway.configured
-              ? app.cloudReachable
+              ? (app.useBundledQuestions
+                        ? app.networkAvailable
+                        : app.cloudReachable)
                     ? 'Online · project connected'
                     : 'Offline · downloaded lessons available'
               : 'Guest study · cloud configuration required',
@@ -166,7 +181,7 @@ class ProfileScreen extends ConsumerWidget {
           ),
         const SizedBox(height: 10),
         const LocalizedText(
-          'michi 1.0.0 · 一歩ずつ',
+          'michi · 一歩ずつ',
           textAlign: TextAlign.center,
           style: TextStyle(fontSize: 11, color: MichiColors.muted),
         ),
