@@ -32,7 +32,10 @@ StudyQuestion _example(String id, {bool listening = false}) => StudyQuestion(
   prompt: 'Test prompt $id',
   correctAnswers: const ['answer'],
   audioAsset: listening ? 'content/jlpt/n5/audio/example.mp3' : null,
-  explanations: const {'en': 'This is the sample explanation.'},
+  explanations: const {
+    'en': 'This is the sample explanation.',
+    'ja': 'これは解説の例です。',
+  },
   options: listening
       ? const [
           QuestionOption(id: 'wrong', text: '朝です。\nIt is morning.'),
@@ -214,17 +217,17 @@ void main() {
       ];
       expect(rows, orderedEquals(rows.toList()..sort()));
       expect(find.text('QUESTION 1 OF 2'), findsOneWidget);
-      expect(find.text('Next'), findsNothing);
+      expect(find.byKey(const ValueKey('bank-next')), findsNothing);
 
       await _answer(tester, 'answer');
       expect(find.byIcon(Icons.check_circle), findsOneWidget);
       expect(find.byIcon(Icons.cancel), findsNothing);
-      expect(find.text('This is the sample explanation.'), findsOneWidget);
+      expect(find.text('これは解説の例です。'), findsOneWidget);
       await tester.tap(_choice('wrong'));
       await tester.pump();
       expect(find.byIcon(Icons.cancel), findsNothing);
-      expect(find.text('QUESTION 1 OF 2'), findsOneWidget);
-      await tester.tap(find.text('Next'));
+      expect(find.text('第1問／全2問'), findsOneWidget);
+      await tester.tap(find.text('次へ'));
       await tester.pumpAndSettle();
       expect(find.text('QUESTION 2 OF 2'), findsOneWidget);
 
@@ -243,7 +246,7 @@ void main() {
         ),
         findsOneWidget,
       );
-      await tester.tap(find.text('Finish'));
+      await tester.tap(find.text('終了'));
       await pumpUntil(tester, () => find.text('50%').evaluate().isNotEmpty);
       expect(find.text('1 / 2'), findsOneWidget);
       expect(find.text('JLPT N5 · Vocabulary'), findsOneWidget);
@@ -297,7 +300,7 @@ void main() {
       tester.widget<IconButton>(find.byKey(_audioButton)).onPressed,
       isNull,
     );
-    await tester.pageBack();
+    await tester.tap(find.byTooltip('戻る'));
     await tester.pumpAndSettle();
     expect(audio.disposals, 1);
   });

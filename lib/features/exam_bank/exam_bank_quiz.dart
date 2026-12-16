@@ -13,6 +13,7 @@ import '../../shared/localized_text.dart';
 import '../../shared/widgets.dart';
 import '../jpt/jpt_audio_controller.dart';
 import '../practice/option_order.dart';
+import 'bank_question_text.dart';
 
 final examBankAudioFactoryProvider = Provider<JptAudioController Function()>(
   (ref) => JptAudioController.new,
@@ -54,6 +55,7 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
   var _editingNote = false;
 
   StudyQuestion get _question => _questions[_index];
+  bool get _hasAnswer => _answers.containsKey(_question.id);
 
   @override
   void initState() {
@@ -103,8 +105,9 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
   }
 
   void _select(String optionId) {
-    if (_answers.containsKey(_question.id)) return;
+    if (_hasAnswer) return;
     _questionTimer.stop();
+    ScaffoldMessenger.maybeOf(context)?.removeCurrentSnackBar();
     setState(() => _answers[_question.id] = [optionId]);
     unawaited(_stopAudio());
     unawaited(_saveAnswer());
@@ -129,7 +132,7 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
       unawaited(app.sync());
     } catch (_) {
       if (mounted && !_answerSaved) {
-        showMessage(context, 'Couldn’t save your answer. Try again.');
+        showMessage(context, '回答を保存できませんでした。もう一度お試しください。');
       }
     } finally {
       if (mounted) setState(() => _savingAnswer = false);
@@ -173,7 +176,7 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
       unawaited(app.sync());
     } catch (_) {
       if (mounted && _result == null) {
-        showMessage(context, 'Couldn’t save your result. Try again.');
+        showMessage(context, '結果を保存できませんでした。もう一度お試しください。');
       }
     } finally {
       if (mounted) setState(() => _savingResult = false);
@@ -192,7 +195,12 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
       }
       unawaited(app.sync());
     } catch (_) {
-      if (mounted) showMessage(context, 'Couldn’t save your bookmark.');
+      if (mounted) {
+        showMessage(
+          context,
+          _hasAnswer ? 'ブックマークを保存できませんでした。' : 'Couldn’t save your bookmark.',
+        );
+      }
     } finally {
       if (mounted) setState(() => _savingBookmark = false);
     }
@@ -207,10 +215,13 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
     try {
       var text = await app.repo.note(id);
       if (!mounted || _question.id != id) return;
+      final japanese = _hasAnswer;
       final note = await showDialog<String>(
         context: context,
         builder: (context) => AlertDialog(
-          title: const LocalizedText('Study note'),
+          title: japanese
+              ? const Text('学習ノート')
+              : const LocalizedText('Study note'),
           content: TextFormField(
             initialValue: text,
             onChanged: (value) => text = value,
@@ -221,11 +232,13 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(context),
-              child: const LocalizedText('Cancel'),
+              child: japanese
+                  ? const Text('キャンセル')
+                  : const LocalizedText('Cancel'),
             ),
             FilledButton(
               onPressed: () => Navigator.pop(context, text),
-              child: const LocalizedText('Save'),
+              child: japanese ? const Text('保存') : const LocalizedText('Save'),
             ),
           ],
         ),
@@ -235,7 +248,12 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
         unawaited(app.sync());
       }
     } catch (_) {
-      if (mounted) showMessage(context, 'Couldn’t save your study note.');
+      if (mounted) {
+        showMessage(
+          context,
+          _hasAnswer ? '学習ノートを保存できませんでした。' : 'Couldn’t save your study note.',
+        );
+      }
     } finally {
       _editingNote = false;
     }
@@ -253,21 +271,57 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
     }
     final q = _question;
     final answer = _answers[q.id];
+    final answered = answer != null;
     final theme = Theme.of(context);
     final audio = _audio;
-    final explanation = q.explanation(app.explanationLanguage);
+    final prompt = bankPrompt(q);
+    final explanation = answered ? bankJapaneseExplanation(q) : '';
     final options = {for (final option in q.options) option.id: option};
     final lastQuestion = _index + 1 == _questions.length;
+    final sectionTitle = switch (widget.section) {
+      BankSection.vocabulary => '語彙',
+      BankSection.kanji => '漢字',
+      BankSection.listening => '聴解',
+    };
+    final course = widget.course;
+    final courseTitle = switch (course) {
+      BankCourse.jft => '国際交流基金日本語基礎テスト',
+      BankCourse.ssw => '特定技能',
+      BankCourse.jpt => 'ジェーピーティー',
+      _ => '日本語能力試験・レベル ${course.level.substring(1)}',
+    };
+    final displaySection = app.t(widget.section.title);
+    final displayProgress = app.tf('QUESTION {current} OF {total}', {
+      'current': _index + 1,
+      'total': _questions.length,
+    });
     return PopScope(
       onPopInvokedWithResult: (didPop, _) {
         if (didPop) unawaited(_stopAudio());
       },
       child: Scaffold(
         appBar: AppBar(
-          title: LocalizedText(widget.section.title),
+          automaticallyImplyLeading: !answered,
+          leading: answered && Navigator.canPop(context)
+              ? IconButton(
+                  tooltip: '戻る',
+                  onPressed: () => Navigator.maybePop(context),
+                  icon: const Icon(Icons.arrow_back),
+                )
+              : null,
+          title: answered
+              ? Text(sectionTitle)
+              : Text(
+                  displaySection,
+                  style: _questionLabelStyle(
+                    context,
+                    displaySection,
+                    theme.textTheme.titleLarge,
+                  ),
+                ),
           actions: [
             IconButton(
-              tooltip: app.t('Study note'),
+              tooltip: answered ? '学習ノート' : app.t('Study note'),
               onPressed: _editNote,
               icon: const Icon(Icons.note_alt_outlined),
             ),
@@ -276,9 +330,11 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
               builder: (context, snapshot) {
                 final marked = snapshot.data == true;
                 return IconButton(
-                  tooltip: app.t(
-                    marked ? 'Remove bookmark' : 'Bookmark for review',
-                  ),
+                  tooltip: answered
+                      ? (marked ? 'ブックマークを削除' : '復習用にブックマーク')
+                      : app.t(
+                          marked ? 'Remove bookmark' : 'Bookmark for review',
+                        ),
                   onPressed:
                       _savingBookmark ||
                           snapshot.connectionState != ConnectionState.done
@@ -292,7 +348,7 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
         ),
         body: SafeArea(
           top: false,
-          bottom: answer == null,
+          bottom: !answered,
           child: PageBody(
             key: ValueKey(q.id),
             children: [
@@ -300,6 +356,7 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
                 value: (_index + 1) / _questions.length,
                 minHeight: 4,
                 borderRadius: BorderRadius.circular(8),
+                semanticsLabel: answered ? '進捗' : null,
               ),
               const SizedBox(height: 18),
               Wrap(
@@ -307,48 +364,59 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
                 spacing: 12,
                 runSpacing: 8,
                 children: [
-                  Pill(widget.course.title),
+                  Pill(courseTitle),
                   Text(
-                    app.tf('QUESTION {current} OF {total}', {
-                      'current': _index + 1,
-                      'total': _questions.length,
-                    }),
-                    style: theme.textTheme.labelMedium,
+                    answered
+                        ? '第${_index + 1}問／全${_questions.length}問'
+                        : displayProgress,
+                    style: answered
+                        ? theme.textTheme.labelMedium
+                        : _questionLabelStyle(
+                            context,
+                            displayProgress,
+                            theme.textTheme.bodyLarge,
+                          ),
                   ),
                 ],
               ),
               const SizedBox(height: 18),
-              Text(q.prompt, style: theme.textTheme.titleLarge),
+              _QuestionLines(
+                japanese: prompt.japanese,
+                english: answered ? '' : prompt.english,
+                japaneseStyle: theme.textTheme.titleLarge,
+              ),
               if (audio != null) ...[
                 const SizedBox(height: 16),
                 _BankAudio(
                   controller: audio,
                   asset: q.audioAsset,
-                  locked: answer != null,
+                  locked: answered,
                 ),
               ],
               const SizedBox(height: 20),
               for (final (position, id) in _order[q.id]!.indexed) ...[
                 _BankChoice(
                   key: ValueKey('bank-choice-${q.id}-$id'),
+                  question: q,
                   option: options[id]!,
                   position: position,
-                  correct: answer != null && q.correctAnswers.contains(id),
+                  answered: answered,
+                  correct: answered && q.correctAnswers.contains(id),
                   wrong:
                       answer?.contains(id) == true &&
                       !q.correctAnswers.contains(id),
-                  onTap: answer == null ? () => _select(id) : null,
+                  onTap: answered ? null : () => _select(id),
                 ),
                 const SizedBox(height: 9),
               ],
-              if (answer != null && explanation.isNotEmpty) ...[
+              if (explanation.isNotEmpty) ...[
                 const SizedBox(height: 6),
                 SurfaceCard(child: Text(explanation)),
               ],
             ],
           ),
         ),
-        bottomNavigationBar: answer == null
+        bottomNavigationBar: !answered
             ? null
             : SafeArea(
                 top: false,
@@ -359,7 +427,7 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
                       TextButton(
                         key: const ValueKey('bank-finish-early'),
                         onPressed: _savingResult ? null : _finish,
-                        child: const LocalizedText('Finish'),
+                        child: const Text('終了'),
                       ),
                       const SizedBox(width: 12),
                     ],
@@ -375,14 +443,14 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
                             : lastQuestion
                             ? _finish
                             : _next,
-                        child: LocalizedText(
+                        child: Text(
                           _savingAnswer || _savingResult
-                              ? 'Saving…'
+                              ? '保存中…'
                               : !_answerSaved
-                              ? 'Retry'
+                              ? '再試行'
                               : lastQuestion
-                              ? 'Finish'
-                              : 'Next',
+                              ? '終了'
+                              : '次へ',
                         ),
                       ),
                     ),
@@ -394,19 +462,59 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
   }
 }
 
+TextStyle _englishStyle(BuildContext context, TextStyle? japaneseStyle) =>
+    (japaneseStyle ?? const TextStyle()).copyWith(
+      fontSize: (japaneseStyle?.fontSize ?? 16) * .65,
+      fontWeight: FontWeight.w400,
+      color: Theme.of(context).colorScheme.onSurfaceVariant,
+    );
+
+TextStyle? _questionLabelStyle(
+  BuildContext context,
+  String label,
+  TextStyle? style,
+) =>
+    RegExp(r'[A-Za-z]').hasMatch(label) ? _englishStyle(context, style) : style;
+
+class _QuestionLines extends StatelessWidget {
+  const _QuestionLines({
+    required this.japanese,
+    required this.english,
+    required this.japaneseStyle,
+  });
+
+  final String japanese, english;
+  final TextStyle? japaneseStyle;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      if (japanese.isNotEmpty) Text(japanese, style: japaneseStyle),
+      if (english.isNotEmpty) ...[
+        if (japanese.isNotEmpty) const SizedBox(height: 2),
+        Text(english, style: _englishStyle(context, japaneseStyle)),
+      ],
+    ],
+  );
+}
+
 class _BankChoice extends StatelessWidget {
   const _BankChoice({
     super.key,
+    required this.question,
     required this.option,
     required this.position,
+    required this.answered,
     required this.correct,
     required this.wrong,
     this.onTap,
   });
 
+  final StudyQuestion question;
   final QuestionOption option;
   final int position;
-  final bool correct, wrong;
+  final bool answered, correct, wrong;
   final VoidCallback? onTap;
 
   @override
@@ -420,7 +528,17 @@ class _BankChoice extends StatelessWidget {
         : wrong
         ? scheme.error
         : scheme.onSurfaceVariant;
-    final texts = option.text.split('\n');
+    final texts = bankOption(question, option);
+    final japaneseAnswer = answered ? bankJapaneseAnswer(question, option) : '';
+    final japanese = !answered
+        ? texts.japanese
+        : japaneseAnswer.isNotEmpty
+        ? japaneseAnswer
+        : correct
+        ? '正解の選択肢'
+        : wrong
+        ? '選んだ選択肢'
+        : '';
     return SurfaceCard(
       onTap: onTap,
       color: correct || wrong
@@ -434,24 +552,16 @@ class _BankChoice extends StatelessWidget {
             backgroundColor: tint.withValues(alpha: .11),
             foregroundColor: tint,
             child: Text(
-              String.fromCharCode(65 + position),
+              answered ? 'アイウエ'[position] : String.fromCharCode(65 + position),
               style: theme.textTheme.labelMedium,
             ),
           ),
           const SizedBox(width: 12),
           Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(texts.first, style: theme.textTheme.bodyLarge),
-                if (texts.length > 1)
-                  Text(
-                    texts.skip(1).join('\n'),
-                    style: theme.textTheme.bodyMedium?.copyWith(
-                      color: scheme.onSurfaceVariant,
-                    ),
-                  ),
-              ],
+            child: _QuestionLines(
+              japanese: japanese,
+              english: answered ? '' : texts.english,
+              japaneseStyle: theme.textTheme.bodyLarge,
             ),
           ),
           if (correct || wrong) ...[
@@ -459,9 +569,7 @@ class _BankChoice extends StatelessWidget {
             Icon(
               correct ? Icons.check_circle : Icons.cancel,
               color: tint,
-              semanticLabel: AppStrings(
-                Localizations.localeOf(context).languageCode,
-              ).get(correct ? 'Correct' : 'Incorrect'),
+              semanticLabel: correct ? '正解' : '不正解',
             ),
           ],
         ],
@@ -495,33 +603,44 @@ class _BankAudio extends StatelessWidget {
         JptAudioPhase.error => 'Retry audio',
         _ => 'Play recording',
       };
+      final strings = AppStrings(Localizations.localeOf(context).languageCode);
+      final displayLabel = locked
+          ? '音声の再生'
+          : strings.get(
+              asset == null
+                  ? 'Audio is unavailable.'
+                  : error ?? (loading ? 'Loading audio…' : label),
+            );
       return SurfaceCard(
         padding: const EdgeInsets.fromLTRB(12, 8, 16, 8),
         child: Row(
           children: [
             IconButton.filled(
               key: const ValueKey('bank-audio'),
-              tooltip: AppStrings(Localizations.localeOf(context).languageCode)
-                  .get(label),
+              tooltip: locked ? displayLabel : strings.get(label),
               onPressed: locked || loading || asset == null
                   ? null
                   : () => controller.toggle('asset:///$asset'),
-              icon: loading
+              icon: loading && !locked
                   ? const SizedBox.square(
                       dimension: 18,
                       child: CircularProgressIndicator(strokeWidth: 2),
                     )
                   : Icon(
-                      playing ? Icons.pause_rounded : Icons.play_arrow_rounded,
+                      playing && !locked
+                          ? Icons.pause_rounded
+                          : Icons.play_arrow_rounded,
                     ),
             ),
             const SizedBox(width: 10),
             Expanded(
-              child: LocalizedText(
-                asset == null
-                    ? 'Audio is unavailable.'
-                    : error ?? (loading ? 'Loading audio…' : label),
-                style: Theme.of(context).textTheme.titleMedium,
+              child: Text(
+                displayLabel,
+                style: _questionLabelStyle(
+                  context,
+                  displayLabel,
+                  Theme.of(context).textTheme.titleMedium,
+                ),
               ),
             ),
           ],

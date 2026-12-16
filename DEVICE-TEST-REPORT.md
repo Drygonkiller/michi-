@@ -1,32 +1,40 @@
 # Michi device test report
 
-Tested on December 15, 2026 (Asia/Tokyo). The project moved from `1.0.6+11` to `1.0.7+12`.
+Verified December 16, 2026 (Asia/Tokyo). Version 1.0.7+12 → 1.0.8+13.
+
+The question screen displays Japanese normally and English at 65% size in muted gray. After answering, question text, options, explanation, feedback marks, controls and accessibility labels display Japanese only. Results retain their existing labels.
+
+| Bank | Meaning before → after | Onyomi | Kunyomi | Word use | Word reading | Kanji coverage |
+| --- | --- | --- | --- | --- | --- | --- |
+| N1 | 200 → 150 | 150 → 150 | 100 → 100 | 25 → 50 | 25 → 50 | 500 → 500 |
+| N2 | 398 → 300 | 50 → 50 | 30 → 50 | 11 → 50 | 11 → 50 | 398 → 398 |
+| N3 | 387 → 290 | 60 → 60 | 30 → 50 | 12 → 50 | 11 → 50 | 387 → 387 |
+| N4 | 169 → 131 | 169 → 169 | 100 → 100 | 31 → 50 | 31 → 50 | 169 → 169 |
+| JFT-Basic | 170 → 130 | 170 → 170 | 100 → 100 | 30 → 50 | 30 → 50 | 200 → 200 |
+
+All five banks contain 500 questions, four distinct choices each, distinct questions, and 125 correct answers in each option position. Retained questions preserve their IDs and contents. New JFT questions use OpenJLPT with updated attribution alongside retained original Michi questions.
+
+Part A was pushed as a89f3734b864d68944ef59837e9f116b5b624938.
+
+## Galaxy A25 checks
+
+The connected Samsung SM-A253C runs Android 16 (API 36). The isolated Michi Preview was launched using flutter run.
 
 | Check | Result |
 | --- | --- |
-| Phone | Samsung Galaxy A25 (SM-A253C), Android 16 (API 36), connected over USB |
-| Launch | Pass. `flutter run` launched the final source on the phone. Home rendered and responded to touch. |
-| Installation scope | The existing Michi Preview was updated in place. The Google Play installation of `app.michiprep.michi` retained its version and installation metadata. The checked-in production identity is unchanged. |
-| Flutter analysis | Clean |
-| Flutter test suite | 281 passed, including the existing tests and new bank, offline, Home and quiz tests. |
-| App artifacts | Direct debug installation only. Temporary debug installers were removed after testing. No release APK or app bundle was built or exported. |
+| Launch | Passed |
+| Vocabulary small English options | Passed, screenshot captured |
+| Listening normal Japanese with small English below | Passed, screenshot captured |
+| Wrong answer and correct answer feedback with Japanese only | Passed, including accessibility labels |
+| Result screen | Passed, existing labels retained |
+| N2 kunyomi, word use and word reading | All observed, screenshots captured |
+| N3 kunyomi, word use and word reading | All observed, screenshots captured |
 
-## Phone checks
+Screenshots are retained locally in the sibling michi-bilingual-2026-12-16 folder. Only practice content and the phone status bar are present in those images.
 
-| Step | Result |
-| --- | --- |
-| Home and JLPT N5 | Pass. Home and Profile were the two tabs. The N5 chip opened the three section cards. |
-| Vocabulary | Pass. One correct answer showed a green check. A wrong answer showed a red cross on the selection and a green check on the correct answer. Options locked and the quiz waited for Next or Finish. |
-| Results | Pass. After two answers the result showed 1 of 2 and 50%, with Play again and Back to sections. |
-| Listening | Pass. Four Japanese and English pairs were visible before playback. Touching Play, Pause and Resume changed the control state as expected. The phone playback capture contained a non-silent signal. Answering stopped playback and locked the options. |
-| Download and offline replay | Pass. Listening changed to Downloaded. After Wi-Fi and mobile data were temporarily disabled, Android reported no active network. The downloaded N5 Listening quiz reopened, played a recording and accepted an answer. Both radio settings were restored. |
-| Profile | Pass. The progress card showed Level 1, 176 total XP and 24 XP to the next level. The stat cards showed 23 questions, 61% accuracy, 5 study minutes and a one-day streak. |
-| Home banner | Pass for Google's sample banner. Home displayed the Test Ad label and logged a loaded callback and an impression. The section and quiz screens had no banner. |
+Flutter analysis passed. The first corrected suite passed 287 tests. A later full rerun encountered a 30-second SQLite reopening timeout under concurrent Android compilation; the final reduced-concurrency rerun is recorded below.
 
-The phone test used the Preview guest profile. Live Google/email sign-in, live progress sync and production ad delivery were outside this phone session. The existing auth flow and progress storage were exercised in the Flutter suite. The one-day streak currently displays the plural label “1 days.” Flutter's Android build logged an existing plugin compatibility warning. No unhandled startup error appeared in the final Preview log.
+During testing the progress accessibility value assertion and a Back icon English accessibility label were corrected. Android reported existing Kotlin plugin compatibility warnings. Testing used the guest Preview profile.
 
-## Bundled content
-
-JLPT N5, N4, N3, N2 and N1, JFT-Basic, SSW and JPT are all present. Each has 500 vocabulary, 500 kanji and 250 listening questions with 250 MP3s. That is 10,000 questions and 2,000 recordings. Every section and audio path was validated in the Flutter suite. The phone interaction covered the N5 flow.
-
-The Part A archive contained 9,000 question rows and 1,750 MP3s. It updated N5 Listening and added the other seven courses in commit [0757662](https://github.com/Drygonkiller/michi-/commit/075766295953301af4c21a29e4d276b8e4e64eb3). JPT contains original Michi practice. Firebase remains available for the existing account and progress sync. The bundled bank supplies questions and recordings.
+No release APK or app bundle was built. Flutter run uses temporary debug installation files internally.
+Final rerun passed all 287 tests with concurrency set to two. Final Flutter analysis was clean.
