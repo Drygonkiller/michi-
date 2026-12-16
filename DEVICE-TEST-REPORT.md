@@ -38,3 +38,10 @@ During testing the progress accessibility value assertion and a Back icon Englis
 
 No release APK or app bundle was built. Flutter run uses temporary debug installation files internally.
 Final rerun passed all 287 tests with concurrency set to two. Final Flutter analysis was clean.
+
+## Follow-up bug fixes
+
+The quiz now pauses its timers when the application becomes inactive, hidden or paused, and while a study note is open. Result duration uses active study time. Next and Finish also wait for the answer-saving operation to complete. English-only distractors display Japanese status labels after grading instead of empty option cards. The one-day Profile label uses “1 day.”
+
+Flutter analysis was clean for these changes. The updated Preview was launched using flutter run on the Galaxy A25. The vocabulary small-English display, bilingual listening, Japanese-only wrong-answer feedback and result labels were verified again through touch. The background timer has an additional regression test.
+Final follow-up verification passed all 288 tests, including the background timer regression.

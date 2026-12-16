@@ -177,6 +177,41 @@ Future<void> _answer(WidgetTester tester, String option) async {
 }
 
 void main() {
+  testWidgets(
+    'background time is excluded from quiz duration and study minutes',
+    (tester) async {
+      final (repo, _) = await _mount(tester);
+      await _open(tester, _vocabSection);
+      final elapsed = Stopwatch()..start();
+      tester.binding.handleAppLifecycleStateChanged(
+        AppLifecycleState.paused,
+      );
+      final paused = Stopwatch()..start();
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 2200)),
+      );
+      paused.stop();
+      tester.binding.handleAppLifecycleStateChanged(
+        AppLifecycleState.resumed,
+      );
+      await _answer(tester, 'answer');
+      await tester.tap(find.byKey(const ValueKey('bank-finish-early')));
+      await pumpUntil(
+        tester,
+        () => find.text('Play again').evaluate().isNotEmpty,
+      );
+      final stats = await pumpFuture(tester, repo.stats());
+      elapsed.stop();
+      final foregroundBound = (elapsed.elapsed - paused.elapsed).inSeconds + 1;
+      expect(
+        stats.history.single.durationSeconds,
+        lessThanOrEqualTo(foregroundBound),
+      );
+      expect(stats.total, 1);
+      expect(tester.takeException(), isNull);
+    },
+  );
+
   testWidgets('sections show counts and track an in-flight download', (
     tester,
   ) async {

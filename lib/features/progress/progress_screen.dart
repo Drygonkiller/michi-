@@ -284,7 +284,7 @@ class JourneyOverview extends ConsumerWidget {
                 Icons.schedule,
               ),
               _Metric(
-                '${s.streak} days',
+                '${s.streak} ${s.streak == 1 ? 'day' : 'days'}',
                 'Meaningful study streak',
                 Icons.local_fire_department_outlined,
               ),

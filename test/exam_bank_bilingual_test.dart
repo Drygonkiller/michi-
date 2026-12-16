@@ -181,6 +181,8 @@ void main() {
 
       await _answerWrong(tester);
       _expectJapaneseAnswer(tester);
+      expect(find.text('その他の選択肢'), findsNWidgets(2));
+      expect(find.text('選んだ選択肢'), findsOneWidget);
       expect(
         find.descendant(
           of: find.byKey(_answer),

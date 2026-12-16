@@ -40,6 +40,8 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
   final _random = Random();
   final _answers = <String, List<String>>{};
   final _questionTimer = Stopwatch();
+  final _studyTimer = Stopwatch();
+  var _foreground = true;
   JptAudioController? _audio;
   late List<StudyQuestion> _questions;
   late Map<String, List<String>> _order;
@@ -68,6 +70,9 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
   }
 
   void _start() {
+    _studyTimer
+      ..reset()
+      ..start();
     _startedAt = DateTime.now();
     _sessionId =
         'bank-${_startedAt.microsecondsSinceEpoch}-${_random.nextInt(1 << 30)}';
@@ -91,14 +96,23 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
+    _foreground = state == AppLifecycleState.resumed;
     if (state == AppLifecycleState.paused ||
-        state == AppLifecycleState.hidden) {
+        state == AppLifecycleState.hidden ||
+        state == AppLifecycleState.inactive) {
+      _questionTimer.stop();
+      _studyTimer.stop();
       unawaited(_stopAudio());
+    } else if (_foreground && _result == null && !_editingNote) {
+      _studyTimer.start();
+      if (!_hasAnswer) _questionTimer.start();
     }
   }
 
   @override
   void dispose() {
+    _questionTimer.stop();
+    _studyTimer.stop();
     WidgetsBinding.instance.removeObserver(this);
     _audio?.dispose();
     super.dispose();
@@ -140,7 +154,10 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
   }
 
   void _next() {
-    if (!_answerSaved || _savingResult || _index + 1 >= _questions.length) {
+    if (!_answerSaved ||
+        _savingAnswer ||
+        _savingResult ||
+        _index + 1 >= _questions.length) {
       return;
     }
     unawaited(_stopAudio());
@@ -151,7 +168,7 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
   }
 
   Future<void> _finish() async {
-    if (!_answerSaved || _savingResult) return;
+    if (!_answerSaved || _savingAnswer || _savingResult) return;
     final app = ref.read(appProvider);
     final answered = _questions.take(_index + 1).toList();
     final entry = HistoryEntry(
@@ -160,7 +177,7 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
       exam: _question.exam,
       level: _question.level,
       startedAt: _startedAt,
-      durationSeconds: max(0, DateTime.now().difference(_startedAt).inSeconds),
+      durationSeconds: _studyTimer.elapsed.inSeconds,
       total: answered.length,
       correct: answered.where((q) => scoreAnswer(q, _answers[q.id]!)).length,
       answers: Map.of(_answers),
@@ -171,7 +188,10 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
     unawaited(_stopAudio());
     try {
       await app.repo.saveHistory(entry);
-      if (mounted) setState(() => _result = entry);
+      if (mounted) {
+        _studyTimer.stop();
+        setState(() => _result = entry);
+      }
       await app.refresh();
       unawaited(app.sync());
     } catch (_) {
@@ -209,6 +229,8 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
   Future<void> _editNote() async {
     if (_editingNote) return;
     _editingNote = true;
+    _questionTimer.stop();
+    _studyTimer.stop();
     final app = ref.read(appProvider);
     final id = _question.id;
     unawaited(_stopAudio());
@@ -256,6 +278,10 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
       }
     } finally {
       _editingNote = false;
+      if (mounted && _foreground && _result == null) {
+        _studyTimer.start();
+        if (!_hasAnswer) _questionTimer.start();
+      }
     }
   }
 
@@ -426,7 +452,9 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
                     if (_answerSaved && !lastQuestion) ...[
                       TextButton(
                         key: const ValueKey('bank-finish-early'),
-                        onPressed: _savingResult ? null : _finish,
+                        onPressed: _savingAnswer || _savingResult
+                            ? null
+                            : _finish,
                         child: const Text('終了'),
                       ),
                       const SizedBox(width: 12),
@@ -538,7 +566,7 @@ class _BankChoice extends StatelessWidget {
         ? '正解の選択肢'
         : wrong
         ? '選んだ選択肢'
-        : '';
+        : 'その他の選択肢';
     return SurfaceCard(
       onTap: onTap,
       color: correct || wrong
