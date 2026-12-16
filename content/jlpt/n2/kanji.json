@@ -3,28 +3,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「党」?",
-    "options": [
-      "drip",
-      "party",
-      "heal",
-      "navigate"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "党",
-    "explanation": "「党」 can mean “party.”",
-    "distractor_ids": [
-      "滴",
-      "療",
-      "航"
-    ],
-    "id": "jlpt-n2-kanji-001"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「協」?",
     "options": [
       "star",
@@ -130,28 +108,6 @@
       "傾"
     ],
     "id": "jlpt-n2-kanji-006"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「設」?",
-    "options": [
-      "beam",
-      "lower",
-      "kettle",
-      "establishment"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "設",
-    "explanation": "「設」 can mean “establishment.”",
-    "distractor_ids": [
-      "釜",
-      "低",
-      "桁"
-    ],
-    "id": "jlpt-n2-kanji-007"
   },
   {
     "level": "N2",
@@ -355,72 +311,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「村」?",
-    "options": [
-      "bottom",
-      "kick",
-      "village",
-      "soft"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "村",
-    "explanation": "「村」 can mean “village.”",
-    "distractor_ids": [
-      "蹴",
-      "底",
-      "軟"
-    ],
-    "id": "jlpt-n2-kanji-017"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「勢」?",
-    "options": [
-      "forces",
-      "bountiful",
-      "savings",
-      "nose"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "勢",
-    "explanation": "「勢」 can mean “forces.”",
-    "distractor_ids": [
-      "豊",
-      "貯",
-      "鼻"
-    ],
-    "id": "jlpt-n2-kanji-018"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「減」?",
-    "options": [
-      "sash",
-      "leather",
-      "reformation",
-      "dwindle"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "減",
-    "explanation": "「減」 can mean “dwindle.”",
-    "distractor_ids": [
-      "改",
-      "帯",
-      "革"
-    ],
-    "id": "jlpt-n2-kanji-019"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「再」?",
     "options": [
       "semi-",
@@ -509,28 +399,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「防」?",
-    "options": [
-      "heart",
-      "each",
-      "ward off",
-      "ashes"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "防",
-    "explanation": "「防」 can mean “ward off.”",
-    "distractor_ids": [
-      "灰",
-      "奥",
-      "各"
-    ],
-    "id": "jlpt-n2-kanji-024"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「補」?",
     "options": [
       "root",
@@ -570,28 +438,6 @@
       "殿"
     ],
     "id": "jlpt-n2-kanji-026"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「導」?",
-    "options": [
-      "guidance",
-      "fragrant",
-      "skill",
-      "skin"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "導",
-    "explanation": "「導」 can mean “guidance.”",
-    "distractor_ids": [
-      "技",
-      "膚",
-      "匂"
-    ],
-    "id": "jlpt-n2-kanji-027"
   },
   {
     "level": "N2",
@@ -751,50 +597,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「武」?",
-    "options": [
-      "prize",
-      "trouble",
-      "warrior",
-      "quake"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "武",
-    "explanation": "「武」 can mean “warrior.”",
-    "distractor_ids": [
-      "賞",
-      "悩",
-      "震"
-    ],
-    "id": "jlpt-n2-kanji-035"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「象」?",
-    "options": [
-      "elephant",
-      "ritual",
-      "castle",
-      "gigantic"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "象",
-    "explanation": "「象」 can mean “elephant.”",
-    "distractor_ids": [
-      "城",
-      "巨",
-      "祭"
-    ],
-    "id": "jlpt-n2-kanji-036"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「域」?",
     "options": [
       "range",
@@ -812,50 +614,6 @@
       "仲"
     ],
     "id": "jlpt-n2-kanji-037"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「額」?",
-    "options": [
-      "forehead",
-      "thread",
-      "ashes",
-      "castle"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "額",
-    "explanation": "「額」 can mean “forehead.”",
-    "distractor_ids": [
-      "灰",
-      "糸",
-      "城"
-    ],
-    "id": "jlpt-n2-kanji-038"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「欧」?",
-    "options": [
-      "bridge",
-      "rise up",
-      "Europe",
-      "complete"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "欧",
-    "explanation": "「欧」 can mean “Europe.”",
-    "distractor_ids": [
-      "了",
-      "橋",
-      "昇"
-    ],
-    "id": "jlpt-n2-kanji-039"
   },
   {
     "level": "N2",
@@ -883,50 +641,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「準」?",
-    "options": [
-      "tender",
-      "Europe",
-      "boulder",
-      "semi-"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "準",
-    "explanation": "「準」 can mean “semi-.”",
-    "distractor_ids": [
-      "欧",
-      "柔",
-      "岩"
-    ],
-    "id": "jlpt-n2-kanji-041"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「賞」?",
-    "options": [
-      "shouldering",
-      "wrap",
-      "mould",
-      "prize"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "賞",
-    "explanation": "「賞」 can mean “prize.”",
-    "distractor_ids": [
-      "型",
-      "包",
-      "担"
-    ],
-    "id": "jlpt-n2-kanji-042"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「辺」?",
     "options": [
       "wheel",
@@ -944,28 +658,6 @@
       "輪"
     ],
     "id": "jlpt-n2-kanji-043"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「造」?",
-    "options": [
-      "practice",
-      "rise up",
-      "shellfish",
-      "create"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "造",
-    "explanation": "「造」 can mean “create.”",
-    "distractor_ids": [
-      "貝",
-      "練",
-      "昇"
-    ],
-    "id": "jlpt-n2-kanji-044"
   },
   {
     "level": "N2",
@@ -1169,28 +861,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「極」?",
-    "options": [
-      "extreme",
-      "blossom",
-      "transport",
-      "entrails"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "極",
-    "explanation": "「極」 can mean “extreme.”",
-    "distractor_ids": [
-      "臓",
-      "咲",
-      "輸"
-    ],
-    "id": "jlpt-n2-kanji-054"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「含」?",
     "options": [
       "level",
@@ -1235,50 +905,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「量」?",
-    "options": [
-      "ward",
-      "quantity",
-      "tracks",
-      "thorn"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "量",
-    "explanation": "「量」 can mean “quantity.”",
-    "distractor_ids": [
-      "区",
-      "跡",
-      "刺"
-    ],
-    "id": "jlpt-n2-kanji-057"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「型」?",
-    "options": [
-      "mould",
-      "skeleton",
-      "stamp",
-      "short"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "型",
-    "explanation": "「型」 can mean “mould.”",
-    "distractor_ids": [
-      "短",
-      "骨",
-      "印"
-    ],
-    "id": "jlpt-n2-kanji-058"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「況」?",
     "options": [
       "search",
@@ -1318,28 +944,6 @@
       "卵"
     ],
     "id": "jlpt-n2-kanji-060"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「専」?",
-    "options": [
-      "bottle",
-      "specialty",
-      "pure",
-      "vessels"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "専",
-    "explanation": "「専」 can mean “specialty.”",
-    "distractor_ids": [
-      "隻",
-      "瓶",
-      "清"
-    ],
-    "id": "jlpt-n2-kanji-061"
   },
   {
     "level": "N2",
@@ -1477,50 +1081,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「細」?",
-    "options": [
-      "compare",
-      "ward",
-      "dainty",
-      "shift"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "細",
-    "explanation": "「細」 can mean “dainty.”",
-    "distractor_ids": [
-      "区",
-      "比",
-      "移"
-    ],
-    "id": "jlpt-n2-kanji-068"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「効」?",
-    "options": [
-      "merit",
-      "dish",
-      "individual",
-      "hope"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "効",
-    "explanation": "「効」 can mean “merit.”",
-    "distractor_ids": [
-      "個",
-      "皿",
-      "希"
-    ],
-    "id": "jlpt-n2-kanji-069"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「丸」?",
     "options": [
       "mould",
@@ -1565,28 +1125,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「録」?",
-    "options": [
-      "pillar",
-      "record",
-      "sack",
-      "dainty"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "録",
-    "explanation": "「録」 can mean “record.”",
-    "distractor_ids": [
-      "袋",
-      "細",
-      "柱"
-    ],
-    "id": "jlpt-n2-kanji-072"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「省」?",
     "options": [
       "mineral",
@@ -1604,28 +1142,6 @@
       "鉱"
     ],
     "id": "jlpt-n2-kanji-073"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「旧」?",
-    "options": [
-      "old times",
-      "pay respects",
-      "pair",
-      "graduate"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "旧",
-    "explanation": "「旧」 can mean “old times.”",
-    "distractor_ids": [
-      "双",
-      "卒",
-      "伺"
-    ],
-    "id": "jlpt-n2-kanji-074"
   },
   {
     "level": "N2",
@@ -1851,50 +1367,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「超」?",
-    "options": [
-      "transcend",
-      "one-sided",
-      "door",
-      "mix"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "超",
-    "explanation": "「超」 can mean “transcend.”",
-    "distractor_ids": [
-      "片",
-      "混",
-      "戸"
-    ],
-    "id": "jlpt-n2-kanji-085"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「並」?",
-    "options": [
-      "row",
-      "sheet of...",
-      "bamboo",
-      "bottom"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "並",
-    "explanation": "「並」 can mean “row.”",
-    "distractor_ids": [
-      "枚",
-      "竹",
-      "底"
-    ],
-    "id": "jlpt-n2-kanji-086"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「療」?",
     "options": [
       "heal",
@@ -2027,28 +1499,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「販」?",
-    "options": [
-      "leader",
-      "marketing",
-      "copper",
-      "state"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "販",
-    "explanation": "「販」 can mean “marketing.”",
-    "distractor_ids": [
-      "州",
-      "将",
-      "銅"
-    ],
-    "id": "jlpt-n2-kanji-093"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「歴」?",
     "options": [
       "curriculum",
@@ -2159,28 +1609,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「講」?",
-    "options": [
-      "lecture",
-      "consume",
-      "ward off",
-      "Buddha"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "講",
-    "explanation": "「講」 can mean “lecture.”",
-    "distractor_ids": [
-      "防",
-      "喫",
-      "仏"
-    ],
-    "id": "jlpt-n2-kanji-099"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「林」?",
     "options": [
       "writing brush",
@@ -2225,28 +1653,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「諸」?",
-    "options": [
-      "bed",
-      "discard",
-      "various",
-      "sweet"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "諸",
-    "explanation": "「諸」 can mean “various.”",
-    "distractor_ids": [
-      "床",
-      "甘",
-      "捨"
-    ],
-    "id": "jlpt-n2-kanji-102"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「劇」?",
     "options": [
       "twirl",
@@ -2264,28 +1670,6 @@
       "捻"
     ],
     "id": "jlpt-n2-kanji-103"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「河」?",
-    "options": [
-      "each",
-      "river",
-      "Mr.",
-      "plank"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "河",
-    "explanation": "「河」 can mean “river.”",
-    "distractor_ids": [
-      "板",
-      "各",
-      "殿"
-    ],
-    "id": "jlpt-n2-kanji-104"
   },
   {
     "level": "N2",
@@ -2335,28 +1719,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「児」?",
-    "options": [
-      "newborn babe",
-      "boat",
-      "flats",
-      "refreshing"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "児",
-    "explanation": "「児」 can mean “newborn babe.”",
-    "distractor_ids": [
-      "舟",
-      "涼",
-      "軒"
-    ],
-    "id": "jlpt-n2-kanji-107"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「禁」?",
     "options": [
       "bathe",
@@ -2374,28 +1736,6 @@
       "弱"
     ],
     "id": "jlpt-n2-kanji-108"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「印」?",
-    "options": [
-      "transcend",
-      "bomb",
-      "bosom",
-      "stamp"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "印",
-    "explanation": "「印」 can mean “stamp.”",
-    "distractor_ids": [
-      "爆",
-      "超",
-      "胸"
-    ],
-    "id": "jlpt-n2-kanji-109"
   },
   {
     "level": "N2",
@@ -2533,72 +1873,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「輪」?",
-    "options": [
-      "wheel",
-      "exploits",
-      "thread",
-      "printing"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "輪",
-    "explanation": "「輪」 can mean “wheel.”",
-    "distractor_ids": [
-      "績",
-      "刷",
-      "糸"
-    ],
-    "id": "jlpt-n2-kanji-116"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「占」?",
-    "options": [
-      "seal",
-      "ward",
-      "fortune-telling",
-      "equal"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "占",
-    "explanation": "「占」 can mean “fortune-telling.”",
-    "distractor_ids": [
-      "区",
-      "封",
-      "匹"
-    ],
-    "id": "jlpt-n2-kanji-117"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「植」?",
-    "options": [
-      "needle",
-      "envious",
-      "plant",
-      "think"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "植",
-    "explanation": "「植」 can mean “plant.”",
-    "distractor_ids": [
-      "稽",
-      "針",
-      "羨"
-    ],
-    "id": "jlpt-n2-kanji-118"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「清」?",
     "options": [
       "jump",
@@ -2731,28 +2005,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「署」?",
-    "options": [
-      "signature",
-      "pay respects",
-      "baggage",
-      "paint"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "署",
-    "explanation": "「署」 can mean “signature.”",
-    "distractor_ids": [
-      "塗",
-      "荷",
-      "伺"
-    ],
-    "id": "jlpt-n2-kanji-125"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「伸」?",
     "options": [
       "expand",
@@ -2770,28 +2022,6 @@
       "畳"
     ],
     "id": "jlpt-n2-kanji-126"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「停」?",
-    "options": [
-      "beach",
-      "halt",
-      "texture",
-      "livestock"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "停",
-    "explanation": "「停」 can mean “halt.”",
-    "distractor_ids": [
-      "肌",
-      "畜",
-      "岸"
-    ],
-    "id": "jlpt-n2-kanji-127"
   },
   {
     "level": "N2",
@@ -3039,50 +2269,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「普」?",
-    "options": [
-      "universal",
-      "spicy",
-      "tender",
-      "needle"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "普",
-    "explanation": "「普」 can mean “universal.”",
-    "distractor_ids": [
-      "柔",
-      "針",
-      "辛"
-    ],
-    "id": "jlpt-n2-kanji-139"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「測」?",
-    "options": [
-      "gigantic",
-      "pagoda",
-      "fathom",
-      "practice"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "測",
-    "explanation": "「測」 can mean “fathom.”",
-    "distractor_ids": [
-      "練",
-      "巨",
-      "塔"
-    ],
-    "id": "jlpt-n2-kanji-140"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「豊」?",
     "options": [
       "fortune-telling",
@@ -3193,28 +2379,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「略」?",
-    "options": [
-      "abbreviation",
-      "signature",
-      "flats",
-      "introduce"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "略",
-    "explanation": "「略」 can mean “abbreviation.”",
-    "distractor_ids": [
-      "軒",
-      "署",
-      "紹"
-    ],
-    "id": "jlpt-n2-kanji-146"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「承」?",
     "options": [
       "desk",
@@ -3303,28 +2467,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「軽」?",
-    "options": [
-      "dry",
-      "lightly",
-      "writing brush",
-      "spring"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "軽",
-    "explanation": "「軽」 can mean “lightly.”",
-    "distractor_ids": [
-      "干",
-      "泉",
-      "筆"
-    ],
-    "id": "jlpt-n2-kanji-151"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「了」?",
     "options": [
       "complete",
@@ -3369,28 +2511,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「城」?",
-    "options": [
-      "circumference",
-      "orders",
-      "castle",
-      "bowl"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "城",
-    "explanation": "「城」 can mean “castle.”",
-    "distractor_ids": [
-      "丼",
-      "周",
-      "令"
-    ],
-    "id": "jlpt-n2-kanji-154"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「患」?",
     "options": [
       "afflicted",
@@ -3430,28 +2550,6 @@
       "畜"
     ],
     "id": "jlpt-n2-kanji-156"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「版」?",
-    "options": [
-      "printing block",
-      "sash",
-      "blood",
-      "fur"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "版",
-    "explanation": "「版」 can mean “printing block.”",
-    "distractor_ids": [
-      "帯",
-      "血",
-      "毛"
-    ],
-    "id": "jlpt-n2-kanji-157"
   },
   {
     "level": "N2",
@@ -3765,28 +2863,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「温」?",
-    "options": [
-      "warm",
-      "technique",
-      "token",
-      "duplicate"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "温",
-    "explanation": "「温」 can mean “warm.”",
-    "distractor_ids": [
-      "複",
-      "芸",
-      "符"
-    ],
-    "id": "jlpt-n2-kanji-172"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「季」?",
     "options": [
       "seasons",
@@ -3831,50 +2907,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「永」?",
-    "options": [
-      "filial piety",
-      "specialty",
-      "eternity",
-      "calculate"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "永",
-    "explanation": "「永」 can mean “eternity.”",
-    "distractor_ids": [
-      "専",
-      "算",
-      "孝"
-    ],
-    "id": "jlpt-n2-kanji-175"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「著」?",
-    "options": [
-      "renowned",
-      "complete",
-      "seethe",
-      "transport"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "著",
-    "explanation": "「著」 can mean “renowned.”",
-    "distractor_ids": [
-      "沸",
-      "了",
-      "輸"
-    ],
-    "id": "jlpt-n2-kanji-176"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「誌」?",
     "options": [
       "charcoal",
@@ -3892,28 +2924,6 @@
       "胸"
     ],
     "id": "jlpt-n2-kanji-177"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「庫」?",
-    "options": [
-      "warehouse",
-      "enroll",
-      "kick",
-      "wheel"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "庫",
-    "explanation": "「庫」 can mean “warehouse.”",
-    "distractor_ids": [
-      "蹴",
-      "輪",
-      "籍"
-    ],
-    "id": "jlpt-n2-kanji-178"
   },
   {
     "level": "N2",
@@ -3963,28 +2973,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「香」?",
-    "options": [
-      "brain",
-      "tag",
-      "incense",
-      "shout"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "香",
-    "explanation": "「香」 can mean “incense.”",
-    "distractor_ids": [
-      "叫",
-      "脳",
-      "札"
-    ],
-    "id": "jlpt-n2-kanji-181"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「坂」?",
     "options": [
       "thick",
@@ -4024,28 +3012,6 @@
       "庫"
     ],
     "id": "jlpt-n2-kanji-183"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「布」?",
-    "options": [
-      "aim at",
-      "flourish",
-      "bottom",
-      "linen"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "布",
-    "explanation": "「布」 can mean “linen.”",
-    "distractor_ids": [
-      "底",
-      "栄",
-      "狙"
-    ],
-    "id": "jlpt-n2-kanji-184"
   },
   {
     "level": "N2",
@@ -4222,50 +3188,6 @@
       "鉱"
     ],
     "id": "jlpt-n2-kanji-192"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「汚」?",
-    "options": [
-      "pillar",
-      "lecture",
-      "dirty",
-      "jammed in"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "汚",
-    "explanation": "「汚」 can mean “dirty.”",
-    "distractor_ids": [
-      "介",
-      "講",
-      "柱"
-    ],
-    "id": "jlpt-n2-kanji-193"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「枚」?",
-    "options": [
-      "bountiful",
-      "sheet of...",
-      "iron",
-      "pipe"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "枚",
-    "explanation": "「枚」 can mean “sheet of....”",
-    "distractor_ids": [
-      "豊",
-      "鉄",
-      "管"
-    ],
-    "id": "jlpt-n2-kanji-194"
   },
   {
     "level": "N2",
@@ -4469,28 +3391,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「巻」?",
-    "options": [
-      "scroll",
-      "sweep",
-      "seal",
-      "deposit"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "巻",
-    "explanation": "「巻」 can mean “scroll.”",
-    "distractor_ids": [
-      "預",
-      "掃",
-      "封"
-    ],
-    "id": "jlpt-n2-kanji-204"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「燃」?",
     "options": [
       "skeleton",
@@ -4601,28 +3501,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「紹」?",
-    "options": [
-      "publish",
-      "ritual",
-      "introduce",
-      "boat"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "紹",
-    "explanation": "「紹」 can mean “introduce.”",
-    "distractor_ids": [
-      "祭",
-      "舟",
-      "刊"
-    ],
-    "id": "jlpt-n2-kanji-210"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「雇」?",
     "options": [
       "cheerful",
@@ -4640,50 +3518,6 @@
       "快"
     ],
     "id": "jlpt-n2-kanji-211"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「替」?",
-    "options": [
-      "borough",
-      "reformation",
-      "exchange",
-      "storehouse"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "替",
-    "explanation": "「替」 can mean “exchange.”",
-    "distractor_ids": [
-      "府",
-      "改",
-      "蔵"
-    ],
-    "id": "jlpt-n2-kanji-212"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「預」?",
-    "options": [
-      "fortune-telling",
-      "prohibition",
-      "beheading",
-      "deposit"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "預",
-    "explanation": "「預」 can mean “deposit.”",
-    "distractor_ids": [
-      "占",
-      "斬",
-      "禁"
-    ],
-    "id": "jlpt-n2-kanji-213"
   },
   {
     "level": "N2",
@@ -4750,50 +3584,6 @@
       "貝"
     ],
     "id": "jlpt-n2-kanji-216"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「臓」?",
-    "options": [
-      "entrails",
-      "co-",
-      "skin",
-      "zero"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "臓",
-    "explanation": "「臓」 can mean “entrails.”",
-    "distractor_ids": [
-      "協",
-      "膚",
-      "零"
-    ],
-    "id": "jlpt-n2-kanji-217"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「律」?",
-    "options": [
-      "soft",
-      "ward",
-      "rhythm",
-      "signature"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "律",
-    "explanation": "「律」 can mean “rhythm.”",
-    "distractor_ids": [
-      "署",
-      "区",
-      "軟"
-    ],
-    "id": "jlpt-n2-kanji-218"
   },
   {
     "level": "N2",
@@ -4904,28 +3694,6 @@
       "則"
     ],
     "id": "jlpt-n2-kanji-223"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「奥」?",
-    "options": [
-      "round",
-      "prohibition",
-      "heart",
-      "history"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "奥",
-    "explanation": "「奥」 can mean “heart.”",
-    "distractor_ids": [
-      "丸",
-      "禁",
-      "史"
-    ],
-    "id": "jlpt-n2-kanji-224"
   },
   {
     "level": "N2",
@@ -5085,72 +3853,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「片」?",
-    "options": [
-      "surname",
-      "crevice",
-      "one-sided",
-      "again"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "片",
-    "explanation": "「片」 can mean “one-sided.”",
-    "distractor_ids": [
-      "再",
-      "姓",
-      "隙"
-    ],
-    "id": "jlpt-n2-kanji-232"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「敬」?",
-    "options": [
-      "awe",
-      "vice-",
-      "tracks",
-      "twirl"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "敬",
-    "explanation": "「敬」 can mean “awe.”",
-    "distractor_ids": [
-      "跡",
-      "捻",
-      "副"
-    ],
-    "id": "jlpt-n2-kanji-233"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「悩」?",
-    "options": [
-      "trouble",
-      "kettle",
-      "hundred million",
-      "reformation"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "悩",
-    "explanation": "「悩」 can mean “trouble.”",
-    "distractor_ids": [
-      "億",
-      "改",
-      "釜"
-    ],
-    "id": "jlpt-n2-kanji-234"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「泉」?",
     "options": [
       "damp",
@@ -5217,50 +3919,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「荒」?",
-    "options": [
-      "leather",
-      "Buddhist temple",
-      "towel",
-      "laid waste"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "荒",
-    "explanation": "「荒」 can mean “laid waste.”",
-    "distractor_ids": [
-      "革",
-      "寺",
-      "巾"
-    ],
-    "id": "jlpt-n2-kanji-238"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「貯」?",
-    "options": [
-      "savings",
-      "surname",
-      "expand",
-      "inverted"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "貯",
-    "explanation": "「貯」 can mean “savings.”",
-    "distractor_ids": [
-      "逆",
-      "姓",
-      "伸"
-    ],
-    "id": "jlpt-n2-kanji-239"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「硬」?",
     "options": [
       "milk",
@@ -5278,28 +3936,6 @@
       "績"
     ],
     "id": "jlpt-n2-kanji-240"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「埋」?",
-    "options": [
-      "bury",
-      "fishing",
-      "thorn",
-      "emulate"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "埋",
-    "explanation": "「埋」 can mean “bury.”",
-    "distractor_ids": [
-      "刺",
-      "漁",
-      "競"
-    ],
-    "id": "jlpt-n2-kanji-241"
   },
   {
     "level": "N2",
@@ -5344,50 +3980,6 @@
       "毛"
     ],
     "id": "jlpt-n2-kanji-243"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「袋」?",
-    "options": [
-      "sack",
-      "the following",
-      "obey",
-      "outskirts"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "袋",
-    "explanation": "「袋」 can mean “sack.”",
-    "distractor_ids": [
-      "郊",
-      "翌",
-      "順"
-    ],
-    "id": "jlpt-n2-kanji-244"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「筆」?",
-    "options": [
-      "oil",
-      "pagoda",
-      "writing brush",
-      "bough"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "筆",
-    "explanation": "「筆」 can mean “writing brush.”",
-    "distractor_ids": [
-      "枝",
-      "油",
-      "塔"
-    ],
-    "id": "jlpt-n2-kanji-245"
   },
   {
     "level": "N2",
@@ -5723,28 +4315,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「祝」?",
-    "options": [
-      "celebrate",
-      "lecture",
-      "barley",
-      "flock"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "祝",
-    "explanation": "「祝」 can mean “celebrate.”",
-    "distractor_ids": [
-      "群",
-      "麦",
-      "講"
-    ],
-    "id": "jlpt-n2-kanji-261"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「柔」?",
     "options": [
       "damp",
@@ -5784,28 +4354,6 @@
       "劇"
     ],
     "id": "jlpt-n2-kanji-263"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「濃」?",
-    "options": [
-      "melt",
-      "spicy",
-      "concentrated",
-      "row"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "濃",
-    "explanation": "「濃」 can mean “concentrated.”",
-    "distractor_ids": [
-      "辛",
-      "並",
-      "溶"
-    ],
-    "id": "jlpt-n2-kanji-264"
   },
   {
     "level": "N2",
@@ -5894,28 +4442,6 @@
       "涙"
     ],
     "id": "jlpt-n2-kanji-268"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「幼」?",
-    "options": [
-      "infancy",
-      "discard",
-      "steam",
-      "island"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "幼",
-    "explanation": "「幼」 can mean “infancy.”",
-    "distractor_ids": [
-      "捨",
-      "島",
-      "蒸"
-    ],
-    "id": "jlpt-n2-kanji-269"
   },
   {
     "level": "N2",
@@ -6163,28 +4689,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「軟」?",
-    "options": [
-      "soft",
-      "shoulder",
-      "level",
-      "candy"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "軟",
-    "explanation": "「軟」 can mean “soft.”",
-    "distractor_ids": [
-      "肩",
-      "均",
-      "菓"
-    ],
-    "id": "jlpt-n2-kanji-281"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「沈」?",
     "options": [
       "sweet",
@@ -6207,28 +4711,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「凍」?",
-    "options": [
-      "intelligent",
-      "river",
-      "frozen",
-      "navigate"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "凍",
-    "explanation": "「凍」 can mean “frozen.”",
-    "distractor_ids": [
-      "賢",
-      "河",
-      "航"
-    ],
-    "id": "jlpt-n2-kanji-283"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「乳」?",
     "options": [
       "nose",
@@ -6246,28 +4728,6 @@
       "鼻"
     ],
     "id": "jlpt-n2-kanji-284"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「恋」?",
-    "options": [
-      "wrap",
-      "crevice",
-      "romance",
-      "boat"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "恋",
-    "explanation": "「恋」 can mean “romance.”",
-    "distractor_ids": [
-      "隙",
-      "舟",
-      "包"
-    ],
-    "id": "jlpt-n2-kanji-285"
   },
   {
     "level": "N2",
@@ -6312,50 +4772,6 @@
       "簡"
     ],
     "id": "jlpt-n2-kanji-287"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「腰」?",
-    "options": [
-      "loins",
-      "shout",
-      "claw",
-      "icicle"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "腰",
-    "explanation": "「腰」 can mean “loins.”",
-    "distractor_ids": [
-      "爪",
-      "氷",
-      "叫"
-    ],
-    "id": "jlpt-n2-kanji-288"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「炭」?",
-    "options": [
-      "foot of a mountain",
-      "charcoal",
-      "intelligent",
-      "root"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "炭",
-    "explanation": "「炭」 can mean “charcoal.”",
-    "distractor_ids": [
-      "根",
-      "賢",
-      "麓"
-    ],
-    "id": "jlpt-n2-kanji-289"
   },
   {
     "level": "N2",
@@ -6493,28 +4909,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「卵」?",
-    "options": [
-      "egg",
-      "hot water",
-      "one-sided",
-      "printing"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "卵",
-    "explanation": "「卵」 can mean “egg.”",
-    "distractor_ids": [
-      "刷",
-      "片",
-      "湯"
-    ],
-    "id": "jlpt-n2-kanji-296"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「湖」?",
     "options": [
       "fluid",
@@ -6625,28 +5019,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「湯」?",
-    "options": [
-      "hot water",
-      "presents",
-      "condition",
-      "vice-"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "湯",
-    "explanation": "「湯」 can mean “hot water.”",
-    "distractor_ids": [
-      "況",
-      "副",
-      "贈"
-    ],
-    "id": "jlpt-n2-kanji-302"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「溶」?",
     "options": [
       "mould",
@@ -6669,50 +5041,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「鉱」?",
-    "options": [
-      "barley",
-      "incur",
-      "mineral",
-      "tatami mat"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "鉱",
-    "explanation": "「鉱」 can mean “mineral.”",
-    "distractor_ids": [
-      "被",
-      "麦",
-      "畳"
-    ],
-    "id": "jlpt-n2-kanji-304"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「涙」?",
-    "options": [
-      "tears",
-      "tatami mat",
-      "investigate",
-      "ward"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "涙",
-    "explanation": "「涙」 can mean “tears.”",
-    "distractor_ids": [
-      "畳",
-      "査",
-      "区"
-    ],
-    "id": "jlpt-n2-kanji-305"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「匹」?",
     "options": [
       "dig",
@@ -6730,28 +5058,6 @@
       "伺"
     ],
     "id": "jlpt-n2-kanji-306"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「孫」?",
-    "options": [
-      "grandchild",
-      "reliant",
-      "castle",
-      "skeleton"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "孫",
-    "explanation": "「孫」 can mean “grandchild.”",
-    "distractor_ids": [
-      "骨",
-      "依",
-      "城"
-    ],
-    "id": "jlpt-n2-kanji-307"
   },
   {
     "level": "N2",
@@ -6867,28 +5173,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「叫」?",
-    "options": [
-      "graduate",
-      "shout",
-      "green",
-      "barley"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "叫",
-    "explanation": "「叫」 can mean “shout.”",
-    "distractor_ids": [
-      "緑",
-      "卒",
-      "麦"
-    ],
-    "id": "jlpt-n2-kanji-313"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「拝」?",
     "options": [
       "worship",
@@ -6972,50 +5256,6 @@
       "涙"
     ],
     "id": "jlpt-n2-kanji-317"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「祈」?",
-    "options": [
-      "pray",
-      "old times",
-      "bed",
-      "sweat"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "祈",
-    "explanation": "「祈」 can mean “pray.”",
-    "distractor_ids": [
-      "汗",
-      "旧",
-      "床"
-    ],
-    "id": "jlpt-n2-kanji-318"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「拾」?",
-    "options": [
-      "pick up",
-      "green",
-      "bowl",
-      "contact"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "拾",
-    "explanation": "「拾」 can mean “pick up.”",
-    "distractor_ids": [
-      "緑",
-      "触",
-      "丼"
-    ],
-    "id": "jlpt-n2-kanji-319"
   },
   {
     "level": "N2",
@@ -7219,28 +5459,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「缶」?",
-    "options": [
-      "borough",
-      "nose",
-      "tin can",
-      "lean"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "缶",
-    "explanation": "「缶」 can mean “tin can.”",
-    "distractor_ids": [
-      "鼻",
-      "傾",
-      "府"
-    ],
-    "id": "jlpt-n2-kanji-329"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「隻」?",
     "options": [
       "boundary",
@@ -7258,50 +5476,6 @@
       "境"
     ],
     "id": "jlpt-n2-kanji-330"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「脂」?",
-    "options": [
-      "trade",
-      "rule",
-      "fat",
-      "create"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "脂",
-    "explanation": "「脂」 can mean “fat.”",
-    "distractor_ids": [
-      "則",
-      "貿",
-      "造"
-    ],
-    "id": "jlpt-n2-kanji-331"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「蒸」?",
-    "options": [
-      "ticket",
-      "mix",
-      "burn",
-      "steam"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "蒸",
-    "explanation": "「蒸」 can mean “steam.”",
-    "distractor_ids": [
-      "券",
-      "混",
-      "燃"
-    ],
-    "id": "jlpt-n2-kanji-332"
   },
   {
     "level": "N2",
@@ -7417,72 +5591,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「灯」?",
-    "options": [
-      "rare",
-      "dirty",
-      "lamp",
-      "green"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "灯",
-    "explanation": "「灯」 can mean “lamp.”",
-    "distractor_ids": [
-      "珍",
-      "緑",
-      "汚"
-    ],
-    "id": "jlpt-n2-kanji-338"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「辛」?",
-    "options": [
-      "wither",
-      "beheading",
-      "spicy",
-      "condition"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "辛",
-    "explanation": "「辛」 can mean “spicy.”",
-    "distractor_ids": [
-      "斬",
-      "況",
-      "枯"
-    ],
-    "id": "jlpt-n2-kanji-339"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「磨」?",
-    "options": [
-      "treasure",
-      "dry",
-      "grind",
-      "signature"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "磨",
-    "explanation": "「磨」 can mean “grind.”",
-    "distractor_ids": [
-      "署",
-      "干",
-      "宝"
-    ],
-    "id": "jlpt-n2-kanji-340"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「麦」?",
     "options": [
       "loins",
@@ -7527,28 +5635,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「筒」?",
-    "options": [
-      "cylinder",
-      "deposit",
-      "lamp",
-      "worship"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "筒",
-    "explanation": "「筒」 can mean “cylinder.”",
-    "distractor_ids": [
-      "預",
-      "拝",
-      "灯"
-    ],
-    "id": "jlpt-n2-kanji-343"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「鼻」?",
     "options": [
       "filial piety",
@@ -7588,28 +5674,6 @@
       "坂"
     ],
     "id": "jlpt-n2-kanji-345"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「詞」?",
-    "options": [
-      "part of speech",
-      "environs",
-      "practice",
-      "twirl"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "詞",
-    "explanation": "「詞」 can mean “part of speech.”",
-    "distractor_ids": [
-      "練",
-      "辺",
-      "捻"
-    ],
-    "id": "jlpt-n2-kanji-346"
   },
   {
     "level": "N2",
@@ -7835,28 +5899,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「枯」?",
-    "options": [
-      "wither",
-      "agriculture",
-      "milk",
-      "level"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "枯",
-    "explanation": "「枯」 can mean “wither.”",
-    "distractor_ids": [
-      "乳",
-      "均",
-      "農"
-    ],
-    "id": "jlpt-n2-kanji-357"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「釜」?",
     "options": [
       "each",
@@ -7874,28 +5916,6 @@
       "各"
     ],
     "id": "jlpt-n2-kanji-358"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「涼」?",
-    "options": [
-      "complete",
-      "refreshing",
-      "flock",
-      "shift"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "涼",
-    "explanation": "「涼」 can mean “refreshing.”",
-    "distractor_ids": [
-      "移",
-      "了",
-      "群"
-    ],
-    "id": "jlpt-n2-kanji-359"
   },
   {
     "level": "N2",
@@ -7967,28 +5987,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「憎」?",
-    "options": [
-      "hate",
-      "tome",
-      "pipe",
-      "linen"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "憎",
-    "explanation": "「憎」 can mean “hate.”",
-    "distractor_ids": [
-      "布",
-      "冊",
-      "管"
-    ],
-    "id": "jlpt-n2-kanji-363"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「皿」?",
     "options": [
       "stratum",
@@ -8055,28 +6053,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「畜」?",
-    "options": [
-      "livestock",
-      "hate",
-      "filial piety",
-      "interchange"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "畜",
-    "explanation": "「畜」 can mean “livestock.”",
-    "distractor_ids": [
-      "孝",
-      "換",
-      "憎"
-    ],
-    "id": "jlpt-n2-kanji-367"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「瓦」?",
     "options": [
       "jammed in",
@@ -8094,28 +6070,6 @@
       "鈍"
     ],
     "id": "jlpt-n2-kanji-368"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「挟」?",
-    "options": [
-      "reformation",
-      "seethe",
-      "pinch",
-      "rise up"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "挟",
-    "explanation": "「挟」 can mean “pinch.”",
-    "distractor_ids": [
-      "沸",
-      "昇",
-      "改"
-    ],
-    "id": "jlpt-n2-kanji-369"
   },
   {
     "level": "N2",
@@ -8319,28 +6273,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「匂」?",
-    "options": [
-      "fragrant",
-      "equal",
-      "prohibition",
-      "chapter"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "匂",
-    "explanation": "「匂」 can mean “fragrant.”",
-    "distractor_ids": [
-      "課",
-      "匹",
-      "禁"
-    ],
-    "id": "jlpt-n2-kanji-379"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「麓」?",
     "options": [
       "prefecture",
@@ -8407,28 +6339,6 @@
     "level": "N2",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「蓋」?",
-    "options": [
-      "statue",
-      "elbow",
-      "cover",
-      "short"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "蓋",
-    "explanation": "「蓋」 can mean “cover.”",
-    "distractor_ids": [
-      "肘",
-      "短",
-      "像"
-    ],
-    "id": "jlpt-n2-kanji-383"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「拭」?",
     "options": [
       "flock",
@@ -8490,28 +6400,6 @@
       "角"
     ],
     "id": "jlpt-n2-kanji-386"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「塞」?",
-    "options": [
-      "close",
-      "seethe",
-      "bosom",
-      "valley"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "塞",
-    "explanation": "「塞」 can mean “close.”",
-    "distractor_ids": [
-      "沸",
-      "谷",
-      "胸"
-    ],
-    "id": "jlpt-n2-kanji-387"
   },
   {
     "level": "N2",
@@ -8600,50 +6488,6 @@
       "芸"
     ],
     "id": "jlpt-n2-kanji-391"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「潰」?",
-    "options": [
-      "crush",
-      "statue",
-      "close",
-      "group"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "潰",
-    "explanation": "「潰」 can mean “crush.”",
-    "distractor_ids": [
-      "像",
-      "団",
-      "塞"
-    ],
-    "id": "jlpt-n2-kanji-392"
-  },
-  {
-    "level": "N2",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「箋」?",
-    "options": [
-      "paper",
-      "create",
-      "refreshing",
-      "technique"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "箋",
-    "explanation": "「箋」 can mean “paper.”",
-    "distractor_ids": [
-      "造",
-      "芸",
-      "涼"
-    ],
-    "id": "jlpt-n2-kanji-393"
   },
   {
     "level": "N2",
@@ -11100,5 +8944,2259 @@
       "f90c31a922"
     ],
     "id": "jlpt-n2-kanji-500"
+  },
+  {
+    "id": "jlpt-n2-kanji-501",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「蒸発」 (“evaporation”)?",
+    "options": [
+      "じょうはつ",
+      "はなはだしい",
+      "はがす",
+      "さくしゃ"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "蒸",
+    "explanation": "「蒸発」 is read 「じょうはつ」 and means “evaporation.”",
+    "source_vocab_id": "03e58ae420",
+    "distractor_ids": [
+      "0ecf5bddb0",
+      "61ed75f466",
+      "68e07cbe30"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-502",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「順序」 (“order”)?",
+    "options": [
+      "たび",
+      "ひじ",
+      "じゅんじょ",
+      "そのほか"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "順",
+    "explanation": "「順序」 is read 「じゅんじょ」 and means “order.”",
+    "source_vocab_id": "e4c2d40066",
+    "distractor_ids": [
+      "a0ca1d13fa",
+      "33cd091e92",
+      "84fe109bdf"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-503",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「名詞」 (“noun”)?",
+    "options": [
+      "めいし",
+      "ちょうたん",
+      "おとなしい",
+      "かぐ"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "詞",
+    "explanation": "「名詞」 is read 「めいし」 and means “noun.”",
+    "source_vocab_id": "f00e187c45",
+    "distractor_ids": [
+      "d779d477e9",
+      "69338b8c5a",
+      "76bbbdeee5"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-504",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「子孫」 (“descendants”)?",
+    "options": [
+      "ものすごい",
+      "しそん",
+      "はかる",
+      "ざつおん"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "孫",
+    "explanation": "「子孫」 is read 「しそん」 and means “descendants.”",
+    "source_vocab_id": "2f2bfb723b",
+    "distractor_ids": [
+      "6947f5d83b",
+      "ae280779f0",
+      "5c180d80bf"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-505",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「圧縮」 (“compression”)?",
+    "options": [
+      "あぶら",
+      "すきずき",
+      "あっしゅく",
+      "さしみ"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "圧",
+    "explanation": "「圧縮」 is read 「あっしゅく」 and means “compression.”",
+    "source_vocab_id": "869960843c",
+    "distractor_ids": [
+      "cab6203141",
+      "54ac1c7086",
+      "2360f93615"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-506",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「述語」 (“predicate”)?",
+    "options": [
+      "おじさん",
+      "ずれる",
+      "ちからづよい",
+      "じゅつご"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "述",
+    "explanation": "「述語」 is read 「じゅつご」 and means “predicate.”",
+    "source_vocab_id": "959f0678ac",
+    "distractor_ids": [
+      "b6e9e55b54",
+      "67d18b4d8e",
+      "5d1e8c2428"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-507",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「郵送」 (“mailing”)?",
+    "options": [
+      "ゆうそう",
+      "そろえる",
+      "すきま",
+      "いいつける"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "郵",
+    "explanation": "「郵送」 is read 「ゆうそう」 and means “mailing.”",
+    "source_vocab_id": "571cc2e0e4",
+    "distractor_ids": [
+      "b64bdd0f95",
+      "172c14a0d6",
+      "319bcb97fb"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-508",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「煉瓦」 (“brick”)?",
+    "options": [
+      "ろんずる",
+      "れんが",
+      "あやしい",
+      "ちかぢか"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "瓦",
+    "explanation": "「煉瓦」 is read 「れんが」 and means “brick.”",
+    "source_vocab_id": "da17d2355a",
+    "distractor_ids": [
+      "285a01fc78",
+      "36d05281eb",
+      "6861c0645a"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-509",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「永い」 (“long”)?",
+    "options": [
+      "かくじ",
+      "おとなしい",
+      "ながい",
+      "こうすい"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "永",
+    "explanation": "「永い」 is read 「ながい」 and means “long.”",
+    "source_vocab_id": "7137e5312a",
+    "distractor_ids": [
+      "9e70421c16",
+      "69338b8c5a",
+      "e3d8bfb183"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-510",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「政党」 (“(member of) political party”)?",
+    "options": [
+      "げんこう",
+      "かさなる",
+      "おめでたい",
+      "せいとう"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "党",
+    "explanation": "「政党」 is read 「せいとう」 and means “(member of) political party.”",
+    "source_vocab_id": "f81222045a",
+    "distractor_ids": [
+      "a0fe12d09a",
+      "648920b60e",
+      "616698b578"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-511",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「構造」 (“structure”)?",
+    "options": [
+      "こうぞう",
+      "ちょうしょ",
+      "しんや",
+      "しょうみ"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "造",
+    "explanation": "「構造」 is read 「こうぞう」 and means “structure.”",
+    "source_vocab_id": "fd699d42d8",
+    "distractor_ids": [
+      "0d084f47de",
+      "7ce9d61e4c",
+      "d371cee33f"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-512",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「固い」 (“stubborn”)?",
+    "options": [
+      "ふもと",
+      "かたい",
+      "ころがる",
+      "しんくう"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "固",
+    "explanation": "「固い」 is read 「かたい」 and means “stubborn.”",
+    "source_vocab_id": "8fbe6ab329",
+    "distractor_ids": [
+      "1277bd1687",
+      "e07deb5c09",
+      "a210fab631"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-513",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「水筒」 (“canteen”)?",
+    "options": [
+      "ふやす",
+      "こうはい",
+      "すいとう",
+      "みおろす"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "筒",
+    "explanation": "「水筒」 is read 「すいとう」 and means “canteen.”",
+    "source_vocab_id": "33d5d9895b",
+    "distractor_ids": [
+      "bfff64ef30",
+      "c6a40ed583",
+      "a104cae099"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-514",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「紅葉」 (“leaves turning red (in autumn)”)?",
+    "options": [
+      "そろえる",
+      "おうずる",
+      "もくじ",
+      "こうよう"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "紅",
+    "explanation": "「紅葉」 is read 「こうよう」 and means “leaves turning red (in autumn).”",
+    "source_vocab_id": "52c776a959",
+    "distractor_ids": [
+      "b64bdd0f95",
+      "f70dc7b6aa",
+      "dc3a23af19"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-515",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「補う」 (“to compensate for”)?",
+    "options": [
+      "おぎなう",
+      "しせい",
+      "かいぞう",
+      "ゆのみ"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "補",
+    "explanation": "「補う」 is read 「おぎなう」 and means “to compensate for.”",
+    "source_vocab_id": "2fa74b3912",
+    "distractor_ids": [
+      "3e43a1afad",
+      "aca1f9b63b",
+      "c305d4a6e1"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-516",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「敬う」 (“to show respect”)?",
+    "options": [
+      "おしゃれ",
+      "うやまう",
+      "にじ",
+      "きる"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "敬",
+    "explanation": "「敬う」 is read 「うやまう」 and means “to show respect.”",
+    "source_vocab_id": "d95334bf4d",
+    "distractor_ids": [
+      "2b78635457",
+      "2b565b647a",
+      "ffd3c9c0d7"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-517",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「牧畜」 (“stock-farming”)?",
+    "options": [
+      "おんけい",
+      "じゅうりょく",
+      "ぼくちく",
+      "いよいよ"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "畜",
+    "explanation": "「牧畜」 is read 「ぼくちく」 and means “stock-farming.”",
+    "source_vocab_id": "b9dca7d4d5",
+    "distractor_ids": [
+      "c1c984fbb4",
+      "149aa63e77",
+      "17c46940e9"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-518",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「改造」 (“remodeling”)?",
+    "options": [
+      "うつる",
+      "やくしゃ",
+      "ぶんたい",
+      "かいぞう"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "改",
+    "explanation": "「改造」 is read 「かいぞう」 and means “remodeling.”",
+    "source_vocab_id": "aca1f9b63b",
+    "distractor_ids": [
+      "46b2bb8278",
+      "11516bf5bf",
+      "4a77dc412c"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-519",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「消防署」 (“fire station”)?",
+    "options": [
+      "しょうぼうしょ",
+      "ひとりでに",
+      "えんげき",
+      "はいいろ"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "署",
+    "explanation": "「消防署」 is read 「しょうぼうしょ」 and means “fire station.”",
+    "source_vocab_id": "2b906344b9",
+    "distractor_ids": [
+      "9c34d52658",
+      "ac4aba9167",
+      "045301d878"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-520",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「対照」 (“contrast”)?",
+    "options": [
+      "ななめ",
+      "たいしょう",
+      "あたたまる",
+      "りがい"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "照",
+    "explanation": "「対照」 is read 「たいしょう」 and means “contrast.”",
+    "source_vocab_id": "89b4c07147",
+    "distractor_ids": [
+      "12db97070d",
+      "4d006aea23",
+      "24fd735f83"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-521",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「鉱物」 (“mineral”)?",
+    "options": [
+      "かなづかい",
+      "あむ",
+      "こうぶつ",
+      "あれこれ"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "鉱",
+    "explanation": "「鉱物」 is read 「こうぶつ」 and means “mineral.”",
+    "source_vocab_id": "29490c099e",
+    "distractor_ids": [
+      "e1483430fd",
+      "fb73ee2899",
+      "8c1e168b75"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-522",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「泊める」 (“to give shelter to”)?",
+    "options": [
+      "ちる",
+      "しんかんせん",
+      "うらなう",
+      "とめる"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "泊",
+    "explanation": "「泊める」 is read 「とめる」 and means “to give shelter to.”",
+    "source_vocab_id": "48638e9518",
+    "distractor_ids": [
+      "1cc1f1f36a",
+      "817a8e8089",
+      "5ba9e0b071"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-523",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「手拭い」 (“(hand) towel”)?",
+    "options": [
+      "てぬぐい",
+      "ひとさしゆび",
+      "とうざい",
+      "ちぢむ"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "拭",
+    "explanation": "「手拭い」 is read 「てぬぐい」 and means “(hand) towel.”",
+    "source_vocab_id": "b74910080c",
+    "distractor_ids": [
+      "2c558a8cbb",
+      "83987ab2dc",
+      "8d8b3995cd"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-524",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「普及」 (“diffusion”)?",
+    "options": [
+      "ばんざい",
+      "ふきゅう",
+      "こうひょう",
+      "ながい"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "普",
+    "explanation": "「普及」 is read 「ふきゅう」 and means “diffusion.”",
+    "source_vocab_id": "24966008ef",
+    "distractor_ids": [
+      "abd9751d6a",
+      "ae01f3382f",
+      "7137e5312a"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-525",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「巡査」 (“police”)?",
+    "options": [
+      "かいかん",
+      "せいもん",
+      "じゅんさ",
+      "うえき"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "査",
+    "explanation": "「巡査」 is read 「じゅんさ」 and means “police.”",
+    "source_vocab_id": "4799d6a1c2",
+    "distractor_ids": [
+      "22bdd6c98d",
+      "bb1d4f2a63",
+      "c7ba433c9d"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-526",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「損得」 (“loss and gain”)?",
+    "options": [
+      "あらい",
+      "かけつ",
+      "きじゅん",
+      "そんとく"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "損",
+    "explanation": "「損得」 is read 「そんとく」 and means “loss and gain.”",
+    "source_vocab_id": "efc3e4fab9",
+    "distractor_ids": [
+      "c171dadc4a",
+      "f9af9e0e0e",
+      "47b2831015"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-527",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「延ばす」 (“to lengthen”)?",
+    "options": [
+      "のばす",
+      "かたみち",
+      "じゅんさ",
+      "こぼす"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "延",
+    "explanation": "「延ばす」 is read 「のばす」 and means “to lengthen.”",
+    "source_vocab_id": "f7a5a8fcab",
+    "distractor_ids": [
+      "c4f488a907",
+      "4799d6a1c2",
+      "27ea53a472"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-528",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「匂う」 (“to be fragrant”)?",
+    "options": [
+      "まちあわせる",
+      "におう",
+      "ちゅうせい",
+      "あんがい"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "匂",
+    "explanation": "「匂う」 is read 「におう」 and means “to be fragrant.”",
+    "source_vocab_id": "068ed10c19",
+    "distractor_ids": [
+      "4df5b3b93f",
+      "c48e028d88",
+      "96370a1ce3"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-529",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「植木」 (“garden shrubs”)?",
+    "options": [
+      "こごえる",
+      "どう",
+      "うえき",
+      "じょうじゅん"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "植",
+    "explanation": "「植木」 is read 「うえき」 and means “garden shrubs.”",
+    "source_vocab_id": "c7ba433c9d",
+    "distractor_ids": [
+      "b618cff56c",
+      "085d6d93b2",
+      "d52725aae3"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-530",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「狙い」 (“aim”)?",
+    "options": [
+      "ゆうゆう",
+      "ゆうかん",
+      "あつかましい",
+      "ねらい"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "狙",
+    "explanation": "「狙い」 is read 「ねらい」 and means “aim.”",
+    "source_vocab_id": "aadc90550f",
+    "distractor_ids": [
+      "01b08f062f",
+      "2806c7d1cd",
+      "a059581841"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-531",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「執筆」 (“writing”)?",
+    "options": [
+      "しっぴつ",
+      "たくわえる",
+      "かさねる",
+      "こうぶつ"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "筆",
+    "explanation": "「執筆」 is read 「しっぴつ」 and means “writing.”",
+    "source_vocab_id": "99315b3aee",
+    "distractor_ids": [
+      "9530f79308",
+      "be3e06199c",
+      "29490c099e"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-532",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「児童」 (“children”)?",
+    "options": [
+      "おげんきで",
+      "じどう",
+      "きゃくま",
+      "かいつう"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "童",
+    "explanation": "「児童」 is read 「じどう」 and means “children.”",
+    "source_vocab_id": "2651b5bea1",
+    "distractor_ids": [
+      "91b50bd069",
+      "b2616e89d2",
+      "c85140bde0"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-533",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「足袋」 (“tabi”)?",
+    "options": [
+      "みんよう",
+      "ける",
+      "たび",
+      "そしつ"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "袋",
+    "explanation": "「足袋」 is read 「たび」 and means “tabi.”",
+    "source_vocab_id": "a0ca1d13fa",
+    "distractor_ids": [
+      "42e6eb9310",
+      "9623b5f0f5",
+      "5880c88977"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-534",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「副詞」 (“adverb”)?",
+    "options": [
+      "さんすう",
+      "せん",
+      "さいてん",
+      "ふくし"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "副",
+    "explanation": "「副詞」 is read 「ふくし」 and means “adverb.”",
+    "source_vocab_id": "370b10e13a",
+    "distractor_ids": [
+      "8476b331d5",
+      "3b1eafd858",
+      "b79565a0c1"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-535",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「便箋」 (“writing paper”)?",
+    "options": [
+      "びんせん",
+      "ほうる",
+      "じんぞう",
+      "くうちゅう"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "箋",
+    "explanation": "「便箋」 is read 「びんせん」 and means “writing paper.”",
+    "source_vocab_id": "3e928e1c44",
+    "distractor_ids": [
+      "f28930bb60",
+      "4baeaa31c0",
+      "cbb876724d"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-536",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「仲直り」 (“reconciliation”)?",
+    "options": [
+      "しょてん",
+      "なかなおり",
+      "ひのいり",
+      "こうもく"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "仲",
+    "explanation": "「仲直り」 is read 「なかなおり」 and means “reconciliation.”",
+    "source_vocab_id": "b6e031db42",
+    "distractor_ids": [
+      "be7febc64a",
+      "6e42efe14d",
+      "bb1448841b"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-537",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「高層」 (“upper”)?",
+    "options": [
+      "なぐさめる",
+      "おでかけ",
+      "こうそう",
+      "そうりだいじん"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "層",
+    "explanation": "「高層」 is read 「こうそう」 and means “upper.”",
+    "source_vocab_id": "9d487f2451",
+    "distractor_ids": [
+      "674bed49d2",
+      "07926933b7",
+      "b65f34f69e"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-538",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「増減」 (“increase and decrease”)?",
+    "options": [
+      "かいせい",
+      "ぶんぷ",
+      "こんだて",
+      "ぞうげん"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "減",
+    "explanation": "「増減」 is read 「ぞうげん」 and means “increase and decrease.”",
+    "source_vocab_id": "47aa3660ee",
+    "distractor_ids": [
+      "e8edb84ce0",
+      "65b1441da3",
+      "adfb442111"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-539",
+    "level": "N2",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「省略」 (“omission”)?",
+    "options": [
+      "しょうりゃく",
+      "みおくる",
+      "ぶんぼうぐ",
+      "ていきゅうび"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "略",
+    "explanation": "「省略」 is read 「しょうりゃく」 and means “omission.”",
+    "source_vocab_id": "43a186d0ec",
+    "distractor_ids": [
+      "2effe26e96",
+      "06171296c0",
+      "976f457eb1"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-540",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「測」?",
+    "options": [
+      "櫛",
+      "測る",
+      "小父さん",
+      "賞金"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "測",
+    "explanation": "「測る」 contains 「測」 and is read 「はかる」.",
+    "source_vocab_id": "ae280779f0",
+    "distractor_ids": [
+      "3c701afc3b",
+      "b6e9e55b54",
+      "3dcf2b70c5"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-541",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「専」?",
+    "options": [
+      "這う",
+      "直後",
+      "専制",
+      "賞金"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "専",
+    "explanation": "「専制」 contains 「専」 and is read 「せんせい」.",
+    "source_vocab_id": "0fa9e7a905",
+    "distractor_ids": [
+      "c9e8c0c717",
+      "ec5e038faf",
+      "3dcf2b70c5"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-542",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「著」?",
+    "options": [
+      "基地",
+      "扇風機",
+      "並行",
+      "著す"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "著",
+    "explanation": "「著す」 contains 「著」 and is read 「あらわす」.",
+    "source_vocab_id": "173f8d3f42",
+    "distractor_ids": [
+      "c2522be364",
+      "bc2ada9b5a",
+      "e59175c727"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-543",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「録」?",
+    "options": [
+      "録音",
+      "改造",
+      "悔やむ",
+      "先々週"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "録",
+    "explanation": "「録音」 contains 「録」 and is read 「ろくおん」.",
+    "source_vocab_id": "ee39a2f4d5",
+    "distractor_ids": [
+      "aca1f9b63b",
+      "e7f4594d69",
+      "f84b3f5e35"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-544",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「巾」?",
+    "options": [
+      "派手",
+      "雑巾",
+      "純情",
+      "預かる"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "巾",
+    "explanation": "「雑巾」 contains 「巾」 and is read 「ぞうきん」.",
+    "source_vocab_id": "850c31cdbc",
+    "distractor_ids": [
+      "fa217abd55",
+      "fe1995963c",
+      "eafba17b69"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-545",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「材」?",
+    "options": [
+      "写る",
+      "出来上がる",
+      "木材",
+      "四捨五入"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "材",
+    "explanation": "「木材」 contains 「材」 and is read 「もくざい」.",
+    "source_vocab_id": "373d6e5184",
+    "distractor_ids": [
+      "8d45108aac",
+      "1a5cce10d7",
+      "855762ebcc"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-546",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「肯」?",
+    "options": [
+      "毎度",
+      "尖る",
+      "湿る",
+      "肯定"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "肯",
+    "explanation": "「肯定」 contains 「肯」 and is read 「こうてい」.",
+    "source_vocab_id": "458e7d07ee",
+    "distractor_ids": [
+      "5dbc73b387",
+      "834267e876",
+      "761f5699eb"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-547",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「枯」?",
+    "options": [
+      "枯れる",
+      "農薬",
+      "引越し",
+      "退く"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "枯",
+    "explanation": "「枯れる」 contains 「枯」 and is read 「かれる」.",
+    "source_vocab_id": "1220fb871d",
+    "distractor_ids": [
+      "f83c71668d",
+      "10b2f52ea3",
+      "79095736b4"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-548",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「団」?",
+    "options": [
+      "剃る",
+      "団地",
+      "期限",
+      "工員"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "団",
+    "explanation": "「団地」 contains 「団」 and is read 「だんち」.",
+    "source_vocab_id": "01471202a4",
+    "distractor_ids": [
+      "31df50f399",
+      "eea1f873b2",
+      "378728fc18"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-549",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「根」?",
+    "options": [
+      "次ぐ",
+      "溶かす",
+      "垣根",
+      "削る"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "根",
+    "explanation": "「垣根」 contains 「根」 and is read 「かきね」.",
+    "source_vocab_id": "66c46c763c",
+    "distractor_ids": [
+      "d6a3f85dab",
+      "278c0d538f",
+      "3b1069ecbb"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-550",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「律」?",
+    "options": [
+      "看板",
+      "好き好き",
+      "例える",
+      "規律"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "律",
+    "explanation": "「規律」 contains 「律」 and is read 「きりつ」.",
+    "source_vocab_id": "ecfba97554",
+    "distractor_ids": [
+      "8af1f36bd4",
+      "54ac1c7086",
+      "8801305851"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-551",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「拝」?",
+    "options": [
+      "拝む",
+      "塞ぐ",
+      "虹",
+      "平日"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "拝",
+    "explanation": "「拝む」 contains 「拝」 and is read 「おがむ」.",
+    "source_vocab_id": "0a5c26a710",
+    "distractor_ids": [
+      "a626854703",
+      "2b565b647a",
+      "744459cac8"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-552",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「占」?",
+    "options": [
+      "平野",
+      "占う",
+      "区域",
+      "鉱物"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "占",
+    "explanation": "「占う」 contains 「占」 and is read 「うらなう」.",
+    "source_vocab_id": "5ba9e0b071",
+    "distractor_ids": [
+      "88886a432e",
+      "e20620f561",
+      "29490c099e"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-553",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「塞」?",
+    "options": [
+      "合流",
+      "筆記",
+      "塞ぐ",
+      "敷地"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "塞",
+    "explanation": "「塞ぐ」 contains 「塞」 and is read 「ふさぐ」.",
+    "source_vocab_id": "a626854703",
+    "distractor_ids": [
+      "5e1154d4eb",
+      "23b8c22f05",
+      "b1a974f767"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-554",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「灯」?",
+    "options": [
+      "農産物",
+      "中旬",
+      "官庁",
+      "灯台"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "灯",
+    "explanation": "「灯台」 contains 「灯」 and is read 「とうだい」.",
+    "source_vocab_id": "4ab329eb4e",
+    "distractor_ids": [
+      "c11c243ec5",
+      "68ea97a684",
+      "d3003d9bb0"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-555",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「印」?",
+    "options": [
+      "矢印",
+      "売り切れ",
+      "地帯",
+      "平日"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "印",
+    "explanation": "「矢印」 contains 「印」 and is read 「やじるし」.",
+    "source_vocab_id": "ca5e766ec3",
+    "distractor_ids": [
+      "f892df3605",
+      "9839e7b9df",
+      "744459cac8"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-556",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「祝」?",
+    "options": [
+      "四つ角",
+      "祝日",
+      "連合",
+      "覗く"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "祝",
+    "explanation": "「祝日」 contains 「祝」 and is read 「しゅくじつ」.",
+    "source_vocab_id": "b215f81bda",
+    "distractor_ids": [
+      "f94edce7c7",
+      "b34032ae3f",
+      "c49779952e"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-557",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「汚」?",
+    "options": [
+      "拭く",
+      "大通り",
+      "汚す",
+      "女の人"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "汚",
+    "explanation": "「汚す」 contains 「汚」 and is read 「よごす」.",
+    "source_vocab_id": "87db0f1329",
+    "distractor_ids": [
+      "a89704a64a",
+      "395598d52e",
+      "834b59c61e"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-558",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「涼」?",
+    "options": [
+      "熱する",
+      "糊",
+      "税関",
+      "涼む"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "涼",
+    "explanation": "「涼む」 contains 「涼」 and is read 「すずむ」.",
+    "source_vocab_id": "dd987bef55",
+    "distractor_ids": [
+      "83e03509af",
+      "8098fd19b1",
+      "1d44c2d962"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-559",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「講」?",
+    "options": [
+      "講師",
+      "同格",
+      "海水浴",
+      "人通り"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "講",
+    "explanation": "「講師」 contains 「講」 and is read 「こうし」.",
+    "source_vocab_id": "ef6d8917c7",
+    "distractor_ids": [
+      "b97482a20a",
+      "aacfb8a265",
+      "52d1950fe6"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-560",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「缶」?",
+    "options": [
+      "話合い",
+      "缶詰",
+      "受取",
+      "水産"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "缶",
+    "explanation": "「缶詰」 contains 「缶」 and is read 「かんづめ」.",
+    "source_vocab_id": "3b28088dad",
+    "distractor_ids": [
+      "0282dbf033",
+      "503bf9a13e",
+      "c596d41666"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-561",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「油」?",
+    "options": [
+      "浮く",
+      "日日",
+      "油断",
+      "娯楽"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "油",
+    "explanation": "「油断」 contains 「油」 and is read 「ゆだん」.",
+    "source_vocab_id": "705663b2ad",
+    "distractor_ids": [
+      "3d9613a286",
+      "50b6055d9b",
+      "56a3bbe2fa"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-562",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「磨」?",
+    "options": [
+      "見出し",
+      "番地",
+      "無限",
+      "歯磨き"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "磨",
+    "explanation": "「歯磨き」 contains 「磨」 and is read 「はみがき」.",
+    "source_vocab_id": "4e8fe5911e",
+    "distractor_ids": [
+      "5fc0847a6d",
+      "0ea36c77a8",
+      "c6e5255341"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-563",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「賞」?",
+    "options": [
+      "鑑賞",
+      "生き生き",
+      "瓦",
+      "目安"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "賞",
+    "explanation": "「鑑賞」 contains 「賞」 and is read 「かんしょう」.",
+    "source_vocab_id": "5958453e63",
+    "distractor_ids": [
+      "c6399cbbfd",
+      "ff8407332d",
+      "1782d38488"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-564",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「島」?",
+    "options": [
+      "稽古",
+      "列島",
+      "言葉遣い",
+      "凹む"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "島",
+    "explanation": "「列島」 contains 「島」 and is read 「れっとう」.",
+    "source_vocab_id": "77ff01a624",
+    "distractor_ids": [
+      "3fa0fccb13",
+      "941786efa7",
+      "0aa3c83853"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-565",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「巻」?",
+    "options": [
+      "占う",
+      "採る",
+      "寝巻",
+      "夕日"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "巻",
+    "explanation": "「寝巻」 contains 「巻」 and is read 「ねまき」.",
+    "source_vocab_id": "198574a71b",
+    "distractor_ids": [
+      "5ba9e0b071",
+      "616b7719e0",
+      "9db4ea12f1"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-566",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「片」?",
+    "options": [
+      "役目",
+      "加速度",
+      "専制",
+      "片仮名"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "片",
+    "explanation": "「片仮名」 contains 「片」 and is read 「かたかな」.",
+    "source_vocab_id": "828b802390",
+    "distractor_ids": [
+      "9183205d2c",
+      "2367d9c063",
+      "0fa9e7a905"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-567",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「刊」?",
+    "options": [
+      "夕刊",
+      "高度",
+      "文脈",
+      "腰掛ける"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "刊",
+    "explanation": "「夕刊」 contains 「刊」 and is read 「ゆうかん」.",
+    "source_vocab_id": "2806c7d1cd",
+    "distractor_ids": [
+      "2279b720b0",
+      "ab44e5ba85",
+      "620159fe47"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-568",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「貯」?",
+    "options": [
+      "下車",
+      "貯蔵",
+      "属する",
+      "競馬"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "貯",
+    "explanation": "「貯蔵」 contains 「貯」 and is read 「ちょぞう」.",
+    "source_vocab_id": "295b2407b4",
+    "distractor_ids": [
+      "be752e2e1d",
+      "b5a34bdf96",
+      "27f89c6bea"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-569",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「皮」?",
+    "options": [
+      "寸法",
+      "強化",
+      "皮肉",
+      "方程式"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "皮",
+    "explanation": "「皮肉」 contains 「皮」 and is read 「ひにく」.",
+    "source_vocab_id": "b23a427cf5",
+    "distractor_ids": [
+      "afeacab67a",
+      "8c84e62b9c",
+      "f48b6d18cb"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-570",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「畳」?",
+    "options": [
+      "速力",
+      "嗅ぐ",
+      "鉄橋",
+      "畳む"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "畳",
+    "explanation": "「畳む」 contains 「畳」 and is read 「たたむ」.",
+    "source_vocab_id": "bb017f90d6",
+    "distractor_ids": [
+      "944327c467",
+      "76bbbdeee5",
+      "cb55b5d477"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-571",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「勢」?",
+    "options": [
+      "姿勢",
+      "前後",
+      "当日",
+      "帰す"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "勢",
+    "explanation": "「姿勢」 contains 「勢」 and is read 「しせい」.",
+    "source_vocab_id": "3e43a1afad",
+    "distractor_ids": [
+      "bf49440897",
+      "9ba1ff86d6",
+      "06d008d266"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-572",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「般」?",
+    "options": [
+      "性質",
+      "全般",
+      "偉い",
+      "項目"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "般",
+    "explanation": "「全般」 contains 「般」 and is read 「ぜんぱん」.",
+    "source_vocab_id": "edb85f7f58",
+    "distractor_ids": [
+      "4ec440ca2b",
+      "6155e8fd84",
+      "bb1448841b"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-573",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「象」?",
+    "options": [
+      "追い越す",
+      "煙突",
+      "抽象",
+      "楽器"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "象",
+    "explanation": "「抽象」 contains 「象」 and is read 「ちゅうしょう」.",
+    "source_vocab_id": "e74bba8aa5",
+    "distractor_ids": [
+      "6e96d24d68",
+      "af2a981df0",
+      "05e77cc928"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-574",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「糸」?",
+    "options": [
+      "椀",
+      "低下",
+      "手洗い",
+      "毛糸"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "糸",
+    "explanation": "「毛糸」 contains 「糸」 and is read 「けいと」.",
+    "source_vocab_id": "36c872b693",
+    "distractor_ids": [
+      "bf1161cb2c",
+      "07cec1cf59",
+      "070b42aa61"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-575",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「河」?",
+    "options": [
+      "運河",
+      "項目",
+      "形容動詞",
+      "日日"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "河",
+    "explanation": "「運河」 contains 「河」 and is read 「うんが」.",
+    "source_vocab_id": "5fd1b52022",
+    "distractor_ids": [
+      "bb1448841b",
+      "13e82ca9dc",
+      "50b6055d9b"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-576",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「承」?",
+    "options": [
+      "頼もしい",
+      "承る",
+      "実績",
+      "響く"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "承",
+    "explanation": "「承る」 contains 「承」 and is read 「うけたまわる」.",
+    "source_vocab_id": "a4847f22e0",
+    "distractor_ids": [
+      "d153412251",
+      "b3dd7a37d3",
+      "1041182624"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-577",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「械」?",
+    "options": [
+      "満員",
+      "四捨五入",
+      "器械",
+      "言い付ける"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "械",
+    "explanation": "「器械」 contains 「械」 and is read 「きかい」.",
+    "source_vocab_id": "e0f08f770f",
+    "distractor_ids": [
+      "eefbfe2afe",
+      "855762ebcc",
+      "319bcb97fb"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-578",
+    "level": "N2",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「埋」?",
+    "options": [
+      "甘やかす",
+      "咥える",
+      "東洋",
+      "埋める"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "埋",
+    "explanation": "「埋める」 contains 「埋」 and is read 「うめる」.",
+    "source_vocab_id": "04779b98e7",
+    "distractor_ids": [
+      "e34ae82b35",
+      "ab00e10adf",
+      "9bcbb07770"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-579",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「諸」?",
+    "options": [
+      "もろ",
+      "しるし",
+      "すじ",
+      "どんぶり"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "諸",
+    "explanation": "「もろ」 is a listed kun’yomi of 「諸」.",
+    "source_reading": "もろ",
+    "distractor_ids": [
+      "印",
+      "線",
+      "丼"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-580",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「羨」?",
+    "options": [
+      "きざし",
+      "うらやむ",
+      "よごす",
+      "はぜる"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "羨",
+    "explanation": "「うらやむ」 is a listed kun’yomi of 「羨」.",
+    "source_reading": "うらや.む",
+    "distractor_ids": [
+      "兆",
+      "汚",
+      "爆"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-581",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「貨」?",
+    "options": [
+      "ことぶき",
+      "あまえる",
+      "たから",
+      "よわめる"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "貨",
+    "explanation": "「たから」 is a listed kun’yomi of 「貨」.",
+    "source_reading": "たから",
+    "distractor_ids": [
+      "寿",
+      "甘",
+      "弱"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-582",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「咲」?",
+    "options": [
+      "ひき",
+      "あらし",
+      "あかい",
+      "さく"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "咲",
+    "explanation": "「さく」 is a listed kun’yomi of 「咲」.",
+    "source_reading": "さ.く",
+    "distractor_ids": [
+      "匹",
+      "荒",
+      "紅"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-583",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「祈」?",
+    "options": [
+      "いのる",
+      "あびせる",
+      "のうずる",
+      "しずく"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "祈",
+    "explanation": "「いのる」 is a listed kun’yomi of 「祈」.",
+    "source_reading": "いの.る",
+    "distractor_ids": [
+      "浴",
+      "脳",
+      "滴"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-584",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「武」?",
+    "options": [
+      "ほす",
+      "たけ",
+      "かた",
+      "けがす"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "武",
+    "explanation": "「たけ」 is a listed kun’yomi of 「武」.",
+    "source_reading": "たけ",
+    "distractor_ids": [
+      "乾",
+      "肩",
+      "汚"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-585",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「蓋」?",
+    "options": [
+      "つぶ",
+      "なみ",
+      "ふた",
+      "たっとぶ"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "蓋",
+    "explanation": "「ふた」 is a listed kun’yomi of 「蓋」.",
+    "source_reading": "ふた",
+    "distractor_ids": [
+      "粒",
+      "波",
+      "尊"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-586",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「坂」?",
+    "options": [
+      "おさめる",
+      "かたぶく",
+      "けがれる",
+      "さか"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "坂",
+    "explanation": "「さか」 is a listed kun’yomi of 「坂」.",
+    "source_reading": "さか",
+    "distractor_ids": [
+      "略",
+      "傾",
+      "汚"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-587",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「競」?",
+    "options": [
+      "きそう",
+      "うすれる",
+      "へりくだる",
+      "つめ"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "競",
+    "explanation": "「きそう」 is a listed kun’yomi of 「競」.",
+    "source_reading": "きそ.う",
+    "distractor_ids": [
+      "薄",
+      "遜",
+      "詰"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-588",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「総」?",
+    "options": [
+      "ひま",
+      "すべて",
+      "へらす",
+      "くるむ"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "総",
+    "explanation": "「すべて」 is a listed kun’yomi of 「総」.",
+    "source_reading": "す.べて",
+    "distractor_ids": [
+      "隙",
+      "減",
+      "包"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-589",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「旧」?",
+    "options": [
+      "くんずる",
+      "はやし",
+      "ふるい",
+      "ゆたか"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "旧",
+    "explanation": "「ふるい」 is a listed kun’yomi of 「旧」.",
+    "source_reading": "ふる.い",
+    "distractor_ids": [
+      "訓",
+      "林",
+      "豊"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-590",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「珍」?",
+    "options": [
+      "かぶる",
+      "からまる",
+      "かわ",
+      "めずらしい"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "珍",
+    "explanation": "「めずらしい」 is a listed kun’yomi of 「珍」.",
+    "source_reading": "めずら.しい",
+    "distractor_ids": [
+      "被",
+      "絡",
+      "革"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-591",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「導」?",
+    "options": [
+      "みちびく",
+      "おか",
+      "みだれる",
+      "ひる"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "導",
+    "explanation": "「みちびく」 is a listed kun’yomi of 「導」.",
+    "source_reading": "みちび.く",
+    "distractor_ids": [
+      "陸",
+      "乱",
+      "乾"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-592",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「境」?",
+    "options": [
+      "むぎ",
+      "さかい",
+      "のむ",
+      "まみれる"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "境",
+    "explanation": "「さかい」 is a listed kun’yomi of 「境」.",
+    "source_reading": "さかい",
+    "distractor_ids": [
+      "麦",
+      "喫",
+      "塗"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-593",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「皿」?",
+    "options": [
+      "ひき",
+      "そこねる",
+      "さら",
+      "もうける"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "皿",
+    "explanation": "「さら」 is a listed kun’yomi of 「皿」.",
+    "source_reading": "さら",
+    "distractor_ids": [
+      "匹",
+      "損",
+      "設"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-594",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「叫」?",
+    "options": [
+      "からす",
+      "ふみ",
+      "むし",
+      "さけぶ"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "叫",
+    "explanation": "「さけぶ」 is a listed kun’yomi of 「叫」.",
+    "source_reading": "さけ.ぶ",
+    "distractor_ids": [
+      "枯",
+      "冊",
+      "虫"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-595",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「幼」?",
+    "options": [
+      "おさない",
+      "よそおい",
+      "しめす",
+      "のき"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "幼",
+    "explanation": "「おさない」 is a listed kun’yomi of 「幼」.",
+    "source_reading": "おさな.い",
+    "distractor_ids": [
+      "装",
+      "湿",
+      "軒"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-596",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「効」?",
+    "options": [
+      "したたる",
+      "きく",
+      "へる",
+      "わきばさむ"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "効",
+    "explanation": "「きく」 is a listed kun’yomi of 「効」.",
+    "source_reading": "き.く",
+    "distractor_ids": [
+      "滴",
+      "減",
+      "挟"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-597",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「仏」?",
+    "options": [
+      "はく",
+      "ふせぐ",
+      "ほとけ",
+      "うつる"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "仏",
+    "explanation": "「ほとけ」 is a listed kun’yomi of 「仏」.",
+    "source_reading": "ほとけ",
+    "distractor_ids": [
+      "刷",
+      "防",
+      "移"
+    ]
+  },
+  {
+    "id": "jlpt-n2-kanji-598",
+    "level": "N2",
+    "section": "kanji",
+    "type": "kunyomi",
+    "prompt": "Which kun’yomi is listed for 「漁」?",
+    "options": [
+      "ぬる",
+      "そっする",
+      "かくれる",
+      "あさる"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "漁",
+    "explanation": "「あさる」 is a listed kun’yomi of 「漁」.",
+    "source_reading": "あさ.る",
+    "distractor_ids": [
+      "塗",
+      "卒",
+      "蔵"
+    ]
   }
 ]

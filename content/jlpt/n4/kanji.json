@@ -91,28 +91,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「社」?",
-    "options": [
-      "weekday",
-      "hold",
-      "music",
-      "company"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "社",
-    "explanation": "「社」 can mean “company.”",
-    "distractor_ids": [
-      "持",
-      "曜",
-      "楽"
-    ],
-    "id": "jlpt-n4-kanji-005"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「発」?",
     "options": [
       "departure",
@@ -267,50 +245,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「員」?",
-    "options": [
-      "employee",
-      "same",
-      "polish",
-      "wind"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "員",
-    "explanation": "「員」 can mean “employee.”",
-    "distractor_ids": [
-      "研",
-      "風",
-      "同"
-    ],
-    "id": "jlpt-n4-kanji-013"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「立」?",
-    "options": [
-      "room",
-      "stand up",
-      "beginning",
-      "flower"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "立",
-    "explanation": "「立」 can mean “stand up.”",
-    "distractor_ids": [
-      "室",
-      "花",
-      "元"
-    ],
-    "id": "jlpt-n4-kanji-014"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「開」?",
     "options": [
       "summer",
@@ -372,50 +306,6 @@
       "業"
     ],
     "id": "jlpt-n4-kanji-017"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「問」?",
-    "options": [
-      "heart",
-      "question",
-      "generation",
-      "eye"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "問",
-    "explanation": "「問」 can mean “question.”",
-    "distractor_ids": [
-      "目",
-      "心",
-      "世"
-    ],
-    "id": "jlpt-n4-kanji-018"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「代」?",
-    "options": [
-      "drink",
-      "trip",
-      "elder brother",
-      "substitute"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "代",
-    "explanation": "「代」 can mean “substitute.”",
-    "distractor_ids": [
-      "旅",
-      "兄",
-      "飲"
-    ],
-    "id": "jlpt-n4-kanji-019"
   },
   {
     "level": "N4",
@@ -575,28 +465,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「体」?",
-    "options": [
-      "road-way",
-      "elder sister",
-      "traffic",
-      "body"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "体",
-    "explanation": "「体」 can mean “body.”",
-    "distractor_ids": [
-      "道",
-      "姉",
-      "通"
-    ],
-    "id": "jlpt-n4-kanji-027"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「田」?",
     "options": [
       "rice field",
@@ -729,50 +597,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「用」?",
-    "options": [
-      "end",
-      "tea",
-      "rouse",
-      "utilize"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "用",
-    "explanation": "「用」 can mean “utilize.”",
-    "distractor_ids": [
-      "起",
-      "終",
-      "茶"
-    ],
-    "id": "jlpt-n4-kanji-034"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「度」?",
-    "options": [
-      "reflect",
-      "topic",
-      "fee",
-      "degrees"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "度",
-    "explanation": "「度」 can mean “degrees.”",
-    "distractor_ids": [
-      "映",
-      "料",
-      "題"
-    ],
-    "id": "jlpt-n4-kanji-035"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「強」?",
     "options": [
       "stop",
@@ -856,28 +680,6 @@
       "紙"
     ],
     "id": "jlpt-n4-kanji-039"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「以」?",
-    "options": [
-      "borrow",
-      "by means of",
-      "music",
-      "cut"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "以",
-    "explanation": "「以」 can mean “by means of.”",
-    "distractor_ids": [
-      "切",
-      "借",
-      "楽"
-    ],
-    "id": "jlpt-n4-kanji-040"
   },
   {
     "level": "N4",
@@ -1103,72 +905,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「文」?",
-    "options": [
-      "heart",
-      "business",
-      "room",
-      "sentence"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "文",
-    "explanation": "「文」 can mean “sentence.”",
-    "distractor_ids": [
-      "業",
-      "室",
-      "心"
-    ],
-    "id": "jlpt-n4-kanji-051"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「元」?",
-    "options": [
-      "topic",
-      "body",
-      "beginning",
-      "tribe"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "元",
-    "explanation": "「元」 can mean “beginning.”",
-    "distractor_ids": [
-      "体",
-      "題",
-      "族"
-    ],
-    "id": "jlpt-n4-kanji-052"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「重」?",
-    "options": [
-      "public",
-      "bad",
-      "lord",
-      "heavy"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "重",
-    "explanation": "「重」 can mean “heavy.”",
-    "distractor_ids": [
-      "主",
-      "公",
-      "悪"
-    ],
-    "id": "jlpt-n4-kanji-053"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「近」?",
     "options": [
       "topic",
@@ -1208,28 +944,6 @@
       "図"
     ],
     "id": "jlpt-n4-kanji-055"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「画」?",
-    "options": [
-      "sound",
-      "mouth",
-      "brush-stroke",
-      "wait"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "画",
-    "explanation": "「画」 can mean “brush-stroke.”",
-    "distractor_ids": [
-      "口",
-      "待",
-      "音"
-    ],
-    "id": "jlpt-n4-kanji-056"
   },
   {
     "level": "N4",
@@ -1340,50 +1054,6 @@
       "足"
     ],
     "id": "jlpt-n4-kanji-061"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「別」?",
-    "options": [
-      "solution",
-      "separate",
-      "morning",
-      "building"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "別",
-    "explanation": "「別」 can mean “separate.”",
-    "distractor_ids": [
-      "答",
-      "朝",
-      "館"
-    ],
-    "id": "jlpt-n4-kanji-062"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「物」?",
-    "options": [
-      "thing",
-      "bad",
-      "road-way",
-      "rouse"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "物",
-    "explanation": "「物」 can mean “thing.”",
-    "distractor_ids": [
-      "起",
-      "悪",
-      "道"
-    ],
-    "id": "jlpt-n4-kanji-063"
   },
   {
     "level": "N4",
@@ -1521,28 +1191,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「始」?",
-    "options": [
-      "substitute",
-      "get thin",
-      "power",
-      "commence"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "始",
-    "explanation": "「始」 can mean “commence.”",
-    "distractor_ids": [
-      "力",
-      "痩",
-      "代"
-    ],
-    "id": "jlpt-n4-kanji-070"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「朝」?",
     "options": [
       "morning",
@@ -1626,28 +1274,6 @@
       "死"
     ],
     "id": "jlpt-n4-kanji-074"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「広」?",
-    "options": [
-      "hand",
-      "wide",
-      "parent",
-      "negative"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "広",
-    "explanation": "「広」 can mean “wide.”",
-    "distractor_ids": [
-      "手",
-      "親",
-      "不"
-    ],
-    "id": "jlpt-n4-kanji-075"
   },
   {
     "level": "N4",
@@ -1983,28 +1609,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「研」?",
-    "options": [
-      "oneself",
-      "location",
-      "leg",
-      "polish"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "研",
-    "explanation": "「研」 can mean “polish.”",
-    "distractor_ids": [
-      "自",
-      "場",
-      "足"
-    ],
-    "id": "jlpt-n4-kanji-091"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「足」?",
     "options": [
       "elder brother",
@@ -2159,28 +1763,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「質」?",
-    "options": [
-      "mouth",
-      "location",
-      "substance",
-      "public chamber"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "質",
-    "explanation": "「質」 can mean “substance.”",
-    "distractor_ids": [
-      "口",
-      "堂",
-      "場"
-    ],
-    "id": "jlpt-n4-kanji-099"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「待」?",
     "options": [
       "topic",
@@ -2264,28 +1846,6 @@
       "理"
     ],
     "id": "jlpt-n4-kanji-103"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「早」?",
-    "options": [
-      "early",
-      "red",
-      "copy",
-      "make"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "早",
-    "explanation": "「早」 can mean “early.”",
-    "distractor_ids": [
-      "赤",
-      "写",
-      "作"
-    ],
-    "id": "jlpt-n4-kanji-104"
   },
   {
     "level": "N4",
@@ -2379,28 +1939,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「医」?",
-    "options": [
-      "polish",
-      "doctor",
-      "character",
-      "many"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "医",
-    "explanation": "「医」 can mean “doctor.”",
-    "distractor_ids": [
-      "多",
-      "研",
-      "字"
-    ],
-    "id": "jlpt-n4-kanji-109"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「仕」?",
     "options": [
       "escort",
@@ -2467,28 +2005,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「写」?",
-    "options": [
-      "craft",
-      "copy",
-      "question",
-      "location"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "写",
-    "explanation": "「写」 can mean “copy.”",
-    "distractor_ids": [
-      "問",
-      "工",
-      "場"
-    ],
-    "id": "jlpt-n4-kanji-113"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「字」?",
     "options": [
       "heavy",
@@ -2550,50 +2066,6 @@
       "社"
     ],
     "id": "jlpt-n4-kanji-116"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「音」?",
-    "options": [
-      "plot",
-      "sea",
-      "brush-stroke",
-      "sound"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "音",
-    "explanation": "「音」 can mean “sound.”",
-    "distractor_ids": [
-      "計",
-      "画",
-      "海"
-    ],
-    "id": "jlpt-n4-kanji-117"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「注」?",
-    "options": [
-      "store",
-      "brush-stroke",
-      "walk",
-      "pour"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "注",
-    "explanation": "「注」 can mean “pour.”",
-    "distractor_ids": [
-      "店",
-      "画",
-      "歩"
-    ],
-    "id": "jlpt-n4-kanji-118"
   },
   {
     "level": "N4",
@@ -2687,28 +2159,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「悪」?",
-    "options": [
-      "someone",
-      "bad",
-      "younger brother",
-      "pour"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "悪",
-    "explanation": "「悪」 can mean “bad.”",
-    "distractor_ids": [
-      "注",
-      "者",
-      "弟"
-    ],
-    "id": "jlpt-n4-kanji-123"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「図」?",
     "options": [
       "map",
@@ -2726,28 +2176,6 @@
       "風"
     ],
     "id": "jlpt-n4-kanji-124"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「週」?",
-    "options": [
-      "eye",
-      "week",
-      "music",
-      "death"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "週",
-    "explanation": "「週」 can mean “week.”",
-    "distractor_ids": [
-      "目",
-      "死",
-      "楽"
-    ],
-    "id": "jlpt-n4-kanji-125"
   },
   {
     "level": "N4",
@@ -2841,28 +2269,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「黒」?",
-    "options": [
-      "fee",
-      "eye",
-      "test",
-      "black"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "黒",
-    "explanation": "「黒」 can mean “black.”",
-    "distractor_ids": [
-      "試",
-      "目",
-      "料"
-    ],
-    "id": "jlpt-n4-kanji-130"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「花」?",
     "options": [
       "station",
@@ -2880,28 +2286,6 @@
       "英"
     ],
     "id": "jlpt-n4-kanji-131"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「春」?",
-    "options": [
-      "clothing",
-      "sentence",
-      "homecoming",
-      "springtime"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "春",
-    "explanation": "「春」 can mean “springtime.”",
-    "distractor_ids": [
-      "文",
-      "帰",
-      "服"
-    ],
-    "id": "jlpt-n4-kanji-132"
   },
   {
     "level": "N4",
@@ -2929,28 +2313,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「青」?",
-    "options": [
-      "someone",
-      "reflect",
-      "dog",
-      "blue"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "青",
-    "explanation": "「青」 can mean “blue.”",
-    "distractor_ids": [
-      "者",
-      "犬",
-      "映"
-    ],
-    "id": "jlpt-n4-kanji-134"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「館」?",
     "options": [
       "correct",
@@ -2968,28 +2330,6 @@
       "姉"
     ],
     "id": "jlpt-n4-kanji-135"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「屋」?",
-    "options": [
-      "stand up",
-      "hand",
-      "build",
-      "roof"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "屋",
-    "explanation": "「屋」 can mean “roof.”",
-    "distractor_ids": [
-      "立",
-      "建",
-      "手"
-    ],
-    "id": "jlpt-n4-kanji-136"
   },
   {
     "level": "N4",
@@ -3039,28 +2379,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「秋」?",
-    "options": [
-      "autumn",
-      "week",
-      "business",
-      "rice field"
-    ],
-    "correctIndex": 0,
-    "source": "OpenJLPT",
-    "openjlpt_id": "秋",
-    "explanation": "「秋」 can mean “autumn.”",
-    "distractor_ids": [
-      "田",
-      "業",
-      "週"
-    ],
-    "id": "jlpt-n4-kanji-139"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「夏」?",
     "options": [
       "walk",
@@ -3078,28 +2396,6 @@
       "帰"
     ],
     "id": "jlpt-n4-kanji-140"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「習」?",
-    "options": [
-      "paper",
-      "gone",
-      "possess",
-      "learn"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "習",
-    "explanation": "「習」 can mean “learn.”",
-    "distractor_ids": [
-      "去",
-      "紙",
-      "有"
-    ],
-    "id": "jlpt-n4-kanji-141"
   },
   {
     "level": "N4",
@@ -3303,28 +2599,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「貸」?",
-    "options": [
-      "traffic",
-      "lend",
-      "meeting",
-      "learn"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "貸",
-    "explanation": "「貸」 can mean “lend.”",
-    "distractor_ids": [
-      "会",
-      "通",
-      "習"
-    ],
-    "id": "jlpt-n4-kanji-151"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「堂」?",
     "options": [
       "degrees",
@@ -3364,28 +2638,6 @@
       "漢"
     ],
     "id": "jlpt-n4-kanji-153"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「飯」?",
-    "options": [
-      "public chamber",
-      "research",
-      "roof",
-      "meal"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "飯",
-    "explanation": "「飯」 can mean “meal.”",
-    "distractor_ids": [
-      "屋",
-      "究",
-      "堂"
-    ],
-    "id": "jlpt-n4-kanji-154"
   },
   {
     "level": "N4",
@@ -3435,50 +2687,6 @@
     "level": "N4",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「昼」?",
-    "options": [
-      "reflect",
-      "polish",
-      "daytime",
-      "lord"
-    ],
-    "correctIndex": 2,
-    "source": "OpenJLPT",
-    "openjlpt_id": "昼",
-    "explanation": "「昼」 can mean “daytime.”",
-    "distractor_ids": [
-      "主",
-      "研",
-      "映"
-    ],
-    "id": "jlpt-n4-kanji-157"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「茶」?",
-    "options": [
-      "near",
-      "tea",
-      "consider",
-      "copy"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "茶",
-    "explanation": "「茶」 can mean “tea.”",
-    "distractor_ids": [
-      "考",
-      "写",
-      "近"
-    ],
-    "id": "jlpt-n4-kanji-158"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「弟」?",
     "options": [
       "younger brother",
@@ -3496,28 +2704,6 @@
       "走"
     ],
     "id": "jlpt-n4-kanji-159"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「牛」?",
-    "options": [
-      "roof",
-      "cow",
-      "substance",
-      "color"
-    ],
-    "correctIndex": 1,
-    "source": "OpenJLPT",
-    "openjlpt_id": "牛",
-    "explanation": "「牛」 can mean “cow.”",
-    "distractor_ids": [
-      "色",
-      "質",
-      "屋"
-    ],
-    "id": "jlpt-n4-kanji-160"
   },
   {
     "level": "N4",
@@ -3694,28 +2880,6 @@
       "駅"
     ],
     "id": "jlpt-n4-kanji-168"
-  },
-  {
-    "level": "N4",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「痩」?",
-    "options": [
-      "business",
-      "wind",
-      "homecoming",
-      "get thin"
-    ],
-    "correctIndex": 3,
-    "source": "OpenJLPT",
-    "openjlpt_id": "痩",
-    "explanation": "「痩」 can mean “get thin.”",
-    "distractor_ids": [
-      "業",
-      "帰",
-      "風"
-    ],
-    "id": "jlpt-n4-kanji-169"
   },
   {
     "level": "N4",
@@ -11329,5 +10493,879 @@
       "fc60a66d5c"
     ],
     "id": "jlpt-n4-kanji-500"
+  },
+  {
+    "id": "jlpt-n4-kanji-501",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「社長」 (“company president”)?",
+    "options": [
+      "しゃちょう",
+      "やわらかい",
+      "きゃく",
+      "いただく"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "社",
+    "explanation": "「社長」 is read 「しゃちょう」 and means “company president.”",
+    "source_vocab_id": "a40ee6e509",
+    "distractor_ids": [
+      "3ccc927e4b",
+      "cb029e617e",
+      "47cc7185d5"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-502",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「以上」 (“more than”)?",
+    "options": [
+      "は",
+      "いじょう",
+      "みな",
+      "うつす"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "以",
+    "explanation": "「以上」 is read 「いじょう」 and means “more than.”",
+    "source_vocab_id": "13ab63d79a",
+    "distractor_ids": [
+      "254439ebbe",
+      "eb7247f404",
+      "69589e0288"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-503",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「計画」 (“to plan”)?",
+    "options": [
+      "けいかく",
+      "いそぐ",
+      "せなか",
+      "おたく"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "計",
+    "explanation": "「計画」 is read 「けいかく」 and means “to plan.”",
+    "source_vocab_id": "836311c7d4",
+    "distractor_ids": [
+      "05b5de61ab",
+      "d8623369cb",
+      "6693b4e9f7"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-504",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「空港」 (“airport”)?",
+    "options": [
+      "いじめる",
+      "くうこう",
+      "おわり",
+      "つごう"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "空",
+    "explanation": "「空港」 is read 「くうこう」 and means “airport.”",
+    "source_vocab_id": "0f74a8f3a4",
+    "distractor_ids": [
+      "770aa71095",
+      "19cb869e4d",
+      "7d940762d2"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-505",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「立てる」 (“to stand something up”)?",
+    "options": [
+      "すすむ",
+      "だいがくせい",
+      "たてる",
+      "こわい"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "立",
+    "explanation": "「立てる」 is read 「たてる」 and means “to stand something up.”",
+    "source_vocab_id": "cad7f1010a",
+    "distractor_ids": [
+      "5c8702fe01",
+      "138dee4a26",
+      "a769e4c0da"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-506",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「再来週」 (“the week after next”)?",
+    "options": [
+      "じんじゃ",
+      "ねつ",
+      "こんど",
+      "さらいしゅう"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "週",
+    "explanation": "「再来週」 is read 「さらいしゅう」 and means “the week after next.”",
+    "source_vocab_id": "a6678a1d99",
+    "distractor_ids": [
+      "40c673da45",
+      "4fbc32438d",
+      "cbb63150b8"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-507",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「漫画」 (“comic”)?",
+    "options": [
+      "まんが",
+      "おいわい",
+      "おもて",
+      "ねむる"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "画",
+    "explanation": "「漫画」 is read 「まんが」 and means “comic.”",
+    "source_vocab_id": "8077c744a0",
+    "distractor_ids": [
+      "12e7bd036b",
+      "721424863e",
+      "3575e37548"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-508",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「御主人」 (“(honorable) your husband”)?",
+    "options": [
+      "ひかる",
+      "ごしゅじん",
+      "うんどう",
+      "さかん"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "主",
+    "explanation": "「御主人」 is read 「ごしゅじん」 and means “(honorable) your husband.”",
+    "source_vocab_id": "8bd7bc72e8",
+    "distractor_ids": [
+      "8b7dab271d",
+      "47487b1e85",
+      "c70caf0317"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-509",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「住所」 (“an address”)?",
+    "options": [
+      "かじ",
+      "すぎる",
+      "じゅうしょ",
+      "とおく"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "住",
+    "explanation": "「住所」 is read 「じゅうしょ」 and means “an address.”",
+    "source_vocab_id": "47593d1123",
+    "distractor_ids": [
+      "b64af0c4f7",
+      "6701f8cbba",
+      "fc60a66d5c"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-510",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「退院」 (“to leave hospital”)?",
+    "options": [
+      "もらう",
+      "つく",
+      "ふりだす",
+      "たいいん"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "院",
+    "explanation": "「退院」 is read 「たいいん」 and means “to leave hospital.”",
+    "source_vocab_id": "ced7c01cf1",
+    "distractor_ids": [
+      "ad62110b55",
+      "356e03170b",
+      "927b45c2eb"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-511",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「売り場」 (“place where things are sold”)?",
+    "options": [
+      "うりば",
+      "わらう",
+      "みずうみ",
+      "かいわ"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "売",
+    "explanation": "「売り場」 is read 「うりば」 and means “place where things are sold.”",
+    "source_vocab_id": "11222e25b5",
+    "distractor_ids": [
+      "327c67b830",
+      "07a76f9be7",
+      "81b9c23c14"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-512",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「交通」 (“traffic”)?",
+    "options": [
+      "よう",
+      "こうつう",
+      "しょうち",
+      "ゆびわ"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "通",
+    "explanation": "「交通」 is read 「こうつう」 and means “traffic.”",
+    "source_vocab_id": "d64432f194",
+    "distractor_ids": [
+      "7c9d2c46eb",
+      "b377c7b2ea",
+      "688ed7ca0f"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-513",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「大体」 (“generally”)?",
+    "options": [
+      "うで",
+      "はやし",
+      "だいたい",
+      "ちゃん"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "体",
+    "explanation": "「大体」 is read 「だいたい」 and means “generally.”",
+    "source_vocab_id": "c0afe72b73",
+    "distractor_ids": [
+      "78d94c404b",
+      "a2962b07bc",
+      "18035049f8"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-514",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「発音」 (“pronunciation”)?",
+    "options": [
+      "ああ",
+      "うれしい",
+      "とくに",
+      "はつおん"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "音",
+    "explanation": "「発音」 is read 「はつおん」 and means “pronunciation.”",
+    "source_vocab_id": "3ce079af0b",
+    "distractor_ids": [
+      "6a4011f27f",
+      "c67a9658b1",
+      "0b2acf3460"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-515",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「用事」 (“things to do”)?",
+    "options": [
+      "ようじ",
+      "かいわ",
+      "うつす",
+      "かがく"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "事",
+    "explanation": "「用事」 is read 「ようじ」 and means “things to do.”",
+    "source_vocab_id": "c64fff23ae",
+    "distractor_ids": [
+      "81b9c23c14",
+      "69589e0288",
+      "ea150f3d48"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-516",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「研究室」 (“study room”)?",
+    "options": [
+      "じゅんび",
+      "けんきゅうしつ",
+      "おまつり",
+      "つき"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "研",
+    "explanation": "「研究室」 is read 「けんきゅうしつ」 and means “study room.”",
+    "source_vocab_id": "912c269668",
+    "distractor_ids": [
+      "6ce523bcb6",
+      "68ff489ea4",
+      "ba74488833"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-517",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「寝坊」 (“sleeping in late”)?",
+    "options": [
+      "しけん",
+      "ことり",
+      "ねぼう",
+      "にがい"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "坊",
+    "explanation": "「寝坊」 is read 「ねぼう」 and means “sleeping in late.”",
+    "source_vocab_id": "1af14ddd32",
+    "distractor_ids": [
+      "7855de335f",
+      "0ae014e274",
+      "e1cfd51839"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-518",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「泳ぎ方」 (“way of swimming”)?",
+    "options": [
+      "れんらく",
+      "ごちそう",
+      "いちど",
+      "およぎかた"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "方",
+    "explanation": "「泳ぎ方」 is read 「およぎかた」 and means “way of swimming.”",
+    "source_vocab_id": "d9cf4f541d",
+    "distractor_ids": [
+      "6926bbe9d4",
+      "5bd8adf14c",
+      "bf82bb12d2"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-519",
+    "level": "N4",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「人口」 (“population”)?",
+    "options": [
+      "じんこう",
+      "もり",
+      "よしゅう",
+      "かたい"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "口",
+    "explanation": "「人口」 is read 「じんこう」 and means “population.”",
+    "source_vocab_id": "7962f0cea1",
+    "distractor_ids": [
+      "f0e069d89e",
+      "de815ae4e6",
+      "d0e700807a"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-520",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「道」?",
+    "options": [
+      "指輪",
+      "道具",
+      "相談",
+      "案内"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "道",
+    "explanation": "「道具」 contains 「道」 and is read 「どうぐ」.",
+    "source_vocab_id": "c64697ccaa",
+    "distractor_ids": [
+      "688ed7ca0f",
+      "aa663833e4",
+      "52a79a5d69"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-521",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「工」?",
+    "options": [
+      "下着",
+      "鳴る",
+      "工場",
+      "最初"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "工",
+    "explanation": "「工場」 contains 「工」 and is read 「こうじょう」.",
+    "source_vocab_id": "8b7434e649",
+    "distractor_ids": [
+      "0c0fb94d28",
+      "3a915c9be5",
+      "f5c169269f"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-522",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「安」?",
+    "options": [
+      "噛む",
+      "小鳥",
+      "進む",
+      "安心"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "安",
+    "explanation": "「安心」 contains 「安」 and is read 「あんしん」.",
+    "source_vocab_id": "d06643e4e1",
+    "distractor_ids": [
+      "6b240c6105",
+      "0ae014e274",
+      "5c8702fe01"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-523",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「始」?",
+    "options": [
+      "始める",
+      "別",
+      "見つける",
+      "祖母"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "始",
+    "explanation": "「始める」 contains 「始」 and is read 「はじめる」.",
+    "source_vocab_id": "4610276c99",
+    "distractor_ids": [
+      "f271b97de9",
+      "64f85b7fdf",
+      "0f0ed38b4c"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-524",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「鳥」?",
+    "options": [
+      "市民",
+      "小鳥",
+      "残念",
+      "漫画"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "鳥",
+    "explanation": "「小鳥」 contains 「鳥」 and is read 「ことり」.",
+    "source_vocab_id": "0ae014e274",
+    "distractor_ids": [
+      "8f69279374",
+      "6243a1575b",
+      "8077c744a0"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-525",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「院」?",
+    "options": [
+      "選ぶ",
+      "参る",
+      "入院",
+      "祈る"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "院",
+    "explanation": "「入院」 contains 「院」 and is read 「にゅういん」.",
+    "source_vocab_id": "178daf8296",
+    "distractor_ids": [
+      "60c9784974",
+      "7c74c440e5",
+      "877a39a99f"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-526",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「試」?",
+    "options": [
+      "捕まえる",
+      "最初",
+      "世界",
+      "試験"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "試",
+    "explanation": "「試験」 contains 「試」 and is read 「しけん」.",
+    "source_vocab_id": "7855de335f",
+    "distractor_ids": [
+      "ef537ea4a9",
+      "f5c169269f",
+      "bfe54303cd"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-527",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「以」?",
+    "options": [
+      "以内",
+      "漬ける",
+      "亡くなる",
+      "踏む"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "以",
+    "explanation": "「以内」 contains 「以」 and is read 「いない」.",
+    "source_vocab_id": "556e3e0d99",
+    "distractor_ids": [
+      "c206b05b9d",
+      "2adec6b9b4",
+      "375c7ef77f"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-528",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「近」?",
+    "options": [
+      "上がる",
+      "最近",
+      "展覧会",
+      "伝える"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "近",
+    "explanation": "「最近」 contains 「近」 and is read 「さいきん」.",
+    "source_vocab_id": "df21df827a",
+    "distractor_ids": [
+      "4a3152836b",
+      "80eba2fabb",
+      "bbe4edb30f"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-529",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「楽」?",
+    "options": [
+      "揺れる",
+      "赤ん坊",
+      "楽しむ",
+      "泥棒"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "楽",
+    "explanation": "「楽しむ」 contains 「楽」 and is read 「たのしむ」.",
+    "source_vocab_id": "9f86b83cad",
+    "distractor_ids": [
+      "fa8716c349",
+      "e877021bf4",
+      "76d7890e5d"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-530",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「習」?",
+    "options": [
+      "戻る",
+      "気分",
+      "息子",
+      "復習"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "習",
+    "explanation": "「復習」 contains 「習」 and is read 「ふくしゅう」.",
+    "source_vocab_id": "c00788993b",
+    "distractor_ids": [
+      "c858640672",
+      "42f05076b3",
+      "88be7d523a"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-531",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「起」?",
+    "options": [
+      "起す",
+      "代わり",
+      "急ぐ",
+      "止める"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "起",
+    "explanation": "「起す」 contains 「起」 and is read 「おこす」.",
+    "source_vocab_id": "99de4451f7",
+    "distractor_ids": [
+      "34071d7901",
+      "05b5de61ab",
+      "3aadcbc234"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-532",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「味」?",
+    "options": [
+      "残る",
+      "趣味",
+      "十分",
+      "放送"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "味",
+    "explanation": "「趣味」 contains 「味」 and is read 「しゅみ」.",
+    "source_vocab_id": "7c6d792073",
+    "distractor_ids": [
+      "d7f56d8d34",
+      "ab6fd5bdbb",
+      "96799b1b11"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-533",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「明」?",
+    "options": [
+      "駐車場",
+      "押し入れ",
+      "説明",
+      "寂しい"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "明",
+    "explanation": "「説明」 contains 「明」 and is read 「せつめい」.",
+    "source_vocab_id": "123ee74d43",
+    "distractor_ids": [
+      "36f583c207",
+      "3787755f33",
+      "6dc70626da"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-534",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「着」?",
+    "options": [
+      "科学",
+      "普通",
+      "出発",
+      "下着"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "着",
+    "explanation": "「下着」 contains 「着」 and is read 「したぎ」.",
+    "source_vocab_id": "0c0fb94d28",
+    "distractor_ids": [
+      "ea150f3d48",
+      "fbb6245e8b",
+      "c614552d23"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-535",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「足」?",
+    "options": [
+      "足りる",
+      "連絡",
+      "原因",
+      "壊す"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "openjlpt_id": "足",
+    "explanation": "「足りる」 contains 「足」 and is read 「たりる」.",
+    "source_vocab_id": "19f08c094e",
+    "distractor_ids": [
+      "6926bbe9d4",
+      "43f91bcf9d",
+      "0b089107f6"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-536",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「館」?",
+    "options": [
+      "趣味",
+      "美術館",
+      "事務所",
+      "真ん中"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "openjlpt_id": "館",
+    "explanation": "「美術館」 contains 「館」 and is read 「びじゅつかん」.",
+    "source_vocab_id": "eced3a159f",
+    "distractor_ids": [
+      "7c6d792073",
+      "9690043102",
+      "59944588a8"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-537",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「花」?",
+    "options": [
+      "用",
+      "生産",
+      "花見",
+      "研究"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "openjlpt_id": "花",
+    "explanation": "「花見」 contains 「花」 and is read 「はなみ」.",
+    "source_vocab_id": "8825d6d645",
+    "distractor_ids": [
+      "7c9d2c46eb",
+      "75acde1d68",
+      "607f3c4430"
+    ]
+  },
+  {
+    "id": "jlpt-n4-kanji-538",
+    "level": "N4",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「究」?",
+    "options": [
+      "遅れる",
+      "明日",
+      "再来月",
+      "研究"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "openjlpt_id": "究",
+    "explanation": "「研究」 contains 「究」 and is read 「けんきゅう」.",
+    "source_vocab_id": "607f3c4430",
+    "distractor_ids": [
+      "ae8ce3986c",
+      "4c3461199c",
+      "22a8ff8a88"
+    ]
   }
 ]

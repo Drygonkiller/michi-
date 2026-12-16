@@ -303,52 +303,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「耳」?",
-    "options": [
-      "ear",
-      "river",
-      "forget",
-      "dance"
-    ],
-    "correctIndex": 0,
-    "source": "original",
-    "kanji": "耳",
-    "explanation": "「耳」 can mean “ear.”",
-    "distractor_ids": [
-      "川",
-      "忘",
-      "踊"
-    ],
-    "id": "jft-kanji-014"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「手」?",
-    "options": [
-      "man",
-      "drink",
-      "hand",
-      "enter"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "手",
-    "explanation": "「手」 can mean “hand.”",
-    "distractor_ids": [
-      "男",
-      "入",
-      "飲"
-    ],
-    "id": "jft-kanji-015"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「足」?",
     "options": [
       "middle",
@@ -533,29 +487,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「短」?",
-    "options": [
-      "winter",
-      "short",
-      "high",
-      "eat"
-    ],
-    "correctIndex": 1,
-    "source": "original",
-    "kanji": "短",
-    "explanation": "「短」 can mean “short.”",
-    "distractor_ids": [
-      "高",
-      "食",
-      "冬"
-    ],
-    "id": "jft-kanji-024"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「高」?",
     "options": [
       "high",
@@ -573,52 +504,6 @@
       "昼"
     ],
     "id": "jft-kanji-025"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「安」?",
-    "options": [
-      "station",
-      "rice field",
-      "cheap",
-      "help"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "安",
-    "explanation": "「安」 can mean “cheap.”",
-    "distractor_ids": [
-      "田",
-      "駅",
-      "助"
-    ],
-    "id": "jft-kanji-026"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「新」?",
-    "options": [
-      "venue",
-      "body",
-      "new",
-      "horse"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "新",
-    "explanation": "「新」 can mean “new.”",
-    "distractor_ids": [
-      "体",
-      "馬",
-      "場"
-    ],
-    "id": "jft-kanji-027"
   },
   {
     "exam": "JFT-Basic",
@@ -671,29 +556,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「暗」?",
-    "options": [
-      "dark",
-      "understand",
-      "move",
-      "eyeball"
-    ],
-    "correctIndex": 0,
-    "source": "original",
-    "kanji": "暗",
-    "explanation": "「暗」 can mean “dark.”",
-    "distractor_ids": [
-      "分",
-      "動",
-      "眼"
-    ],
-    "id": "jft-kanji-030"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「早」?",
     "options": [
       "light",
@@ -711,29 +573,6 @@
       "気"
     ],
     "id": "jft-kanji-031"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「遅」?",
-    "options": [
-      "enter",
-      "return",
-      "hurry",
-      "late"
-    ],
-    "correctIndex": 3,
-    "source": "original",
-    "kanji": "遅",
-    "explanation": "「遅」 can mean “late.”",
-    "distractor_ids": [
-      "帰",
-      "入",
-      "急"
-    ],
-    "id": "jft-kanji-032"
   },
   {
     "exam": "JFT-Basic",
@@ -1010,52 +849,6 @@
       "米"
     ],
     "id": "jft-kanji-044"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「雪」?",
-    "options": [
-      "snow",
-      "cold (weather)",
-      "noon (hour)",
-      "man"
-    ],
-    "correctIndex": 0,
-    "source": "original",
-    "kanji": "雪",
-    "explanation": "「雪」 can mean “snow.”",
-    "distractor_ids": [
-      "男",
-      "午",
-      "寒"
-    ],
-    "id": "jft-kanji-045"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「雲」?",
-    "options": [
-      "east",
-      "cloud",
-      "before",
-      "mountain"
-    ],
-    "correctIndex": 1,
-    "source": "original",
-    "kanji": "雲",
-    "explanation": "「雲」 can mean “cloud.”",
-    "distractor_ids": [
-      "山",
-      "前",
-      "東"
-    ],
-    "id": "jft-kanji-046"
   },
   {
     "exam": "JFT-Basic",
@@ -1545,29 +1338,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「閉」?",
-    "options": [
-      "close",
-      "interval",
-      "neck",
-      "use"
-    ],
-    "correctIndex": 0,
-    "source": "original",
-    "kanji": "閉",
-    "explanation": "「閉」 can mean “close.”",
-    "distractor_ids": [
-      "使",
-      "首",
-      "間"
-    ],
-    "id": "jft-kanji-068"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「食」?",
     "options": [
       "spring",
@@ -1660,29 +1430,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「払」?",
-    "options": [
-      "right",
-      "pay",
-      "moon / month",
-      "troubled"
-    ],
-    "correctIndex": 1,
-    "source": "original",
-    "kanji": "払",
-    "explanation": "「払」 can mean “pay.”",
-    "distractor_ids": [
-      "月",
-      "右",
-      "困"
-    ],
-    "id": "jft-kanji-073"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「休」?",
     "options": [
       "head",
@@ -1706,29 +1453,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「働」?",
-    "options": [
-      "night",
-      "medicine",
-      "work (labour)",
-      "remember"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "働",
-    "explanation": "「働」 can mean “work (labour).”",
-    "distractor_ids": [
-      "薬",
-      "覚",
-      "夜"
-    ],
-    "id": "jft-kanji-075"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「起」?",
     "options": [
       "study",
@@ -1746,29 +1470,6 @@
       "住"
     ],
     "id": "jft-kanji-076"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「寝」?",
-    "options": [
-      "bird",
-      "work (labour)",
-      "song",
-      "sleep"
-    ],
-    "correctIndex": 3,
-    "source": "original",
-    "kanji": "寝",
-    "explanation": "「寝」 can mean “sleep.”",
-    "distractor_ids": [
-      "働",
-      "歌",
-      "鳥"
-    ],
-    "id": "jft-kanji-077"
   },
   {
     "exam": "JFT-Basic",
@@ -1821,29 +1522,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「座」?",
-    "options": [
-      "thing",
-      "forget",
-      "enter",
-      "sit"
-    ],
-    "correctIndex": 3,
-    "source": "original",
-    "kanji": "座",
-    "explanation": "「座」 can mean “sit.”",
-    "distractor_ids": [
-      "物",
-      "入",
-      "忘"
-    ],
-    "id": "jft-kanji-080"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「立」?",
     "options": [
       "outside",
@@ -1861,29 +1539,6 @@
       "万"
     ],
     "id": "jft-kanji-081"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「洗」?",
-    "options": [
-      "angry",
-      "few",
-      "wash",
-      "morning"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "洗",
-    "explanation": "「洗」 can mean “wash.”",
-    "distractor_ids": [
-      "怒",
-      "朝",
-      "少"
-    ],
-    "id": "jft-kanji-082"
   },
   {
     "exam": "JFT-Basic",
@@ -2005,29 +1660,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「弱」?",
-    "options": [
-      "few",
-      "understand",
-      "weak",
-      "speak"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "弱",
-    "explanation": "「弱」 can mean “weak.”",
-    "distractor_ids": [
-      "話",
-      "分",
-      "少"
-    ],
-    "id": "jft-kanji-088"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「重」?",
     "options": [
       "come",
@@ -2051,167 +1683,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「軽」?",
-    "options": [
-      "end",
-      "direction",
-      "light",
-      "sun / day"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "軽",
-    "explanation": "「軽」 can mean “light.”",
-    "distractor_ids": [
-      "日",
-      "終",
-      "方"
-    ],
-    "id": "jft-kanji-090"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「暑」?",
-    "options": [
-      "stop",
-      "sell",
-      "earth",
-      "hot (weather)"
-    ],
-    "correctIndex": 3,
-    "source": "original",
-    "kanji": "暑",
-    "explanation": "「暑」 can mean “hot (weather).”",
-    "distractor_ids": [
-      "土",
-      "売",
-      "止"
-    ],
-    "id": "jft-kanji-091"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「寒」?",
-    "options": [
-      "cold (weather)",
-      "make",
-      "come",
-      "learn"
-    ],
-    "correctIndex": 0,
-    "source": "original",
-    "kanji": "寒",
-    "explanation": "「寒」 can mean “cold (weather).”",
-    "distractor_ids": [
-      "来",
-      "作",
-      "習"
-    ],
-    "id": "jft-kanji-092"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「暖」?",
-    "options": [
-      "short",
-      "warm",
-      "yesterday",
-      "week"
-    ],
-    "correctIndex": 1,
-    "source": "original",
-    "kanji": "暖",
-    "explanation": "「暖」 can mean “warm.”",
-    "distractor_ids": [
-      "短",
-      "週",
-      "昨"
-    ],
-    "id": "jft-kanji-093"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「冷」?",
-    "options": [
-      "listen",
-      "clothes",
-      "cold (to the touch)",
-      "hat"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "冷",
-    "explanation": "「冷」 can mean “cold (to the touch).”",
-    "distractor_ids": [
-      "聞",
-      "服",
-      "帽"
-    ],
-    "id": "jft-kanji-094"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「熱」?",
-    "options": [
-      "read",
-      "dark",
-      "hot (to the touch)",
-      "body"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "熱",
-    "explanation": "「熱」 can mean “hot (to the touch).”",
-    "distractor_ids": [
-      "暗",
-      "読",
-      "体"
-    ],
-    "id": "jft-kanji-095"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「痛」?",
-    "options": [
-      "gold / money",
-      "city",
-      "pain",
-      "body"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "痛",
-    "explanation": "「痛」 can mean “pain.”",
-    "distractor_ids": [
-      "金",
-      "体",
-      "市"
-    ],
-    "id": "jft-kanji-096"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「病」?",
     "options": [
       "big",
@@ -2229,29 +1700,6 @@
       "心"
     ],
     "id": "jft-kanji-097"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「薬」?",
-    "options": [
-      "medicine",
-      "end",
-      "see",
-      "water"
-    ],
-    "correctIndex": 0,
-    "source": "original",
-    "kanji": "薬",
-    "explanation": "「薬」 can mean “medicine.”",
-    "distractor_ids": [
-      "水",
-      "見",
-      "終"
-    ],
-    "id": "jft-kanji-098"
   },
   {
     "exam": "JFT-Basic",
@@ -2298,75 +1746,6 @@
       "天"
     ],
     "id": "jft-kanji-100"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「頭」?",
-    "options": [
-      "move",
-      "summer",
-      "wait",
-      "head"
-    ],
-    "correctIndex": 3,
-    "source": "original",
-    "kanji": "頭",
-    "explanation": "「頭」 can mean “head.”",
-    "distractor_ids": [
-      "動",
-      "待",
-      "夏"
-    ],
-    "id": "jft-kanji-101"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「顔」?",
-    "options": [
-      "electricity",
-      "face",
-      "hat",
-      "left"
-    ],
-    "correctIndex": 1,
-    "source": "original",
-    "kanji": "顔",
-    "explanation": "「顔」 can mean “face.”",
-    "distractor_ids": [
-      "左",
-      "電",
-      "帽"
-    ],
-    "id": "jft-kanji-102"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「首」?",
-    "options": [
-      "fire",
-      "interval",
-      "neck",
-      "electricity"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "首",
-    "explanation": "「首」 can mean “neck.”",
-    "distractor_ids": [
-      "火",
-      "電",
-      "間"
-    ],
-    "id": "jft-kanji-103"
   },
   {
     "exam": "JFT-Basic",
@@ -2695,52 +2074,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「踊」?",
-    "options": [
-      "dance",
-      "ten",
-      "get up",
-      "degree"
-    ],
-    "correctIndex": 0,
-    "source": "original",
-    "kanji": "踊",
-    "explanation": "「踊」 can mean “dance.”",
-    "distractor_ids": [
-      "起",
-      "度",
-      "十"
-    ],
-    "id": "jft-kanji-118"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「遊」?",
-    "options": [
-      "hot (to the touch)",
-      "flower",
-      "play",
-      "move"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "遊",
-    "explanation": "「遊」 can mean “play.”",
-    "distractor_ids": [
-      "熱",
-      "動",
-      "花"
-    ],
-    "id": "jft-kanji-119"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「笑」?",
     "options": [
       "open",
@@ -2758,52 +2091,6 @@
       "茶"
     ],
     "id": "jft-kanji-120"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「泣」?",
-    "options": [
-      "cry",
-      "window",
-      "north",
-      "interval"
-    ],
-    "correctIndex": 0,
-    "source": "original",
-    "kanji": "泣",
-    "explanation": "「泣」 can mean “cry.”",
-    "distractor_ids": [
-      "北",
-      "間",
-      "窓"
-    ],
-    "id": "jft-kanji-121"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「怒」?",
-    "options": [
-      "village",
-      "see",
-      "angry",
-      "pain"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "怒",
-    "explanation": "「怒」 can mean “angry.”",
-    "distractor_ids": [
-      "見",
-      "痛",
-      "村"
-    ],
-    "id": "jft-kanji-122"
   },
   {
     "exam": "JFT-Basic",
@@ -3247,29 +2534,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「森」?",
-    "options": [
-      "forest",
-      "times",
-      "teach",
-      "noon (hour)"
-    ],
-    "correctIndex": 0,
-    "source": "original",
-    "kanji": "森",
-    "explanation": "「森」 can mean “forest.”",
-    "distractor_ids": [
-      "午",
-      "教",
-      "回"
-    ],
-    "id": "jft-kanji-142"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「花」?",
     "options": [
       "flower",
@@ -3287,29 +2551,6 @@
       "紙"
     ],
     "id": "jft-kanji-143"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「林」?",
-    "options": [
-      "woods",
-      "read",
-      "thing",
-      "bright"
-    ],
-    "correctIndex": 0,
-    "source": "original",
-    "kanji": "林",
-    "explanation": "「林」 can mean “woods.”",
-    "distractor_ids": [
-      "明",
-      "物",
-      "読"
-    ],
-    "id": "jft-kanji-144"
   },
   {
     "exam": "JFT-Basic",
@@ -3546,52 +2787,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「塩」?",
-    "options": [
-      "wear",
-      "river",
-      "few",
-      "salt"
-    ],
-    "correctIndex": 3,
-    "source": "original",
-    "kanji": "塩",
-    "explanation": "「塩」 can mean “salt.”",
-    "distractor_ids": [
-      "川",
-      "着",
-      "少"
-    ],
-    "id": "jft-kanji-155"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「砂」?",
-    "options": [
-      "hot (weather)",
-      "tea",
-      "sand",
-      "south"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "砂",
-    "explanation": "「砂」 can mean “sand.”",
-    "distractor_ids": [
-      "南",
-      "暑",
-      "茶"
-    ],
-    "id": "jft-kanji-156"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「醤」?",
     "options": [
       "long",
@@ -3661,75 +2856,6 @@
     "level": "JFT-Basic",
     "section": "kanji",
     "type": "meaning",
-    "prompt": "Which English meaning is listed for 「帽」?",
-    "options": [
-      "winter",
-      "new",
-      "old",
-      "hat"
-    ],
-    "correctIndex": 3,
-    "source": "original",
-    "kanji": "帽",
-    "explanation": "「帽」 can mean “hat.”",
-    "distractor_ids": [
-      "新",
-      "古",
-      "冬"
-    ],
-    "id": "jft-kanji-160"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「眼」?",
-    "options": [
-      "neck",
-      "play",
-      "eyeball",
-      "body"
-    ],
-    "correctIndex": 2,
-    "source": "original",
-    "kanji": "眼",
-    "explanation": "「眼」 can mean “eyeball.”",
-    "distractor_ids": [
-      "体",
-      "首",
-      "遊"
-    ],
-    "id": "jft-kanji-161"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「鏡」?",
-    "options": [
-      "hat",
-      "mirror",
-      "name",
-      "study"
-    ],
-    "correctIndex": 1,
-    "source": "original",
-    "kanji": "鏡",
-    "explanation": "「鏡」 can mean “mirror.”",
-    "distractor_ids": [
-      "勉",
-      "帽",
-      "名"
-    ],
-    "id": "jft-kanji-162"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
     "prompt": "Which English meaning is listed for 「紙」?",
     "options": [
       "move",
@@ -3747,29 +2873,6 @@
       "塩"
     ],
     "id": "jft-kanji-163"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「戸」?",
-    "options": [
-      "know",
-      "door",
-      "hurry",
-      "cloud"
-    ],
-    "correctIndex": 1,
-    "source": "original",
-    "kanji": "戸",
-    "explanation": "「戸」 can mean “door.”",
-    "distractor_ids": [
-      "雲",
-      "知",
-      "急"
-    ],
-    "id": "jft-kanji-164"
   },
   {
     "exam": "JFT-Basic",
@@ -3862,29 +2965,6 @@
       "遊"
     ],
     "id": "jft-kanji-168"
-  },
-  {
-    "exam": "JFT-Basic",
-    "level": "JFT-Basic",
-    "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「橋」?",
-    "options": [
-      "bridge",
-      "week",
-      "illness",
-      "close"
-    ],
-    "correctIndex": 0,
-    "source": "original",
-    "kanji": "橋",
-    "explanation": "「橋」 can mean “bridge.”",
-    "distractor_ids": [
-      "閉",
-      "病",
-      "週"
-    ],
-    "id": "jft-kanji-169"
   },
   {
     "exam": "JFT-Basic",
@@ -11113,6 +10193,506 @@
     "exam": "JFT-Basic",
     "level": "JFT-Basic",
     "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「開」?",
+    "options": [
+      "覚える",
+      "閉める",
+      "開ける",
+      "並べる"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "kanji": "開",
+    "openjlpt_id": "開",
+    "explanation": "「開ける」 is a word that uses 「開」.",
+    "source_vocab_id": "321963ed35",
+    "distractor_ids": [
+      "dad2d16220",
+      "95827b08e3",
+      "1635de1a94"
+    ],
+    "id": "jft-kanji-501"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「遊」?",
+    "options": [
+      "遊ぶ",
+      "並ぶ",
+      "選ぶ",
+      "お金"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "kanji": "遊",
+    "openjlpt_id": "遊",
+    "explanation": "「遊ぶ」 is a word that uses 「遊」.",
+    "source_vocab_id": "2d55571300",
+    "distractor_ids": [
+      "1227b20370",
+      "60c9784974",
+      "3e015d0a8b"
+    ],
+    "id": "jft-kanji-502"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「暖」?",
+    "options": [
+      "明るい",
+      "悲しい",
+      "小さい",
+      "暖かい"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "kanji": "暖",
+    "openjlpt_id": "暖",
+    "explanation": "「暖かい」 is a word that uses 「暖」.",
+    "source_vocab_id": "f665c2128a",
+    "distractor_ids": [
+      "91987ae840",
+      "3153705f1f",
+      "d4779ac36c"
+    ],
+    "id": "jft-kanji-503"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「週」?",
+    "options": [
+      "今日",
+      "今週",
+      "今年",
+      "今月"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "kanji": "週",
+    "openjlpt_id": "週",
+    "explanation": "「今週」 is a word that uses 「週」.",
+    "source_vocab_id": "7a27eadef1",
+    "distractor_ids": [
+      "0400a204bd",
+      "0020b9ee4e",
+      "3793173687"
+    ],
+    "id": "jft-kanji-504"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「洗」?",
+    "options": [
+      "笑う",
+      "歌う",
+      "洗う",
+      "会う"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "kanji": "洗",
+    "openjlpt_id": "洗",
+    "explanation": "「洗う」 is a word that uses 「洗」.",
+    "source_vocab_id": "f8fa96946f",
+    "distractor_ids": [
+      "327c67b830",
+      "3464318c23",
+      "ada066edfd"
+    ],
+    "id": "jft-kanji-505"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「医」?",
+    "options": [
+      "医者",
+      "台所",
+      "雑誌",
+      "先生"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "kanji": "医",
+    "openjlpt_id": "医",
+    "explanation": "「医者」 is a word that uses 「医」.",
+    "source_vocab_id": "ca76162587",
+    "distractor_ids": [
+      "1c0b0f77b6",
+      "a371cc6a54",
+      "814bdc2cec"
+    ],
+    "id": "jft-kanji-506"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「痛」?",
+    "options": [
+      "近い",
+      "辛い",
+      "熱い",
+      "痛い"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "kanji": "痛",
+    "openjlpt_id": "痛",
+    "explanation": "「痛い」 is a word that uses 「痛」.",
+    "source_vocab_id": "4dae367794",
+    "distractor_ids": [
+      "a21ba677f2",
+      "d2546ac97b",
+      "a379d413fd"
+    ],
+    "id": "jft-kanji-507"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「歌」?",
+    "options": [
+      "使う",
+      "歌う",
+      "笑う",
+      "払う"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "kanji": "歌",
+    "openjlpt_id": "歌",
+    "explanation": "「歌う」 is a word that uses 「歌」.",
+    "source_vocab_id": "3464318c23",
+    "distractor_ids": [
+      "c88e0ba104",
+      "327c67b830",
+      "a6b7fa4afc"
+    ],
+    "id": "jft-kanji-508"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「晩」?",
+    "options": [
+      "今年",
+      "今日",
+      "今晩",
+      "今月"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "kanji": "晩",
+    "openjlpt_id": "晩",
+    "explanation": "「今晩」 is a word that uses 「晩」.",
+    "source_vocab_id": "eb1c9a5df9",
+    "distractor_ids": [
+      "0020b9ee4e",
+      "0400a204bd",
+      "3793173687"
+    ],
+    "id": "jft-kanji-509"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「教」?",
+    "options": [
+      "教える",
+      "考える",
+      "覚える",
+      "起きる"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "kanji": "教",
+    "openjlpt_id": "教",
+    "explanation": "「教える」 is a word that uses 「教」.",
+    "source_vocab_id": "f2fa049fdd",
+    "distractor_ids": [
+      "cc34f28850",
+      "dad2d16220",
+      "248a353e09"
+    ],
+    "id": "jft-kanji-510"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「泳」?",
+    "options": [
+      "今月",
+      "勉強",
+      "英語",
+      "水泳"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "kanji": "泳",
+    "openjlpt_id": "泳",
+    "explanation": "「水泳」 is a word that uses 「泳」.",
+    "source_vocab_id": "78de196fe8",
+    "distractor_ids": [
+      "3793173687",
+      "65783b95dd",
+      "16adc7bd03"
+    ],
+    "id": "jft-kanji-511"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「社」?",
+    "options": [
+      "会議",
+      "会社",
+      "来年",
+      "玄関"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "kanji": "社",
+    "openjlpt_id": "社",
+    "explanation": "「会社」 is a word that uses 「社」.",
+    "source_vocab_id": "2120ff505c",
+    "distractor_ids": [
+      "83af91b7eb",
+      "c68f2caa2f",
+      "2e1642b248"
+    ],
+    "id": "jft-kanji-512"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「砂」?",
+    "options": [
+      "今晩",
+      "先月",
+      "砂糖",
+      "台所"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "kanji": "砂",
+    "openjlpt_id": "砂",
+    "explanation": "「砂糖」 is a word that uses 「砂」.",
+    "source_vocab_id": "8af5030b7a",
+    "distractor_ids": [
+      "eb1c9a5df9",
+      "0eaa93c144",
+      "1c0b0f77b6"
+    ],
+    "id": "jft-kanji-513"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「部」?",
+    "options": [
+      "全部",
+      "安全",
+      "果物",
+      "今晩"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "kanji": "部",
+    "openjlpt_id": "部",
+    "explanation": "「全部」 is a word that uses 「部」.",
+    "source_vocab_id": "acba6e07ba",
+    "distractor_ids": [
+      "160a8399af",
+      "6b454b895e",
+      "eb1c9a5df9"
+    ],
+    "id": "jft-kanji-514"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「閉」?",
+    "options": [
+      "遅れる",
+      "晴れる",
+      "借りる",
+      "閉める"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "kanji": "閉",
+    "openjlpt_id": "閉",
+    "explanation": "「閉める」 is a word that uses 「閉」.",
+    "source_vocab_id": "95827b08e3",
+    "distractor_ids": [
+      "ae8ce3986c",
+      "3be88666ba",
+      "8cd440a181"
+    ],
+    "id": "jft-kanji-515"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「強」?",
+    "options": [
+      "怖い",
+      "強い",
+      "甘い",
+      "長い"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "kanji": "強",
+    "openjlpt_id": "強",
+    "explanation": "「強い」 is a word that uses 「強」.",
+    "source_vocab_id": "d99745fbb6",
+    "distractor_ids": [
+      "a769e4c0da",
+      "4afffe5811",
+      "fcea29f192"
+    ],
+    "id": "jft-kanji-516"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「冷」?",
+    "options": [
+      "駐車場",
+      "月曜日",
+      "冷蔵庫",
+      "木曜日"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "kanji": "冷",
+    "openjlpt_id": "冷",
+    "explanation": "「冷蔵庫」 is a word that uses 「冷」.",
+    "source_vocab_id": "f7a15687a1",
+    "distractor_ids": [
+      "36f583c207",
+      "04e80a2ba1",
+      "d10bb92f3e"
+    ],
+    "id": "jft-kanji-517"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「帽」?",
+    "options": [
+      "帽子",
+      "お菓子",
+      "手紙",
+      "外国"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "kanji": "帽",
+    "openjlpt_id": "帽",
+    "explanation": "「帽子」 is a word that uses 「帽」.",
+    "source_vocab_id": "cfc75623ae",
+    "distractor_ids": [
+      "669019c625",
+      "218ea67735",
+      "31a803c7f5"
+    ],
+    "id": "jft-kanji-518"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「忘」?",
+    "options": [
+      "教える",
+      "開ける",
+      "決める",
+      "忘れる"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "kanji": "忘",
+    "openjlpt_id": "忘",
+    "explanation": "「忘れる」 is a word that uses 「忘」.",
+    "source_vocab_id": "0ca0de9dea",
+    "distractor_ids": [
+      "f2fa049fdd",
+      "321963ed35",
+      "6a98f898ab"
+    ],
+    "id": "jft-kanji-519"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "word_using_kanji",
+    "prompt": "Which written word contains the kanji 「払」?",
+    "options": [
+      "習う",
+      "払う",
+      "買う",
+      "拾う"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "kanji": "払",
+    "openjlpt_id": "払",
+    "explanation": "「払う」 is a word that uses 「払」.",
+    "source_vocab_id": "a6b7fa4afc",
+    "distractor_ids": [
+      "a95b0a87ad",
+      "bdb125e5c6",
+      "a441432c8a"
+    ],
+    "id": "jft-kanji-520"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
     "type": "reading_in_word",
     "prompt": "How do you read the whole word 「海岸」 (“coast”)?",
     "options": [
@@ -11828,5 +11408,505 @@
       "fea633f00f"
     ],
     "id": "jft-kanji-500"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「会う」 (“to meet”)?",
+    "options": [
+      "あに",
+      "もう",
+      "あう",
+      "あす"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "kanji": "会",
+    "openjlpt_id": "会",
+    "explanation": "「会う」 is read 「あう」 and means “to meet.”",
+    "source_vocab_id": "ada066edfd",
+    "distractor_ids": [
+      "4aab699864",
+      "c5b7ad76fd",
+      "4c3461199c"
+    ],
+    "id": "jft-kanji-521"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「熱い」 (“hot to the touch”)?",
+    "options": [
+      "あつい",
+      "あまい",
+      "つよい",
+      "ひろい"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "kanji": "熱",
+    "openjlpt_id": "熱",
+    "explanation": "「熱い」 is read 「あつい」 and means “hot to the touch.”",
+    "source_vocab_id": "a379d413fd",
+    "distractor_ids": [
+      "4afffe5811",
+      "d99745fbb6",
+      "230d5c7343"
+    ],
+    "id": "jft-kanji-522"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「お酒」 (“alcohol”)?",
+    "options": [
+      "およぐ",
+      "おかし",
+      "おきる",
+      "おさけ"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "kanji": "酒",
+    "openjlpt_id": "酒",
+    "explanation": "「お酒」 is read 「おさけ」 and means “alcohol.”",
+    "source_vocab_id": "f843b00173",
+    "distractor_ids": [
+      "3c5bb8f223",
+      "669019c625",
+      "248a353e09"
+    ],
+    "id": "jft-kanji-523"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「覚える」 (“to remember”)?",
+    "options": [
+      "おしえる",
+      "おぼえる",
+      "おくれる",
+      "うまれる"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "kanji": "覚",
+    "openjlpt_id": "覚",
+    "explanation": "「覚える」 is read 「おぼえる」 and means “to remember.”",
+    "source_vocab_id": "dad2d16220",
+    "distractor_ids": [
+      "f2fa049fdd",
+      "ae8ce3986c",
+      "63bc7722fa"
+    ],
+    "id": "jft-kanji-524"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「重い」 (“heavy”)?",
+    "options": [
+      "おそい",
+      "おおい",
+      "おもい",
+      "とおい"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "kanji": "重",
+    "openjlpt_id": "重",
+    "explanation": "「重い」 is read 「おもい」 and means “heavy.”",
+    "source_vocab_id": "cdfb776826",
+    "distractor_ids": [
+      "a082687f7a",
+      "60813fffd1",
+      "f840779b9e"
+    ],
+    "id": "jft-kanji-525"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「軽い」 (“light”)?",
+    "options": [
+      "かるい",
+      "からい",
+      "ふるい",
+      "かえる"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "kanji": "軽",
+    "openjlpt_id": "軽",
+    "explanation": "「軽い」 is read 「かるい」 and means “light.”",
+    "source_vocab_id": "a8b9eb425d",
+    "distractor_ids": [
+      "d2546ac97b",
+      "aa60dd4a11",
+      "1d22f1d023"
+    ],
+    "id": "jft-kanji-526"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「喫茶店」 (“coffee lounge”)?",
+    "options": [
+      "こうさてん",
+      "きんようび",
+      "としょかん",
+      "きっさてん"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "kanji": "店",
+    "openjlpt_id": "店",
+    "explanation": "「喫茶店」 is read 「きっさてん」 and means “coffee lounge.”",
+    "source_vocab_id": "5620a00afc",
+    "distractor_ids": [
+      "8699b8bec2",
+      "b00c4af0a2",
+      "de5a452667"
+    ],
+    "id": "jft-kanji-527"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「切手」 (“postage stamp”)?",
+    "options": [
+      "きっぷ",
+      "きって",
+      "きっと",
+      "きゅう"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "kanji": "手",
+    "openjlpt_id": "手",
+    "explanation": "「切手」 is read 「きって」 and means “postage stamp.”",
+    "source_vocab_id": "e101e41f54",
+    "distractor_ids": [
+      "4fee5be397",
+      "b284605582",
+      "a02c2a6790"
+    ],
+    "id": "jft-kanji-528"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「牛乳」 (“milk”)?",
+    "options": [
+      "うんてんしゅ",
+      "こんしゅう",
+      "ぎゅうにゅう",
+      "たんじょうび"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "kanji": "牛",
+    "openjlpt_id": "牛",
+    "explanation": "「牛乳」 is read 「ぎゅうにゅう」 and means “milk.”",
+    "source_vocab_id": "797ae8d562",
+    "distractor_ids": [
+      "9f6e25d5e2",
+      "7a27eadef1",
+      "2e610178ae"
+    ],
+    "id": "jft-kanji-529"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「果物」 (“fruit”)?",
+    "options": [
+      "くだもの",
+      "くらべる",
+      "もんだい",
+      "かいだん"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "kanji": "物",
+    "openjlpt_id": "物",
+    "explanation": "「果物」 is read 「くだもの」 and means “fruit.”",
+    "source_vocab_id": "6b454b895e",
+    "distractor_ids": [
+      "5bfe1d2c25",
+      "4f0f6b6ae7",
+      "7cb27c411e"
+    ],
+    "id": "jft-kanji-530"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「困る」 (“to be worried”)?",
+    "options": [
+      "とまる",
+      "おこる",
+      "こわい",
+      "こまる"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "kanji": "困",
+    "openjlpt_id": "困",
+    "explanation": "「困る」 is read 「こまる」 and means “to be worried.”",
+    "source_vocab_id": "61994485cb",
+    "distractor_ids": [
+      "9d1aa046d6",
+      "2e0f32c097",
+      "a769e4c0da"
+    ],
+    "id": "jft-kanji-531"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「寒い」 (“cold”)?",
+    "options": [
+      "ねむい",
+      "さむい",
+      "やさい",
+      "さいふ"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "kanji": "寒",
+    "openjlpt_id": "寒",
+    "explanation": "「寒い」 is read 「さむい」 and means “cold.”",
+    "source_vocab_id": "688bc67044",
+    "distractor_ids": [
+      "ac5fa7fe3b",
+      "936289666e",
+      "a96e3a2b33"
+    ],
+    "id": "jft-kanji-532"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「散歩」 (“to stroll”)?",
+    "options": [
+      "さいご",
+      "さとう",
+      "さんぽ",
+      "さむい"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "kanji": "歩",
+    "openjlpt_id": "歩",
+    "explanation": "「散歩」 is read 「さんぽ」 and means “to stroll.”",
+    "source_vocab_id": "e2695084c9",
+    "distractor_ids": [
+      "c54201ce25",
+      "8af5030b7a",
+      "688bc67044"
+    ],
+    "id": "jft-kanji-533"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「台所」 (“kitchen”)?",
+    "options": [
+      "だいどころ",
+      "れいぞうこ",
+      "つまらない",
+      "あたたかい"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "kanji": "所",
+    "openjlpt_id": "所",
+    "explanation": "「台所」 is read 「だいどころ」 and means “kitchen.”",
+    "source_vocab_id": "1c0b0f77b6",
+    "distractor_ids": [
+      "f7a15687a1",
+      "3a94b5e981",
+      "f665c2128a"
+    ],
+    "id": "jft-kanji-534"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「手紙」 (“letter”)?",
+    "options": [
+      "みなみ",
+      "てんき",
+      "やすみ",
+      "てがみ"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "kanji": "紙",
+    "openjlpt_id": "紙",
+    "explanation": "「手紙」 is read 「てがみ」 and means “letter.”",
+    "source_vocab_id": "218ea67735",
+    "distractor_ids": [
+      "84e465b526",
+      "679e34031e",
+      "d4a1d27d3b"
+    ],
+    "id": "jft-kanji-535"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「寝る」 (“to go to bed”)?",
+    "options": [
+      "でる",
+      "ねる",
+      "うる",
+      "ねつ"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "kanji": "寝",
+    "openjlpt_id": "寝",
+    "explanation": "「寝る」 is read 「ねる」 and means “to go to bed.”",
+    "source_vocab_id": "0c6e923ef9",
+    "distractor_ids": [
+      "5ef4f7dde9",
+      "f7e1da43df",
+      "4fbc32438d"
+    ],
+    "id": "jft-kanji-536"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「病院」 (“hospital”)?",
+    "options": [
+      "としょかん",
+      "こうさてん",
+      "びょういん",
+      "えいがかん"
+    ],
+    "correctIndex": 2,
+    "source": "OpenJLPT",
+    "kanji": "病",
+    "openjlpt_id": "病",
+    "explanation": "「病院」 is read 「びょういん」 and means “hospital.”",
+    "source_vocab_id": "734d275fd9",
+    "distractor_ids": [
+      "de5a452667",
+      "8699b8bec2",
+      "8a88cfbcb8"
+    ],
+    "id": "jft-kanji-537"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「勉強」 (“to study”)?",
+    "options": [
+      "べんきょう",
+      "せんしゅう",
+      "こんしゅう",
+      "らいしゅう"
+    ],
+    "correctIndex": 0,
+    "source": "OpenJLPT",
+    "kanji": "勉",
+    "openjlpt_id": "勉",
+    "explanation": "「勉強」 is read 「べんきょう」 and means “to study.”",
+    "source_vocab_id": "65783b95dd",
+    "distractor_ids": [
+      "b8c4cd80db",
+      "7a27eadef1",
+      "7a4ef637be"
+    ],
+    "id": "jft-kanji-538"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「夕方」 (“evening”)?",
+    "options": [
+      "ゆうめい",
+      "がっこう",
+      "おんがく",
+      "ゆうがた"
+    ],
+    "correctIndex": 3,
+    "source": "OpenJLPT",
+    "kanji": "方",
+    "openjlpt_id": "方",
+    "explanation": "「夕方」 is read 「ゆうがた」 and means “evening.”",
+    "source_vocab_id": "285b008622",
+    "distractor_ids": [
+      "50b217ed0b",
+      "dd8ac16bd2",
+      "cdea017272"
+    ],
+    "id": "jft-kanji-539"
+  },
+  {
+    "exam": "JFT-Basic",
+    "level": "JFT-Basic",
+    "section": "kanji",
+    "type": "reading_in_word",
+    "prompt": "How do you read the whole word 「気持ち」 (“feeling”)?",
+    "options": [
+      "きって",
+      "きもち",
+      "きけん",
+      "きっぷ"
+    ],
+    "correctIndex": 1,
+    "source": "OpenJLPT",
+    "kanji": "気",
+    "openjlpt_id": "気",
+    "explanation": "「気持ち」 is read 「きもち」 and means “feeling.”",
+    "source_vocab_id": "af80712b7b",
+    "distractor_ids": [
+      "e101e41f54",
+      "8bbbe3a9e8",
+      "4fee5be397"
+    ],
+    "id": "jft-kanji-540"
   }
 ]
