@@ -11,6 +11,7 @@ import '../../core/study_repository.dart';
 import '../../core/theme/app_theme.dart';
 import '../../shared/localized_text.dart';
 import '../../shared/widgets.dart';
+import '../../shared/preparation_banner.dart';
 import 'question_renderer.dart';
 import 'option_order.dart';
 import 'audio_policy.dart';
@@ -727,6 +728,7 @@ class _SessionState extends ConsumerState<SessionScreen> {
         if (!didPop && !submitting) leave();
       },
       child: Scaffold(
+        bottomNavigationBar: const PreparationBanner(),
         appBar: AppBar(
           leading: IconButton(
             tooltip: app.t('Save & leave'),
@@ -1082,6 +1084,7 @@ class _ResultsState extends ConsumerState<ResultsScreen> {
           icon: const Icon(Icons.close),
         ),
       ),
+      bottomNavigationBar: const PreparationBanner(),
       body: PageBody(
         children: [
           const SizedBox(height: 14),

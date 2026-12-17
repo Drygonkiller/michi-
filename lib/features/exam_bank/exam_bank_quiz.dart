@@ -11,6 +11,7 @@ import '../../core/models.dart';
 import '../../core/theme/app_theme.dart';
 import '../../shared/localized_text.dart';
 import '../../shared/widgets.dart';
+import '../../shared/preparation_banner.dart';
 import '../jpt/jpt_audio_controller.dart';
 import '../practice/option_order.dart';
 import 'bank_question_text.dart';
@@ -445,9 +446,11 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
             ],
           ),
         ),
-        bottomNavigationBar: !answered
-            ? null
-            : SafeArea(
+        bottomNavigationBar: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            if (answered)
+              SafeArea(
                 top: false,
                 minimum: const EdgeInsets.fromLTRB(24, 8, 24, 12),
                 child: Row(
@@ -488,6 +491,9 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
                   ],
                 ),
               ),
+            const PreparationBanner(),
+          ],
+        ),
       ),
     );
   }
@@ -682,6 +688,7 @@ class _ExamBankResult extends StatelessWidget {
     final theme = Theme.of(context);
     return Scaffold(
       appBar: AppBar(title: const LocalizedText('Results')),
+      bottomNavigationBar: const PreparationBanner(),
       body: SafeArea(
         top: false,
         child: PageBody(

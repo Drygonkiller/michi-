@@ -1,4 +1,30 @@
-# Michi Japanese answer-option fix
+# Michi device test report
+
+## Preparation advertising — December 17, 2026
+
+Source and isolated Preview version: 1.0.9+14. Flutter analysis passed; all 292 automated tests passed. New coverage checks compact sizing, separation from Next, normal control taps, keyboard hiding, consent readiness and native-ad disposal.
+
+The existing Samsung SM-A253C / Android 16 Preview was updated through direct Flutter device testing. The changed placement source files matched the main app source. The Play-installed Michi, version 1.0.3, remained installed through Google Play; its app data was not cleared or modified.
+
+| Device check | Result |
+| --- | --- |
+| Owner's banner unit | Requested exactly ca-app-pub-2899987990324695/9049030985 in registered-device own-test mode; loaded and impression callbacks observed |
+| Visible Test Ad | Passed on Home, N5 section menu, vocabulary quiz, results and listening |
+| Answer and Next separation | Passed. Banner reserved below controls; no overlay. Two answers, Next and Finish produced question 2 and a 2/2 result. |
+| Study-note dialog | Banner removed while dialog was open and restored after Cancel |
+| Listening controls | Playback exposed Pause, pause exposed Resume, Resume was tapped; ad remained separate below study content |
+| Background/resume | Request count stayed at 7 during the background observation; banner reloaded after resume |
+| Checked process logs | No banner failures, unhandled Flutter exceptions or native fatal errors found |
+
+All eight bundled courses share the same section/quiz/result implementation. On-device navigation covered N5; other course placements and legacy practice use the same shared banner component but were not individually traversed during this advertising check. Existing Home retains its adaptive banner; preparation screens use compact 320 × 50 banners. No interstitial or rewarded advertising was added.
+
+Read-only AdMob inspection showed Requires review, with historical delivery recorded in the dashboard. UMP reported publisher misconfiguration (FormError 3: no privacy forms configured) but itself returned canRequestAds permission for this phone. This verifies own-unit test delivery and layout, not approval or future live delivery of the updated app. No ad was clicked and no publisher settings, consent overrides or billing plans were changed.
+
+Private evidence is retained in the sibling michi-ads-2026-12-17 folder: home-own-unit.png, n5-sections-own-unit.png, n5-quiz-own-unit-before.png, n5-quiz-own-unit-answered.png, quiz-note-ad-hidden.png, quiz-result-own-unit.png, listening-own-unit.png, listening-paused-own-unit.png and listening-resumed-own-unit.png. Raw logs and test-device configuration are excluded from Git.
+
+No release APK or app bundle was built or exported. Temporary debug installers used internally by Flutter run were removed after testing.
+
+## Japanese answer-option fix
 
 Verified December 17, 2026 (Asia/Tokyo). Version 1.0.8+13 → 1.0.9+14.
 

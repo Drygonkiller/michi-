@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../core/app_controller.dart';
 import '../core/ads/ads_controller.dart';
 import 'home_banner_ad.dart';
+import 'preparation_banner.dart';
 
 class AppShell extends ConsumerWidget {
   const AppShell({super.key, required this.child, required this.location});
@@ -14,8 +15,8 @@ class AppShell extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final app = ref.watch(appProvider);
     final ads = ref.watch(adsProvider);
-    final homeVisible =
-        location == '/home' &&
+    final bannerVisible =
+        const ['/home', '/learn', '/practice'].contains(location) &&
         app.onlineReady &&
         (!app.useBundledQuestions || app.networkAvailable) &&
         (ModalRoute.of(context)?.isCurrent ?? true);
@@ -93,8 +94,11 @@ class AppShell extends ConsumerWidget {
                       Expanded(child: child),
                       HomeBannerAd(
                         ads: ads,
-                        visible: homeVisible,
+                        visible: bannerVisible,
                         label: app.t('Advertisement'),
+                        factory: location == '/home'
+                            ? const GoogleHomeBannerFactory()
+                            : const CompactBannerFactory(),
                       ),
                     ],
                   ),

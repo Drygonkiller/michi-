@@ -6,6 +6,7 @@ import '../../core/l10n.dart';
 import '../../core/theme/app_theme.dart';
 import '../../shared/localized_text.dart';
 import '../../shared/widgets.dart';
+import '../../shared/preparation_banner.dart';
 import 'exam_bank_quiz.dart';
 
 class ExamBankSectionsScreen extends ConsumerStatefulWidget {
@@ -88,6 +89,7 @@ class _ExamBankSectionsScreenState
     final scheme = theme.colorScheme;
     final strings = AppStrings(Localizations.localeOf(context).languageCode);
     return Scaffold(
+      bottomNavigationBar: const PreparationBanner(),
       appBar: AppBar(title: Text(widget.course.title)),
       body: SafeArea(
         top: false,

@@ -1,15 +1,31 @@
 # AdMob banner setup
 
-Updated **2026-11-03, Asia/Tokyo**. The Android anchored adaptive Home banner was introduced in **`1.0.0+5`**, using `google_mobile_ads` **9.1.0**. The user confirmed the ad format is Banner. Version **`1.0.3+8`** passed its full Flutter suite (**178/178**), analysis, signed AAB validation and native supplied-unit test-ad checks on Samsung.
+Updated **2026-12-17, Asia/Tokyo**. Source version **`1.0.9+14`** adds compact preparation banners. The Android anchored adaptive Home banner was introduced in **`1.0.0+5`**, using `google_mobile_ads` **9.1.0**. The user confirmed the ad format is Banner. The version 8 and version 5 evidence below is historical.
 
 | Android setting | Value |
 | --- | --- |
 | AdMob app ID | `ca-app-pub-2899987990324695~1247684749` |
 | Banner ad unit | `ca-app-pub-2899987990324695/9049030985` |
 | Google sample adaptive banner | `ca-app-pub-3940256099942544/9214589741` |
-| Placement | Bottom of Home, separated from study controls |
+| Placement | Home; compact banners on Learn/Practice menus, course sections, quizzes and results |
 
 The app ID belongs in Android's application metadata; the slash-separated unit ID belongs in the banner request. They are public client identifiers, not passwords. The integration follows Google's [Flutter setup](https://developers.google.com/admob/flutter/quick-start) and [banner guidance](https://developers.google.com/admob/flutter/banner).
+
+## Preparation placement
+
+All eight bundled courses (JLPT N5–N1, JFT-Basic, JPT and SSW) share the same section, quiz and results banner placement. Preparation screens use a compact 320 × 50 banner in reserved layout space. On quizzes it sits below the answer/Next/Finish controls with at least 16 logical pixels of padding before the advertising label. Answers and audio controls remain in the scrollable study area. Legacy quick practice and mock-test sessions also use the compact placement. Home retains its adaptive banner. Profile has no banner.
+
+The shared banner waits for advertising permission and online readiness. It hides for the keyboard, inactive routes and background apps, disposes native ads when hidden and throttles transient retries. No interstitial or rewarded ads are introduced. Failed or unavailable ads do not block answering, audio or navigation.
+
+## December 17 verification
+
+Direct `flutter run` testing passed on the existing isolated Michi Preview, version 1.0.9+14, on Samsung SM-A253C / Android 16. The preview Dart files for these placements matched the production source. The SDK initialized in **own test** mode and logged requests, loaded callbacks and impression callbacks for exactly `ca-app-pub-2899987990324695/9049030985`. A visible **Test Ad** was checked on Home, N5 sections, vocabulary before/after answering, results and listening. No advertisement was clicked.
+
+Two vocabulary answers and Next/Finish produced the expected second question and 2/2 result. A study-note dialog removed the banner. Listening exposed Pause and Resume while the ad stayed below the study area. Backgrounding produced no new banner request during the observed interval, and the banner returned after resuming. Checked app-process logs contained no banner failure, unhandled Flutter exception or native fatal error. Keyboard hiding, consent readiness, compact sizing and button separation passed automated widget checks. Flutter analysis found no issues and all **292 tests passed**.
+
+Read-only AdMob inspection on December 17 showed this app still **Requires review**, while its dashboard recorded impressions in the last-seven-day reporting period. That dashboard history is separate from this registered-test-device run; test impressions do not establish production delivery for the updated code. UMP reported **FormError 3**, with no publisher privacy forms configured for the app ID; UMP itself returned permission to request ads on the tested phone. No consent override, publisher-account change or billing change was made. Public delivery remains subject to AdMob readiness and the publisher's privacy-message configuration.
+
+The Play-installed Michi and its data were preserved. No release APK or app bundle was built or exported. Device-specific defines, identifiers, screenshots and raw logs remain private outside the repository. See [device test report](../DEVICE-TEST-REPORT.md).
 
 ## Version 8 verification
 
@@ -31,14 +47,13 @@ Banner requests use `nonPersonalizedAds: true` and a maximum ad-content rating o
 
 Default debug builds request the Google sample unit. Sample ads verify integration and rendering, but do not verify the supplied banner unit or the publisher's account.
 
-To test the supplied unit on a physical device, first obtain its Google Mobile Ads test-device hash from the SDK log, then build with both values:
+To test the supplied unit on a physical device, first obtain its Google Mobile Ads test-device hash from the SDK log. Keep the test flags in a private local defines file outside the repository. Use the isolated Preview checkout with direct device testing:
 
 ```powershell
-flutter build apk --debug --target-platform android-arm64 `
-  --dart-define=FIREBASE_APP_CHECK_DEBUG=true `
-  --dart-define=MICHI_ADMOB_USE_OWN_UNIT=true `
-  --dart-define=MICHI_ADMOB_TEST_DEVICE_IDS=YOUR_32_HEX_TEST_DEVICE_HASH
+flutter run --debug --dart-define-from-file=PATH_TO_PRIVATE_AD_DEFINES
 ```
+
+The file must set `MICHI_ADMOB_USE_OWN_UNIT` to `true` and `MICHI_ADMOB_TEST_DEVICE_IDS` to the registered device hash. Direct testing updates only the separately installed Preview app, preserving the Play-installed Michi and its data. Do not build or export release APKs or app bundles without the user's request.
 
 Multiple test-device hashes can be comma-separated. Every hash must contain exactly 32 hexadecimal characters. Missing or invalid test-device configuration falls back to the Google sample unit. This value is an ad-SDK test-device hash, not an Android serial number or Firebase App Check token. Keep actual device hashes out of shared documentation.
 
