@@ -1,0 +1,99 @@
+{
+  "package": "app.michiprep.michi",
+  "versionName": "1.0.10",
+  "versionCode": 15,
+  "bytes": 123707477,
+  "sha256": "2709D9227475E92DA2357CA159C297D42EF046BC0FB433572C8B0E0CA1C11044",
+  "zipIntegrityPassed": true,
+  "privateSigningFilesAbsent": true,
+  "all64BitLoadSegments16KiBAligned": true,
+  "nativeLibraries": [
+    {
+      "file": "base/lib/arm64-v8a/libapp.so",
+      "loadSegmentAlignments": [
+        65536,
+        65536,
+        65536
+      ]
+    },
+    {
+      "file": "base/lib/arm64-v8a/libdartjni.so",
+      "loadSegmentAlignments": [
+        16384,
+        16384,
+        16384
+      ]
+    },
+    {
+      "file": "base/lib/arm64-v8a/libdatastore_shared_counter.so",
+      "loadSegmentAlignments": [
+        16384,
+        16384,
+        16384
+      ]
+    },
+    {
+      "file": "base/lib/arm64-v8a/libflutter.so",
+      "loadSegmentAlignments": [
+        65536,
+        65536,
+        65536
+      ]
+    },
+    {
+      "file": "base/lib/arm64-v8a/libsqlite3.so",
+      "loadSegmentAlignments": [
+        16384,
+        16384,
+        16384
+      ]
+    },
+    {
+      "file": "base/lib/x86_64/libapp.so",
+      "loadSegmentAlignments": [
+        65536,
+        65536,
+        65536
+      ]
+    },
+    {
+      "file": "base/lib/x86_64/libdartjni.so",
+      "loadSegmentAlignments": [
+        16384,
+        16384,
+        16384
+      ]
+    },
+    {
+      "file": "base/lib/x86_64/libdatastore_shared_counter.so",
+      "loadSegmentAlignments": [
+        16384,
+        16384
+      ]
+    },
+    {
+      "file": "base/lib/x86_64/libflutter.so",
+      "loadSegmentAlignments": [
+        65536,
+        65536,
+        65536
+      ]
+    },
+    {
+      "file": "base/lib/x86_64/libsqlite3.so",
+      "loadSegmentAlignments": [
+        16384,
+        16384,
+        16384
+      ]
+    }
+  ],
+  "bundletoolValidationPassed": true,
+  "signatureVerified": true,
+  "uploadCertificateSha256": "2177D8762466FFBB3D8940718F6477AFED771D4148FA7D8B2A96ABE70A4C9FA6",
+  "startupGuardPassed": true,
+  "automatedTestsPassed": 292,
+  "analysis": "No issues",
+  "releaseDeviceTested": false,
+  "file": "C:\\Users\\Skyf3\\Documents\\Codex\\2026-10-06\\ma\\outputs\\Michi-Android-Release-1.0.10-15.aab"
+}
