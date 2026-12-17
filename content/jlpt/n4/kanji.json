@@ -2,2884 +2,2884 @@
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「会」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"meeting\".",
     "options": [
-      "rouse",
-      "flavor",
-      "meeting",
-      "oneself"
+      "家",
+      "代",
+      "会",
+      "近"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "会",
     "explanation": "「会」 can mean “meeting.”",
-    "distractor_ids": [
-      "自",
-      "味",
-      "起"
-    ],
-    "id": "jlpt-n4-kanji-001"
+    "id": "jlpt-n4-kanji-001",
+    "distractor_words": [
+      "家",
+      "代",
+      "近"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「同」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"same\".",
     "options": [
-      "oneself",
-      "polish",
-      "bright",
-      "same"
+      "黒",
+      "用",
+      "動",
+      "同"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "同",
     "explanation": "「同」 can mean “same.”",
-    "distractor_ids": [
-      "研",
-      "明",
-      "自"
-    ],
-    "id": "jlpt-n4-kanji-002"
+    "id": "jlpt-n4-kanji-002",
+    "distractor_words": [
+      "黒",
+      "用",
+      "動"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「事」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"matter\".",
     "options": [
-      "matter",
-      "winter",
-      "teach",
-      "house"
+      "事",
+      "族",
+      "始",
+      "研"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "事",
     "explanation": "「事」 can mean “matter.”",
-    "distractor_ids": [
-      "冬",
-      "家",
-      "教"
-    ],
-    "id": "jlpt-n4-kanji-003"
+    "id": "jlpt-n4-kanji-003",
+    "distractor_words": [
+      "族",
+      "始",
+      "研"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「自」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"oneself\".",
     "options": [
-      "ocean",
-      "lend",
-      "sentence",
-      "oneself"
+      "親",
+      "重",
+      "堂",
+      "自"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "自",
     "explanation": "「自」 can mean “oneself.”",
-    "distractor_ids": [
-      "洋",
-      "貸",
-      "文"
-    ],
-    "id": "jlpt-n4-kanji-004"
+    "id": "jlpt-n4-kanji-004",
+    "distractor_words": [
+      "親",
+      "重",
+      "堂"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「発」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"departure\".",
     "options": [
-      "departure",
-      "sea",
-      "wait",
-      "dog"
+      "発",
+      "送",
+      "洋",
+      "花"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "発",
     "explanation": "「発」 can mean “departure.”",
-    "distractor_ids": [
-      "待",
-      "海",
-      "犬"
-    ],
-    "id": "jlpt-n4-kanji-006"
+    "id": "jlpt-n4-kanji-006",
+    "distractor_words": [
+      "送",
+      "洋",
+      "花"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「者」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"someone\".",
     "options": [
-      "walk",
-      "clothing",
-      "someone",
-      "paper"
+      "品",
+      "知",
+      "者",
+      "着"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "者",
     "explanation": "「者」 can mean “someone.”",
-    "distractor_ids": [
-      "紙",
-      "服",
-      "歩"
-    ],
-    "id": "jlpt-n4-kanji-007"
+    "id": "jlpt-n4-kanji-007",
+    "distractor_words": [
+      "品",
+      "知",
+      "着"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「地」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"ground\".",
     "options": [
-      "store",
-      "strong",
-      "dwell",
-      "ground"
+      "発",
+      "曜",
+      "台",
+      "地"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "地",
     "explanation": "「地」 can mean “ground.”",
-    "distractor_ids": [
-      "店",
-      "強",
-      "住"
-    ],
-    "id": "jlpt-n4-kanji-008"
+    "id": "jlpt-n4-kanji-008",
+    "distractor_words": [
+      "発",
+      "曜",
+      "台"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「業」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"business\".",
     "options": [
-      "many",
-      "trip",
-      "business",
-      "craft"
+      "図",
+      "口",
+      "業",
+      "鳥"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "業",
     "explanation": "「業」 can mean “business.”",
-    "distractor_ids": [
-      "多",
-      "工",
-      "旅"
-    ],
-    "id": "jlpt-n4-kanji-009"
+    "id": "jlpt-n4-kanji-009",
+    "distractor_words": [
+      "図",
+      "口",
+      "鳥"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「方」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"direction\".",
     "options": [
-      "bright",
-      "springtime",
-      "direction",
-      "substance"
+      "牛",
+      "急",
+      "方",
+      "知"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "方",
     "explanation": "「方」 can mean “direction.”",
-    "distractor_ids": [
-      "質",
-      "明",
-      "春"
-    ],
-    "id": "jlpt-n4-kanji-010"
+    "id": "jlpt-n4-kanji-010",
+    "distractor_words": [
+      "牛",
+      "急",
+      "知"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「新」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"new\".",
     "options": [
-      "solution",
-      "know",
-      "room",
-      "new"
+      "心",
+      "同",
+      "広",
+      "新"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "新",
     "explanation": "「新」 can mean “new.”",
-    "distractor_ids": [
-      "答",
-      "室",
-      "知"
-    ],
-    "id": "jlpt-n4-kanji-011"
+    "id": "jlpt-n4-kanji-011",
+    "distractor_words": [
+      "心",
+      "同",
+      "広"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「場」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"location\".",
     "options": [
-      "public chamber",
-      "stand up",
-      "location",
-      "death"
+      "別",
+      "心",
+      "場",
+      "以"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "場",
     "explanation": "「場」 can mean “location.”",
-    "distractor_ids": [
-      "死",
-      "堂",
-      "立"
-    ],
-    "id": "jlpt-n4-kanji-012"
+    "id": "jlpt-n4-kanji-012",
+    "distractor_words": [
+      "別",
+      "心",
+      "以"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「開」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"open\".",
     "options": [
-      "summer",
-      "heart",
-      "open",
-      "body"
+      "不",
+      "目",
+      "開",
+      "野"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "開",
     "explanation": "「開」 can mean “open.”",
-    "distractor_ids": [
-      "心",
-      "夏",
-      "体"
-    ],
-    "id": "jlpt-n4-kanji-015"
+    "id": "jlpt-n4-kanji-015",
+    "distractor_words": [
+      "不",
+      "目",
+      "野"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「手」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hand\".",
     "options": [
-      "hand",
-      "move",
-      "tribe",
-      "traffic"
+      "手",
+      "物",
+      "工",
+      "海"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "手",
     "explanation": "「手」 can mean “hand.”",
-    "distractor_ids": [
-      "通",
-      "族",
-      "動"
-    ],
-    "id": "jlpt-n4-kanji-016"
+    "id": "jlpt-n4-kanji-016",
+    "distractor_words": [
+      "物",
+      "工",
+      "海"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「力」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"power\".",
     "options": [
-      "tea",
-      "power",
-      "know",
-      "business"
+      "度",
+      "力",
+      "注",
+      "鳥"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "力",
     "explanation": "「力」 can mean “power.”",
-    "distractor_ids": [
-      "茶",
-      "知",
-      "業"
-    ],
-    "id": "jlpt-n4-kanji-017"
+    "id": "jlpt-n4-kanji-017",
+    "distractor_words": [
+      "度",
+      "注",
+      "鳥"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「明」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"bright\".",
     "options": [
-      "pedestal",
-      "employee",
-      "bright",
-      "special"
+      "漢",
+      "員",
+      "明",
+      "事"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "明",
     "explanation": "「明」 can mean “bright.”",
-    "distractor_ids": [
+    "id": "jlpt-n4-kanji-020",
+    "distractor_words": [
+      "漢",
       "員",
-      "特",
-      "台"
-    ],
-    "id": "jlpt-n4-kanji-020"
+      "事"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「動」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"move\".",
     "options": [
-      "winter",
-      "new",
-      "move",
-      "Inst."
+      "以",
+      "口",
+      "動",
+      "送"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "動",
     "explanation": "「動」 can mean “move.”",
-    "distractor_ids": [
-      "冬",
-      "院",
-      "新"
-    ],
-    "id": "jlpt-n4-kanji-021"
+    "id": "jlpt-n4-kanji-021",
+    "distractor_words": [
+      "以",
+      "口",
+      "送"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「京」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"capital\".",
     "options": [
-      "end",
-      "idea",
-      "autumn",
-      "capital"
+      "習",
+      "正",
+      "飲",
+      "京"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "京",
     "explanation": "「京」 can mean “capital.”",
-    "distractor_ids": [
-      "終",
-      "意",
-      "秋"
-    ],
-    "id": "jlpt-n4-kanji-022"
+    "id": "jlpt-n4-kanji-022",
+    "distractor_words": [
+      "習",
+      "正",
+      "飲"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「目」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"eye\".",
     "options": [
-      "brush-stroke",
-      "sound",
-      "ill",
-      "eye"
+      "着",
+      "度",
+      "元",
+      "目"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "目",
     "explanation": "「目」 can mean “eye.”",
-    "distractor_ids": [
-      "画",
-      "音",
-      "病"
-    ],
-    "id": "jlpt-n4-kanji-023"
+    "id": "jlpt-n4-kanji-023",
+    "distractor_words": [
+      "着",
+      "度",
+      "元"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「通」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"traffic\".",
     "options": [
-      "world",
-      "special",
-      "traffic",
-      "public chamber"
+      "安",
+      "物",
+      "通",
+      "私"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "通",
     "explanation": "「通」 can mean “traffic.”",
-    "distractor_ids": [
-      "界",
-      "堂",
-      "特"
-    ],
-    "id": "jlpt-n4-kanji-024"
+    "id": "jlpt-n4-kanji-024",
+    "distractor_words": [
+      "安",
+      "物",
+      "私"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「言」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"say\".",
     "options": [
-      "hurry",
-      "relax",
-      "say",
-      "plot"
+      "事",
+      "弟",
+      "言",
+      "店"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "言",
     "explanation": "「言」 can mean “say.”",
-    "distractor_ids": [
-      "急",
-      "安",
-      "計"
-    ],
-    "id": "jlpt-n4-kanji-025"
+    "id": "jlpt-n4-kanji-025",
+    "distractor_words": [
+      "事",
+      "弟",
+      "店"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「理」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"logic\".",
     "options": [
-      "question",
-      "ill",
-      "logic",
-      "stand up"
+      "送",
+      "知",
+      "理",
+      "空"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "理",
     "explanation": "「理」 can mean “logic.”",
-    "distractor_ids": [
-      "病",
-      "問",
-      "立"
-    ],
-    "id": "jlpt-n4-kanji-026"
+    "id": "jlpt-n4-kanji-026",
+    "distractor_words": [
+      "送",
+      "知",
+      "空"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「田」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rice field\".",
     "options": [
-      "rice field",
-      "hand",
-      "drink",
-      "near"
+      "田",
+      "春",
+      "弟",
+      "始"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "田",
     "explanation": "「田」 can mean “rice field.”",
-    "distractor_ids": [
-      "飲",
-      "近",
-      "手"
-    ],
-    "id": "jlpt-n4-kanji-028"
+    "id": "jlpt-n4-kanji-028",
+    "distractor_words": [
+      "春",
+      "弟",
+      "始"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「主」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"lord\".",
     "options": [
-      "silver",
-      "possess",
-      "lord",
-      "meat"
+      "青",
+      "少",
+      "主",
+      "田"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "主",
     "explanation": "「主」 can mean “lord.”",
-    "distractor_ids": [
-      "有",
-      "肉",
-      "銀"
-    ],
-    "id": "jlpt-n4-kanji-029"
+    "id": "jlpt-n4-kanji-029",
+    "distractor_words": [
+      "青",
+      "少",
+      "田"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「題」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"topic\".",
     "options": [
-      "negative",
-      "topic",
-      "craft",
-      "night"
+      "多",
+      "題",
+      "魚",
+      "止"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "題",
     "explanation": "「題」 can mean “topic.”",
-    "distractor_ids": [
-      "夜",
-      "不",
-      "工"
-    ],
-    "id": "jlpt-n4-kanji-030"
+    "id": "jlpt-n4-kanji-030",
+    "distractor_words": [
+      "多",
+      "魚",
+      "止"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「意」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"idea\".",
     "options": [
-      "borrow",
-      "fee",
-      "consider",
-      "idea"
+      "事",
+      "図",
+      "台",
+      "意"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "意",
     "explanation": "「意」 can mean “idea.”",
-    "distractor_ids": [
-      "料",
-      "考",
-      "借"
-    ],
-    "id": "jlpt-n4-kanji-031"
+    "id": "jlpt-n4-kanji-031",
+    "distractor_words": [
+      "事",
+      "図",
+      "台"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「不」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"negative\".",
     "options": [
-      "capital",
-      "negative",
-      "rice field",
-      "plot"
+      "社",
+      "不",
+      "仕",
+      "洋"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "不",
     "explanation": "「不」 can mean “negative.”",
-    "distractor_ids": [
-      "田",
-      "京",
-      "計"
-    ],
-    "id": "jlpt-n4-kanji-032"
+    "id": "jlpt-n4-kanji-032",
+    "distractor_words": [
+      "社",
+      "仕",
+      "洋"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「作」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"make\".",
     "options": [
-      "rice field",
-      "springtime",
-      "attend",
-      "make"
+      "止",
+      "員",
+      "借",
+      "作"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "作",
     "explanation": "「作」 can mean “make.”",
-    "distractor_ids": [
-      "仕",
-      "田",
-      "春"
-    ],
-    "id": "jlpt-n4-kanji-033"
+    "id": "jlpt-n4-kanji-033",
+    "distractor_words": [
+      "止",
+      "員",
+      "借"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「強」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"strong\".",
     "options": [
-      "stop",
-      "generation",
-      "strong",
-      "revolve"
+      "転",
+      "昼",
+      "強",
+      "通"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "強",
     "explanation": "「強」 can mean “strong.”",
-    "distractor_ids": [
-      "止",
+    "id": "jlpt-n4-kanji-036",
+    "distractor_words": [
       "転",
-      "世"
-    ],
-    "id": "jlpt-n4-kanji-036"
+      "昼",
+      "通"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「公」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"public\".",
     "options": [
-      "rice field",
-      "public",
-      "wide",
-      "carry"
+      "言",
+      "公",
+      "銀",
+      "急"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "公",
     "explanation": "「公」 can mean “public.”",
-    "distractor_ids": [
-      "運",
-      "田",
-      "広"
-    ],
-    "id": "jlpt-n4-kanji-037"
+    "id": "jlpt-n4-kanji-037",
+    "distractor_words": [
+      "言",
+      "銀",
+      "急"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「持」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hold\".",
     "options": [
-      "cow",
-      "empty",
-      "hold",
-      "autumn"
+      "場",
+      "少",
+      "持",
+      "注"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "持",
     "explanation": "「持」 can mean “hold.”",
-    "distractor_ids": [
-      "秋",
-      "牛",
-      "空"
-    ],
-    "id": "jlpt-n4-kanji-038"
+    "id": "jlpt-n4-kanji-038",
+    "distractor_words": [
+      "場",
+      "少",
+      "注"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「野」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"plains\".",
     "options": [
-      "plains",
-      "younger brother",
-      "fee",
-      "paper"
+      "野",
+      "服",
+      "夜",
+      "字"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "野",
     "explanation": "「野」 can mean “plains.”",
-    "distractor_ids": [
-      "弟",
-      "料",
-      "紙"
-    ],
-    "id": "jlpt-n4-kanji-039"
+    "id": "jlpt-n4-kanji-039",
+    "distractor_words": [
+      "服",
+      "夜",
+      "字"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「思」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"think\".",
     "options": [
-      "private",
-      "think",
-      "doctor",
-      "carry"
+      "送",
+      "思",
+      "主",
+      "重"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "思",
     "explanation": "「思」 can mean “think.”",
-    "distractor_ids": [
-      "運",
-      "医",
-      "私"
-    ],
-    "id": "jlpt-n4-kanji-041"
+    "id": "jlpt-n4-kanji-041",
+    "distractor_words": [
+      "送",
+      "主",
+      "重"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「家」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"house\".",
     "options": [
-      "idea",
-      "house",
-      "pedestal",
-      "bad"
+      "習",
+      "家",
+      "特",
+      "弟"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "家",
     "explanation": "「家」 can mean “house.”",
-    "distractor_ids": [
-      "悪",
-      "意",
-      "台"
-    ],
-    "id": "jlpt-n4-kanji-042"
+    "id": "jlpt-n4-kanji-042",
+    "distractor_words": [
+      "習",
+      "特",
+      "弟"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「世」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"generation\".",
     "options": [
-      "generation",
-      "topic",
-      "traffic",
-      "England"
+      "世",
+      "洋",
+      "歌",
+      "明"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "世",
     "explanation": "「世」 can mean “generation.”",
-    "distractor_ids": [
-      "題",
-      "英",
-      "通"
-    ],
-    "id": "jlpt-n4-kanji-043"
+    "id": "jlpt-n4-kanji-043",
+    "distractor_words": [
+      "洋",
+      "歌",
+      "明"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「多」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"many\".",
     "options": [
-      "negative",
-      "many",
-      "traffic",
-      "dog"
+      "曜",
+      "多",
+      "明",
+      "歩"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "多",
     "explanation": "「多」 can mean “many.”",
-    "distractor_ids": [
-      "通",
-      "不",
-      "犬"
-    ],
-    "id": "jlpt-n4-kanji-044"
+    "id": "jlpt-n4-kanji-044",
+    "distractor_words": [
+      "曜",
+      "明",
+      "歩"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「正」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"correct\".",
     "options": [
-      "company",
-      "strong",
-      "correct",
-      "house"
+      "買",
+      "夜",
+      "正",
+      "者"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "正",
     "explanation": "「正」 can mean “correct.”",
-    "distractor_ids": [
-      "家",
-      "強",
-      "社"
-    ],
-    "id": "jlpt-n4-kanji-045"
+    "id": "jlpt-n4-kanji-045",
+    "distractor_words": [
+      "買",
+      "夜",
+      "者"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「安」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"relax\".",
     "options": [
-      "by means of",
-      "bird",
-      "relax",
-      "week"
+      "家",
+      "不",
+      "安",
+      "空"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "安",
     "explanation": "「安」 can mean “relax.”",
-    "distractor_ids": [
-      "以",
-      "鳥",
-      "週"
-    ],
-    "id": "jlpt-n4-kanji-046"
+    "id": "jlpt-n4-kanji-046",
+    "distractor_words": [
+      "家",
+      "不",
+      "空"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「院」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"Inst.\".",
     "options": [
-      "dog",
-      "Inst.",
-      "carry",
-      "younger sister"
+      "夕",
+      "院",
+      "止",
+      "界"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "院",
     "explanation": "「院」 can mean “Inst..”",
-    "distractor_ids": [
-      "犬",
-      "運",
-      "妹"
-    ],
-    "id": "jlpt-n4-kanji-047"
+    "id": "jlpt-n4-kanji-047",
+    "distractor_words": [
+      "夕",
+      "止",
+      "界"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「心」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"heart\".",
     "options": [
-      "heart",
-      "song",
-      "employee",
-      "rouse"
+      "心",
+      "不",
+      "理",
+      "同"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "心",
     "explanation": "「心」 can mean “heart.”",
-    "distractor_ids": [
-      "歌",
-      "起",
-      "員"
-    ],
-    "id": "jlpt-n4-kanji-048"
+    "id": "jlpt-n4-kanji-048",
+    "distractor_words": [
+      "不",
+      "理",
+      "同"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「界」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"world\".",
     "options": [
-      "verification",
-      "clothing",
-      "weekday",
-      "world"
+      "茶",
+      "代",
+      "近",
+      "界"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "界",
     "explanation": "「界」 can mean “world.”",
-    "distractor_ids": [
-      "曜",
-      "服",
-      "験"
-    ],
-    "id": "jlpt-n4-kanji-049"
+    "id": "jlpt-n4-kanji-049",
+    "distractor_words": [
+      "茶",
+      "代",
+      "近"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「教」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"teach\".",
     "options": [
-      "teach",
-      "special",
-      "fish",
-      "build"
+      "教",
+      "有",
+      "発",
+      "着"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "教",
     "explanation": "「教」 can mean “teach.”",
-    "distractor_ids": [
-      "特",
-      "魚",
-      "建"
-    ],
-    "id": "jlpt-n4-kanji-050"
+    "id": "jlpt-n4-kanji-050",
+    "distractor_words": [
+      "有",
+      "発",
+      "着"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「近」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"near\".",
     "options": [
-      "topic",
-      "near",
-      "meat",
-      "winter"
+      "痩",
+      "近",
+      "早",
+      "重"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "近",
     "explanation": "「近」 can mean “near.”",
-    "distractor_ids": [
-      "肉",
-      "冬",
-      "題"
-    ],
-    "id": "jlpt-n4-kanji-054"
+    "id": "jlpt-n4-kanji-054",
+    "distractor_words": [
+      "痩",
+      "早",
+      "重"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「考」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"consider\".",
     "options": [
-      "generation",
-      "consider",
-      "map",
-      "run"
+      "医",
+      "考",
+      "用",
+      "者"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "考",
     "explanation": "「考」 can mean “consider.”",
-    "distractor_ids": [
-      "走",
-      "世",
-      "図"
-    ],
-    "id": "jlpt-n4-kanji-055"
+    "id": "jlpt-n4-kanji-055",
+    "distractor_words": [
+      "医",
+      "用",
+      "者"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「海」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sea\".",
     "options": [
-      "uncanny",
-      "revolve",
-      "sea",
-      "town"
+      "勉",
+      "店",
+      "海",
+      "研"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "海",
     "explanation": "「海」 can mean “sea.”",
-    "distractor_ids": [
-      "町",
-      "転",
-      "凄"
-    ],
-    "id": "jlpt-n4-kanji-057"
+    "id": "jlpt-n4-kanji-057",
+    "distractor_words": [
+      "勉",
+      "店",
+      "研"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「売」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sell\".",
     "options": [
-      "someone",
-      "business",
-      "sell",
-      "room"
+      "同",
+      "台",
+      "売",
+      "音"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "売",
     "explanation": "「売」 can mean “sell.”",
-    "distractor_ids": [
-      "者",
-      "業",
-      "室"
-    ],
-    "id": "jlpt-n4-kanji-058"
+    "id": "jlpt-n4-kanji-058",
+    "distractor_words": [
+      "同",
+      "台",
+      "音"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「知」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"know\".",
     "options": [
-      "blue",
-      "lend",
-      "know",
-      "correct"
+      "世",
+      "少",
+      "知",
+      "者"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "知",
     "explanation": "「知」 can mean “know.”",
-    "distractor_ids": [
-      "青",
-      "正",
-      "貸"
-    ],
-    "id": "jlpt-n4-kanji-059"
+    "id": "jlpt-n4-kanji-059",
+    "distractor_words": [
+      "世",
+      "少",
+      "者"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「道」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"road-way\".",
     "options": [
-      "eye",
-      "commence",
-      "question",
-      "road-way"
+      "早",
+      "重",
+      "有",
+      "道"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "道",
     "explanation": "「道」 can mean “road-way.”",
-    "distractor_ids": [
-      "目",
-      "問",
-      "始"
-    ],
-    "id": "jlpt-n4-kanji-060"
+    "id": "jlpt-n4-kanji-060",
+    "distractor_words": [
+      "早",
+      "重",
+      "有"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「集」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"gather\".",
     "options": [
-      "wide",
-      "leg",
-      "pedestal",
-      "gather"
+      "不",
+      "昼",
+      "者",
+      "集"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "集",
     "explanation": "「集」 can mean “gather.”",
-    "distractor_ids": [
-      "台",
-      "広",
-      "足"
-    ],
-    "id": "jlpt-n4-kanji-061"
+    "id": "jlpt-n4-kanji-061",
+    "distractor_words": [
+      "不",
+      "昼",
+      "者"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「使」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"use\".",
     "options": [
-      "hurry",
-      "younger sister",
-      "bad",
-      "use"
+      "空",
+      "不",
+      "歌",
+      "使"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "使",
     "explanation": "「使」 can mean “use.”",
-    "distractor_ids": [
-      "悪",
-      "急",
-      "妹"
-    ],
-    "id": "jlpt-n4-kanji-064"
+    "id": "jlpt-n4-kanji-064",
+    "distractor_words": [
+      "空",
+      "不",
+      "歌"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「品」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"goods\".",
     "options": [
-      "goods",
-      "end",
-      "same",
-      "tribe"
+      "品",
+      "写",
+      "多",
+      "画"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "品",
     "explanation": "「品」 can mean “goods.”",
-    "distractor_ids": [
-      "終",
-      "同",
-      "族"
-    ],
-    "id": "jlpt-n4-kanji-065"
+    "id": "jlpt-n4-kanji-065",
+    "distractor_words": [
+      "写",
+      "多",
+      "画"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「計」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"plot\".",
     "options": [
-      "make",
-      "move",
-      "plot",
-      "don"
+      "転",
+      "試",
+      "計",
+      "多"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "計",
     "explanation": "「計」 can mean “plot.”",
-    "distractor_ids": [
-      "着",
-      "動",
-      "作"
-    ],
-    "id": "jlpt-n4-kanji-066"
+    "id": "jlpt-n4-kanji-066",
+    "distractor_words": [
+      "転",
+      "試",
+      "多"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「死」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"death\".",
     "options": [
-      "blue",
-      "brush-stroke",
-      "death",
-      "solution"
+      "秋",
+      "正",
+      "死",
+      "真"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "死",
     "explanation": "「死」 can mean “death.”",
-    "distractor_ids": [
-      "答",
-      "画",
-      "青"
-    ],
-    "id": "jlpt-n4-kanji-067"
+    "id": "jlpt-n4-kanji-067",
+    "distractor_words": [
+      "秋",
+      "正",
+      "真"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「特」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"special\".",
     "options": [
-      "buy",
-      "special",
-      "escort",
-      "by means of"
+      "会",
+      "特",
+      "画",
+      "洋"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "特",
     "explanation": "「特」 can mean “special.”",
-    "distractor_ids": [
-      "送",
-      "以",
-      "買"
-    ],
-    "id": "jlpt-n4-kanji-068"
+    "id": "jlpt-n4-kanji-068",
+    "distractor_words": [
+      "会",
+      "画",
+      "洋"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「私」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"private\".",
     "options": [
-      "private",
-      "many",
-      "sea",
-      "hurry"
+      "私",
+      "用",
+      "多",
+      "建"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "私",
     "explanation": "「私」 can mean “private.”",
-    "distractor_ids": [
-      "海",
-      "急",
-      "多"
-    ],
-    "id": "jlpt-n4-kanji-069"
+    "id": "jlpt-n4-kanji-069",
+    "distractor_words": [
+      "用",
+      "多",
+      "建"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「朝」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"morning\".",
     "options": [
-      "morning",
-      "red",
-      "teach",
-      "parent"
+      "朝",
+      "意",
+      "夕",
+      "動"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "朝",
     "explanation": "「朝」 can mean “morning.”",
-    "distractor_ids": [
-      "親",
-      "教",
-      "赤"
-    ],
-    "id": "jlpt-n4-kanji-071"
+    "id": "jlpt-n4-kanji-071",
+    "distractor_words": [
+      "意",
+      "夕",
+      "動"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「運」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"carry\".",
     "options": [
-      "carry",
-      "substitute",
-      "bright",
-      "capital"
+      "運",
+      "野",
+      "楽",
+      "借"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "運",
     "explanation": "「運」 can mean “carry.”",
-    "distractor_ids": [
-      "京",
-      "明",
-      "代"
-    ],
-    "id": "jlpt-n4-kanji-072"
+    "id": "jlpt-n4-kanji-072",
+    "distractor_words": [
+      "野",
+      "楽",
+      "借"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「終」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"end\".",
     "options": [
-      "rouse",
-      "topic",
-      "end",
-      "summer"
+      "売",
+      "服",
+      "終",
+      "走"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "終",
     "explanation": "「終」 can mean “end.”",
-    "distractor_ids": [
-      "起",
-      "夏",
-      "題"
-    ],
-    "id": "jlpt-n4-kanji-073"
+    "id": "jlpt-n4-kanji-073",
+    "distractor_words": [
+      "売",
+      "服",
+      "走"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「台」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"pedestal\".",
     "options": [
-      "England",
-      "winter",
-      "pedestal",
-      "death"
+      "青",
+      "元",
+      "台",
+      "夏"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "台",
     "explanation": "「台」 can mean “pedestal.”",
-    "distractor_ids": [
-      "英",
-      "冬",
-      "死"
-    ],
-    "id": "jlpt-n4-kanji-074"
+    "id": "jlpt-n4-kanji-074",
+    "distractor_words": [
+      "青",
+      "元",
+      "夏"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「住」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"dwell\".",
     "options": [
-      "dwell",
-      "possess",
-      "color",
-      "hurry"
+      "住",
+      "駅",
+      "病",
+      "悪"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "住",
     "explanation": "「住」 can mean “dwell.”",
-    "distractor_ids": [
-      "色",
-      "有",
-      "急"
-    ],
-    "id": "jlpt-n4-kanji-076"
+    "id": "jlpt-n4-kanji-076",
+    "distractor_words": [
+      "駅",
+      "病",
+      "悪"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「真」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"true\".",
     "options": [
-      "test",
-      "private",
-      "end",
-      "true"
+      "親",
+      "目",
+      "言",
+      "真"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "真",
     "explanation": "「真」 can mean “true.”",
-    "distractor_ids": [
-      "私",
-      "終",
-      "試"
-    ],
-    "id": "jlpt-n4-kanji-077"
+    "id": "jlpt-n4-kanji-077",
+    "distractor_words": [
+      "親",
+      "目",
+      "言"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「有」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"possess\".",
     "options": [
-      "sentence",
-      "possess",
-      "correct",
-      "cow"
+      "買",
+      "有",
+      "習",
+      "送"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "有",
     "explanation": "「有」 can mean “possess.”",
-    "distractor_ids": [
-      "正",
-      "文",
-      "牛"
-    ],
-    "id": "jlpt-n4-kanji-078"
+    "id": "jlpt-n4-kanji-078",
+    "distractor_words": [
+      "買",
+      "習",
+      "送"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「口」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"mouth\".",
     "options": [
-      "week",
-      "mouth",
-      "wide",
-      "eye"
+      "青",
+      "口",
+      "験",
+      "院"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "口",
     "explanation": "「口」 can mean “mouth.”",
-    "distractor_ids": [
-      "週",
-      "目",
-      "広"
-    ],
-    "id": "jlpt-n4-kanji-079"
+    "id": "jlpt-n4-kanji-079",
+    "distractor_words": [
+      "青",
+      "験",
+      "院"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「少」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"few\".",
     "options": [
-      "relax",
-      "elder brother",
-      "music",
-      "few"
+      "自",
+      "着",
+      "送",
+      "少"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "少",
     "explanation": "「少」 can mean “few.”",
-    "distractor_ids": [
-      "兄",
-      "安",
-      "楽"
-    ],
-    "id": "jlpt-n4-kanji-080"
+    "id": "jlpt-n4-kanji-080",
+    "distractor_words": [
+      "自",
+      "着",
+      "送"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「町」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"town\".",
     "options": [
-      "wait",
-      "eye",
-      "town",
-      "reflect"
+      "起",
+      "花",
+      "町",
+      "持"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "町",
     "explanation": "「町」 can mean “town.”",
-    "distractor_ids": [
-      "目",
-      "待",
-      "映"
-    ],
-    "id": "jlpt-n4-kanji-081"
+    "id": "jlpt-n4-kanji-081",
+    "distractor_words": [
+      "起",
+      "花",
+      "持"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「料」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"fee\".",
     "options": [
-      "wind",
-      "correct",
-      "fee",
-      "winter"
+      "教",
+      "同",
+      "料",
+      "界"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "料",
     "explanation": "「料」 can mean “fee.”",
-    "distractor_ids": [
-      "風",
-      "冬",
-      "正"
-    ],
-    "id": "jlpt-n4-kanji-082"
+    "id": "jlpt-n4-kanji-082",
+    "distractor_words": [
+      "教",
+      "同",
+      "界"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「工」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"craft\".",
     "options": [
-      "red",
-      "public chamber",
-      "craft",
-      "buy"
+      "考",
+      "発",
+      "工",
+      "古"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "工",
     "explanation": "「工」 can mean “craft.”",
-    "distractor_ids": [
-      "堂",
-      "買",
-      "赤"
-    ],
-    "id": "jlpt-n4-kanji-083"
+    "id": "jlpt-n4-kanji-083",
+    "distractor_words": [
+      "考",
+      "発",
+      "古"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「建」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"build\".",
     "options": [
-      "build",
-      "copy",
-      "trip",
-      "old"
+      "建",
+      "文",
+      "秋",
+      "冬"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "建",
     "explanation": "「建」 can mean “build.”",
-    "distractor_ids": [
-      "旅",
-      "古",
-      "写"
-    ],
-    "id": "jlpt-n4-kanji-084"
+    "id": "jlpt-n4-kanji-084",
+    "distractor_words": [
+      "文",
+      "秋",
+      "冬"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「空」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"empty\".",
     "options": [
-      "know",
-      "employee",
-      "business",
-      "empty"
+      "口",
+      "者",
+      "野",
+      "空"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "空",
     "explanation": "「空」 can mean “empty.”",
-    "distractor_ids": [
-      "員",
-      "知",
-      "業"
-    ],
-    "id": "jlpt-n4-kanji-085"
+    "id": "jlpt-n4-kanji-085",
+    "distractor_words": [
+      "口",
+      "者",
+      "野"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「急」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hurry\".",
     "options": [
-      "know",
-      "someone",
-      "paper",
-      "hurry"
+      "死",
+      "正",
+      "近",
+      "急"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "急",
     "explanation": "「急」 can mean “hurry.”",
-    "distractor_ids": [
-      "者",
-      "知",
-      "紙"
-    ],
-    "id": "jlpt-n4-kanji-086"
+    "id": "jlpt-n4-kanji-086",
+    "distractor_words": [
+      "死",
+      "正",
+      "近"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「止」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"stop\".",
     "options": [
-      "learn",
-      "stop",
-      "rouse",
-      "carry"
+      "鳥",
+      "止",
+      "早",
+      "売"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "止",
     "explanation": "「止」 can mean “stop.”",
-    "distractor_ids": [
-      "習",
-      "運",
-      "起"
-    ],
-    "id": "jlpt-n4-kanji-087"
+    "id": "jlpt-n4-kanji-087",
+    "distractor_words": [
+      "鳥",
+      "早",
+      "売"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「送」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"escort\".",
     "options": [
-      "bad",
-      "wind",
-      "escort",
-      "tea"
+      "茶",
+      "強",
+      "送",
+      "着"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "送",
     "explanation": "「送」 can mean “escort.”",
-    "distractor_ids": [
+    "id": "jlpt-n4-kanji-088",
+    "distractor_words": [
       "茶",
-      "風",
-      "悪"
-    ],
-    "id": "jlpt-n4-kanji-088"
+      "強",
+      "着"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「切」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"cut\".",
     "options": [
-      "test",
-      "cut",
-      "lend",
-      "near"
+      "注",
+      "切",
+      "主",
+      "急"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "切",
     "explanation": "「切」 can mean “cut.”",
-    "distractor_ids": [
-      "近",
-      "貸",
-      "試"
-    ],
-    "id": "jlpt-n4-kanji-089"
+    "id": "jlpt-n4-kanji-089",
+    "distractor_words": [
+      "注",
+      "主",
+      "急"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「転」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"revolve\".",
     "options": [
-      "dwell",
-      "polish",
-      "uncanny",
-      "revolve"
+      "肉",
+      "花",
+      "姉",
+      "転"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "転",
     "explanation": "「転」 can mean “revolve.”",
-    "distractor_ids": [
-      "住",
-      "研",
-      "凄"
-    ],
-    "id": "jlpt-n4-kanji-090"
+    "id": "jlpt-n4-kanji-090",
+    "distractor_words": [
+      "肉",
+      "花",
+      "姉"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「足」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"leg\".",
     "options": [
-      "elder brother",
-      "correct",
-      "leg",
-      "homecoming"
+      "秋",
+      "凄",
+      "足",
+      "場"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "足",
     "explanation": "「足」 can mean “leg.”",
-    "distractor_ids": [
-      "兄",
-      "正",
-      "帰"
-    ],
-    "id": "jlpt-n4-kanji-092"
+    "id": "jlpt-n4-kanji-092",
+    "distractor_words": [
+      "秋",
+      "凄",
+      "場"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「究」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"research\".",
     "options": [
-      "bright",
-      "make",
-      "early",
-      "research"
+      "屋",
+      "作",
+      "別",
+      "究"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "究",
     "explanation": "「究」 can mean “research.”",
-    "distractor_ids": [
-      "明",
+    "id": "jlpt-n4-kanji-093",
+    "distractor_words": [
+      "屋",
       "作",
-      "早"
-    ],
-    "id": "jlpt-n4-kanji-093"
+      "別"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「楽」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"music\".",
     "options": [
-      "flower",
-      "music",
-      "escort",
-      "cow"
+      "店",
+      "楽",
+      "持",
+      "飲"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "楽",
     "explanation": "「楽」 can mean “music.”",
-    "distractor_ids": [
-      "送",
-      "牛",
-      "花"
-    ],
-    "id": "jlpt-n4-kanji-094"
+    "id": "jlpt-n4-kanji-094",
+    "distractor_words": [
+      "店",
+      "持",
+      "飲"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「起」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rouse\".",
     "options": [
-      "strong",
-      "rouse",
-      "old",
-      "bright"
+      "急",
+      "起",
+      "作",
+      "重"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "起",
     "explanation": "「起」 can mean “rouse.”",
-    "distractor_ids": [
-      "古",
-      "強",
-      "明"
-    ],
-    "id": "jlpt-n4-kanji-095"
+    "id": "jlpt-n4-kanji-095",
+    "distractor_words": [
+      "急",
+      "作",
+      "重"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「着」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"don\".",
     "options": [
-      "don",
-      "elder brother",
-      "stop",
-      "bird"
+      "着",
+      "去",
+      "究",
+      "借"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "着",
     "explanation": "「着」 can mean “don.”",
-    "distractor_ids": [
-      "鳥",
-      "兄",
-      "止"
-    ],
-    "id": "jlpt-n4-kanji-096"
+    "id": "jlpt-n4-kanji-096",
+    "distractor_words": [
+      "去",
+      "究",
+      "借"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「店」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"store\".",
     "options": [
-      "dwell",
-      "homecoming",
-      "store",
-      "open"
+      "足",
+      "知",
+      "店",
+      "答"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "店",
     "explanation": "「店」 can mean “store.”",
-    "distractor_ids": [
-      "帰",
-      "住",
-      "開"
-    ],
-    "id": "jlpt-n4-kanji-097"
+    "id": "jlpt-n4-kanji-097",
+    "distractor_words": [
+      "足",
+      "知",
+      "答"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「病」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"ill\".",
     "options": [
-      "employee",
-      "copy",
-      "ill",
-      "fish"
+      "品",
+      "特",
+      "病",
+      "死"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "病",
     "explanation": "「病」 can mean “ill.”",
-    "distractor_ids": [
-      "魚",
-      "写",
-      "員"
-    ],
-    "id": "jlpt-n4-kanji-098"
+    "id": "jlpt-n4-kanji-098",
+    "distractor_words": [
+      "品",
+      "特",
+      "死"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「待」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"wait\".",
     "options": [
-      "topic",
-      "departure",
-      "ill",
-      "wait"
+      "族",
+      "動",
+      "秋",
+      "待"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "待",
     "explanation": "「待」 can mean “wait.”",
-    "distractor_ids": [
-      "病",
-      "発",
-      "題"
-    ],
-    "id": "jlpt-n4-kanji-100"
+    "id": "jlpt-n4-kanji-100",
+    "distractor_words": [
+      "族",
+      "動",
+      "秋"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「試」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"test\".",
     "options": [
-      "autumn",
-      "matter",
-      "test",
-      "polish"
+      "安",
+      "発",
+      "試",
+      "去"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "試",
     "explanation": "「試」 can mean “test.”",
-    "distractor_ids": [
-      "研",
-      "秋",
-      "事"
-    ],
-    "id": "jlpt-n4-kanji-101"
+    "id": "jlpt-n4-kanji-101",
+    "distractor_words": [
+      "安",
+      "発",
+      "去"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「族」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"tribe\".",
     "options": [
-      "map",
-      "build",
-      "tribe",
-      "trip"
+      "体",
+      "赤",
+      "族",
+      "青"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "族",
     "explanation": "「族」 can mean “tribe.”",
-    "distractor_ids": [
-      "図",
-      "建",
-      "旅"
-    ],
-    "id": "jlpt-n4-kanji-102"
+    "id": "jlpt-n4-kanji-102",
+    "distractor_words": [
+      "体",
+      "赤",
+      "青"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「銀」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"silver\".",
     "options": [
-      "substance",
-      "silver",
-      "departure",
-      "logic"
+      "貸",
+      "銀",
+      "物",
+      "意"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "銀",
     "explanation": "「銀」 can mean “silver.”",
-    "distractor_ids": [
-      "質",
-      "発",
-      "理"
-    ],
-    "id": "jlpt-n4-kanji-103"
+    "id": "jlpt-n4-kanji-103",
+    "distractor_words": [
+      "貸",
+      "物",
+      "意"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「映」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"reflect\".",
     "options": [
-      "company",
-      "stop",
-      "flower",
-      "reflect"
+      "工",
+      "通",
+      "英",
+      "映"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "映",
     "explanation": "「映」 can mean “reflect.”",
-    "distractor_ids": [
-      "止",
-      "花",
-      "社"
-    ],
-    "id": "jlpt-n4-kanji-105"
+    "id": "jlpt-n4-kanji-105",
+    "distractor_words": [
+      "工",
+      "通",
+      "英"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「親」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"parent\".",
     "options": [
-      "private",
-      "logic",
-      "parent",
-      "station"
+      "走",
+      "死",
+      "親",
+      "音"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "親",
     "explanation": "「親」 can mean “parent.”",
-    "distractor_ids": [
-      "私",
-      "理",
-      "駅"
-    ],
-    "id": "jlpt-n4-kanji-106"
+    "id": "jlpt-n4-kanji-106",
+    "distractor_words": [
+      "走",
+      "死",
+      "音"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「験」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"verification\".",
     "options": [
-      "flower",
-      "verification",
-      "question",
-      "sound"
+      "物",
+      "験",
+      "旅",
+      "族"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "験",
     "explanation": "「験」 can mean “verification.”",
-    "distractor_ids": [
-      "音",
-      "花",
-      "問"
-    ],
-    "id": "jlpt-n4-kanji-107"
+    "id": "jlpt-n4-kanji-107",
+    "distractor_words": [
+      "物",
+      "旅",
+      "族"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「英」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"England\".",
     "options": [
-      "England",
-      "power",
-      "uncanny",
-      "employee"
+      "英",
+      "会",
+      "作",
+      "有"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "英",
     "explanation": "「英」 can mean “England.”",
-    "distractor_ids": [
-      "員",
-      "力",
-      "凄"
-    ],
-    "id": "jlpt-n4-kanji-108"
+    "id": "jlpt-n4-kanji-108",
+    "distractor_words": [
+      "会",
+      "作",
+      "有"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「仕」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"attend\".",
     "options": [
-      "escort",
-      "attend",
-      "public chamber",
-      "road-way"
+      "住",
+      "仕",
+      "運",
+      "安"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "仕",
     "explanation": "「仕」 can mean “attend.”",
-    "distractor_ids": [
-      "送",
-      "堂",
-      "道"
-    ],
-    "id": "jlpt-n4-kanji-110"
+    "id": "jlpt-n4-kanji-110",
+    "distractor_words": [
+      "住",
+      "運",
+      "安"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「去」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"gone\".",
     "options": [
-      "gone",
-      "buy",
-      "question",
-      "daytime"
+      "去",
+      "私",
+      "新",
+      "転"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "去",
     "explanation": "「去」 can mean “gone.”",
-    "distractor_ids": [
-      "問",
-      "昼",
-      "買"
-    ],
-    "id": "jlpt-n4-kanji-111"
+    "id": "jlpt-n4-kanji-111",
+    "distractor_words": [
+      "私",
+      "新",
+      "転"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「味」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"flavor\".",
     "options": [
-      "flavor",
-      "think",
-      "carry",
-      "teach"
+      "味",
+      "有",
+      "図",
+      "同"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "味",
     "explanation": "「味」 can mean “flavor.”",
-    "distractor_ids": [
-      "教",
-      "思",
-      "運"
-    ],
-    "id": "jlpt-n4-kanji-112"
+    "id": "jlpt-n4-kanji-112",
+    "distractor_words": [
+      "有",
+      "図",
+      "同"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「字」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"character\".",
     "options": [
-      "heavy",
-      "fish",
-      "character",
-      "boy"
+      "風",
+      "切",
+      "字",
+      "館"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "字",
     "explanation": "「字」 can mean “character.”",
-    "distractor_ids": [
-      "坊",
-      "魚",
-      "重"
-    ],
-    "id": "jlpt-n4-kanji-114"
+    "id": "jlpt-n4-kanji-114",
+    "distractor_words": [
+      "風",
+      "切",
+      "館"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「答」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"solution\".",
     "options": [
-      "bad",
-      "solution",
-      "Sino-",
-      "by means of"
+      "魚",
+      "答",
+      "借",
+      "服"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "答",
     "explanation": "「答」 can mean “solution.”",
-    "distractor_ids": [
-      "漢",
-      "悪",
-      "以"
-    ],
-    "id": "jlpt-n4-kanji-115"
+    "id": "jlpt-n4-kanji-115",
+    "distractor_words": [
+      "魚",
+      "借",
+      "服"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「夜」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"night\".",
     "options": [
-      "company",
-      "someone",
-      "station",
-      "night"
+      "私",
+      "少",
+      "青",
+      "夜"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "夜",
     "explanation": "「夜」 can mean “night.”",
-    "distractor_ids": [
-      "者",
-      "駅",
-      "社"
-    ],
-    "id": "jlpt-n4-kanji-116"
+    "id": "jlpt-n4-kanji-116",
+    "distractor_words": [
+      "私",
+      "少",
+      "青"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「帰」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"homecoming\".",
     "options": [
-      "homecoming",
-      "building",
-      "blue",
-      "paper"
+      "帰",
+      "駅",
+      "近",
+      "主"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "帰",
     "explanation": "「帰」 can mean “homecoming.”",
-    "distractor_ids": [
-      "紙",
-      "青",
-      "館"
-    ],
-    "id": "jlpt-n4-kanji-119"
+    "id": "jlpt-n4-kanji-119",
+    "distractor_words": [
+      "駅",
+      "近",
+      "主"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「古」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"old\".",
     "options": [
-      "move",
-      "old",
-      "think",
-      "location"
+      "台",
+      "古",
+      "魚",
+      "公"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "古",
     "explanation": "「古」 can mean “old.”",
-    "distractor_ids": [
-      "思",
-      "動",
-      "場"
-    ],
-    "id": "jlpt-n4-kanji-120"
+    "id": "jlpt-n4-kanji-120",
+    "distractor_words": [
+      "台",
+      "魚",
+      "公"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「歌」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"song\".",
     "options": [
-      "song",
-      "special",
-      "stand up",
-      "correct"
+      "歌",
+      "弟",
+      "止",
+      "茶"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "歌",
     "explanation": "「歌」 can mean “song.”",
-    "distractor_ids": [
-      "立",
-      "特",
-      "正"
-    ],
-    "id": "jlpt-n4-kanji-121"
+    "id": "jlpt-n4-kanji-121",
+    "distractor_words": [
+      "弟",
+      "止",
+      "茶"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「買」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"buy\".",
     "options": [
-      "buy",
-      "company",
-      "stand up",
-      "heavy"
+      "買",
+      "真",
+      "考",
+      "冬"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "買",
     "explanation": "「買」 can mean “buy.”",
-    "distractor_ids": [
-      "社",
-      "重",
-      "立"
-    ],
-    "id": "jlpt-n4-kanji-122"
+    "id": "jlpt-n4-kanji-122",
+    "distractor_words": [
+      "真",
+      "考",
+      "冬"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「図」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"map\".",
     "options": [
-      "map",
-      "wind",
-      "buy",
-      "escort"
+      "図",
+      "売",
+      "町",
+      "映"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "図",
     "explanation": "「図」 can mean “map.”",
-    "distractor_ids": [
-      "買",
-      "送",
-      "風"
-    ],
-    "id": "jlpt-n4-kanji-124"
+    "id": "jlpt-n4-kanji-124",
+    "distractor_words": [
+      "売",
+      "町",
+      "映"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「室」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"room\".",
     "options": [
-      "younger sister",
-      "stop",
-      "clothing",
-      "room"
+      "家",
+      "住",
+      "主",
+      "室"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "室",
     "explanation": "「室」 can mean “room.”",
-    "distractor_ids": [
-      "服",
-      "止",
-      "妹"
-    ],
-    "id": "jlpt-n4-kanji-126"
+    "id": "jlpt-n4-kanji-126",
+    "distractor_words": [
+      "家",
+      "住",
+      "主"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「歩」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"walk\".",
     "options": [
-      "paper",
-      "music",
-      "parent",
-      "walk"
+      "有",
+      "歌",
+      "風",
+      "歩"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "歩",
     "explanation": "「歩」 can mean “walk.”",
-    "distractor_ids": [
-      "親",
-      "楽",
-      "紙"
-    ],
-    "id": "jlpt-n4-kanji-127"
+    "id": "jlpt-n4-kanji-127",
+    "distractor_words": [
+      "有",
+      "歌",
+      "風"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「風」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"wind\".",
     "options": [
-      "night",
-      "say",
-      "move",
-      "wind"
+      "転",
+      "代",
+      "味",
+      "風"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "風",
     "explanation": "「風」 can mean “wind.”",
-    "distractor_ids": [
-      "言",
-      "夜",
-      "動"
-    ],
-    "id": "jlpt-n4-kanji-128"
+    "id": "jlpt-n4-kanji-128",
+    "distractor_words": [
+      "転",
+      "代",
+      "味"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「紙」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"paper\".",
     "options": [
-      "public",
-      "thing",
-      "paper",
-      "station"
+      "新",
+      "町",
+      "紙",
+      "漢"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "紙",
     "explanation": "「紙」 can mean “paper.”",
-    "distractor_ids": [
-      "公",
-      "物",
-      "駅"
-    ],
-    "id": "jlpt-n4-kanji-129"
+    "id": "jlpt-n4-kanji-129",
+    "distractor_words": [
+      "新",
+      "町",
+      "漢"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「花」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"flower\".",
     "options": [
-      "station",
-      "England",
-      "flower",
-      "wind"
+      "力",
+      "真",
+      "花",
+      "強"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "花",
     "explanation": "「花」 can mean “flower.”",
-    "distractor_ids": [
-      "風",
-      "駅",
-      "英"
-    ],
-    "id": "jlpt-n4-kanji-131"
+    "id": "jlpt-n4-kanji-131",
+    "distractor_words": [
+      "力",
+      "真",
+      "強"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「赤」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"red\".",
     "options": [
-      "song",
-      "silver",
-      "thing",
-      "red"
+      "切",
+      "真",
+      "田",
+      "赤"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "赤",
     "explanation": "「赤」 can mean “red.”",
-    "distractor_ids": [
-      "銀",
-      "歌",
-      "物"
-    ],
-    "id": "jlpt-n4-kanji-133"
+    "id": "jlpt-n4-kanji-133",
+    "distractor_words": [
+      "切",
+      "真",
+      "田"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「館」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"building\".",
     "options": [
-      "correct",
-      "teach",
-      "building",
-      "elder sister"
+      "弟",
+      "風",
+      "館",
+      "漢"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "館",
     "explanation": "「館」 can mean “building.”",
-    "distractor_ids": [
-      "正",
-      "教",
-      "姉"
-    ],
-    "id": "jlpt-n4-kanji-135"
+    "id": "jlpt-n4-kanji-135",
+    "distractor_words": [
+      "弟",
+      "風",
+      "漢"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「色」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"color\".",
     "options": [
-      "younger sister",
-      "bird",
-      "beginning",
-      "color"
+      "別",
+      "理",
+      "力",
+      "色"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "色",
     "explanation": "「色」 can mean “color.”",
-    "distractor_ids": [
-      "鳥",
-      "元",
-      "妹"
-    ],
-    "id": "jlpt-n4-kanji-137"
+    "id": "jlpt-n4-kanji-137",
+    "distractor_words": [
+      "別",
+      "理",
+      "力"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「走」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"run\".",
     "options": [
-      "week",
-      "run",
-      "bird",
-      "public chamber"
+      "鳥",
+      "走",
+      "運",
+      "目"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "走",
     "explanation": "「走」 can mean “run.”",
-    "distractor_ids": [
-      "週",
+    "id": "jlpt-n4-kanji-138",
+    "distractor_words": [
       "鳥",
-      "堂"
-    ],
-    "id": "jlpt-n4-kanji-138"
+      "運",
+      "目"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「夏」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"summer\".",
     "options": [
-      "walk",
-      "hurry",
-      "homecoming",
-      "summer"
+      "早",
+      "飯",
+      "新",
+      "夏"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "夏",
     "explanation": "「夏」 can mean “summer.”",
-    "distractor_ids": [
-      "急",
-      "歩",
-      "帰"
-    ],
-    "id": "jlpt-n4-kanji-140"
+    "id": "jlpt-n4-kanji-140",
+    "distractor_words": [
+      "早",
+      "飯",
+      "新"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「駅」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"station\".",
     "options": [
-      "station",
-      "pedestal",
-      "flavor",
-      "elder sister"
+      "駅",
+      "答",
+      "手",
+      "店"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "駅",
     "explanation": "「駅」 can mean “station.”",
-    "distractor_ids": [
-      "台",
-      "味",
-      "姉"
-    ],
-    "id": "jlpt-n4-kanji-142"
+    "id": "jlpt-n4-kanji-142",
+    "distractor_words": [
+      "答",
+      "手",
+      "店"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「洋」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"ocean\".",
     "options": [
-      "sentence",
-      "meat",
-      "boy",
-      "ocean"
+      "別",
+      "止",
+      "黒",
+      "洋"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "洋",
     "explanation": "「洋」 can mean “ocean.”",
-    "distractor_ids": [
-      "肉",
-      "文",
-      "坊"
-    ],
-    "id": "jlpt-n4-kanji-143"
+    "id": "jlpt-n4-kanji-143",
+    "distractor_words": [
+      "別",
+      "止",
+      "黒"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「旅」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"trip\".",
     "options": [
-      "empty",
-      "logic",
-      "trip",
-      "map"
+      "夕",
+      "手",
+      "旅",
+      "口"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "旅",
     "explanation": "「旅」 can mean “trip.”",
-    "distractor_ids": [
-      "理",
-      "空",
-      "図"
-    ],
-    "id": "jlpt-n4-kanji-144"
+    "id": "jlpt-n4-kanji-144",
+    "distractor_words": [
+      "夕",
+      "手",
+      "口"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「服」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"clothing\".",
     "options": [
-      "old",
-      "wind",
-      "commence",
-      "clothing"
+      "田",
+      "鳥",
+      "走",
+      "服"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "服",
     "explanation": "「服」 can mean “clothing.”",
-    "distractor_ids": [
-      "古",
-      "風",
-      "始"
-    ],
-    "id": "jlpt-n4-kanji-145"
+    "id": "jlpt-n4-kanji-145",
+    "distractor_words": [
+      "田",
+      "鳥",
+      "走"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「夕」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"evening\".",
     "options": [
-      "sentence",
-      "separate",
-      "evening",
-      "bad"
+      "答",
+      "旅",
+      "夕",
+      "田"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "夕",
     "explanation": "「夕」 can mean “evening.”",
-    "distractor_ids": [
-      "悪",
-      "文",
-      "別"
-    ],
-    "id": "jlpt-n4-kanji-146"
+    "id": "jlpt-n4-kanji-146",
+    "distractor_words": [
+      "答",
+      "旅",
+      "田"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「借」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"borrow\".",
     "options": [
-      "rouse",
-      "consider",
-      "borrow",
-      "capital"
+      "止",
+      "発",
+      "借",
+      "地"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "借",
     "explanation": "「借」 can mean “borrow.”",
-    "distractor_ids": [
-      "京",
-      "起",
-      "考"
-    ],
-    "id": "jlpt-n4-kanji-147"
+    "id": "jlpt-n4-kanji-147",
+    "distractor_words": [
+      "止",
+      "発",
+      "地"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「曜」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"weekday\".",
     "options": [
-      "pedestal",
-      "meal",
-      "character",
-      "weekday"
+      "終",
+      "度",
+      "物",
+      "曜"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "曜",
     "explanation": "「曜」 can mean “weekday.”",
-    "distractor_ids": [
-      "台",
-      "飯",
-      "字"
-    ],
-    "id": "jlpt-n4-kanji-148"
+    "id": "jlpt-n4-kanji-148",
+    "distractor_words": [
+      "終",
+      "度",
+      "物"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「飲」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"drink\".",
     "options": [
-      "bird",
-      "drink",
-      "open",
-      "cut"
+      "坊",
+      "飲",
+      "口",
+      "旅"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "飲",
     "explanation": "「飲」 can mean “drink.”",
-    "distractor_ids": [
-      "鳥",
-      "切",
-      "開"
-    ],
-    "id": "jlpt-n4-kanji-149"
+    "id": "jlpt-n4-kanji-149",
+    "distractor_words": [
+      "坊",
+      "口",
+      "旅"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「肉」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"meat\".",
     "options": [
-      "meat",
-      "location",
-      "bad",
-      "early"
+      "肉",
+      "待",
+      "風",
+      "元"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "肉",
     "explanation": "「肉」 can mean “meat.”",
-    "distractor_ids": [
-      "早",
-      "場",
-      "悪"
-    ],
-    "id": "jlpt-n4-kanji-150"
+    "id": "jlpt-n4-kanji-150",
+    "distractor_words": [
+      "待",
+      "風",
+      "元"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「堂」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"public chamber\".",
     "options": [
-      "degrees",
-      "oneself",
-      "public chamber",
-      "craft"
+      "界",
+      "犬",
+      "堂",
+      "家"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "堂",
     "explanation": "「堂」 can mean “public chamber.”",
-    "distractor_ids": [
-      "工",
-      "自",
-      "度"
-    ],
-    "id": "jlpt-n4-kanji-152"
+    "id": "jlpt-n4-kanji-152",
+    "distractor_words": [
+      "界",
+      "犬",
+      "家"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「鳥」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"bird\".",
     "options": [
-      "bird",
-      "silver",
-      "Sino-",
-      "use"
+      "鳥",
+      "野",
+      "重",
+      "験"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "鳥",
     "explanation": "「鳥」 can mean “bird.”",
-    "distractor_ids": [
-      "銀",
-      "使",
-      "漢"
-    ],
-    "id": "jlpt-n4-kanji-153"
+    "id": "jlpt-n4-kanji-153",
+    "distractor_words": [
+      "野",
+      "重",
+      "験"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「勉」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"exertion\".",
     "options": [
-      "true",
-      "red",
-      "exertion",
-      "by means of"
+      "貸",
+      "集",
+      "勉",
+      "言"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "勉",
     "explanation": "「勉」 can mean “exertion.”",
-    "distractor_ids": [
-      "真",
-      "赤",
-      "以"
-    ],
-    "id": "jlpt-n4-kanji-155"
+    "id": "jlpt-n4-kanji-155",
+    "distractor_words": [
+      "貸",
+      "集",
+      "言"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「冬」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"winter\".",
     "options": [
-      "escort",
-      "negative",
-      "winter",
-      "few"
+      "立",
+      "字",
+      "冬",
+      "歩"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "冬",
     "explanation": "「冬」 can mean “winter.”",
-    "distractor_ids": [
-      "送",
-      "不",
-      "少"
-    ],
-    "id": "jlpt-n4-kanji-156"
+    "id": "jlpt-n4-kanji-156",
+    "distractor_words": [
+      "立",
+      "字",
+      "歩"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「弟」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"younger brother\".",
     "options": [
-      "younger brother",
-      "boy",
-      "run",
-      "pour"
+      "弟",
+      "悪",
+      "買",
+      "終"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "弟",
     "explanation": "「弟」 can mean “younger brother.”",
-    "distractor_ids": [
-      "坊",
-      "注",
-      "走"
-    ],
-    "id": "jlpt-n4-kanji-159"
+    "id": "jlpt-n4-kanji-159",
+    "distractor_words": [
+      "悪",
+      "買",
+      "終"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「魚」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"fish\".",
     "options": [
-      "possess",
-      "blue",
-      "fish",
-      "test"
+      "仕",
+      "店",
+      "魚",
+      "特"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "魚",
     "explanation": "「魚」 can mean “fish.”",
-    "distractor_ids": [
-      "有",
-      "試",
-      "青"
-    ],
-    "id": "jlpt-n4-kanji-161"
+    "id": "jlpt-n4-kanji-161",
+    "distractor_words": [
+      "仕",
+      "店",
+      "特"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「兄」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"elder brother\".",
     "options": [
-      "reflect",
-      "public chamber",
-      "elder brother",
-      "build"
+      "夕",
+      "会",
+      "兄",
+      "使"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "兄",
     "explanation": "「兄」 can mean “elder brother.”",
-    "distractor_ids": [
-      "映",
-      "建",
-      "堂"
-    ],
-    "id": "jlpt-n4-kanji-162"
+    "id": "jlpt-n4-kanji-162",
+    "distractor_words": [
+      "夕",
+      "会",
+      "使"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「犬」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"dog\".",
     "options": [
-      "body",
-      "springtime",
-      "dog",
-      "buy"
+      "姉",
+      "主",
+      "犬",
+      "鳥"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "犬",
     "explanation": "「犬」 can mean “dog.”",
-    "distractor_ids": [
-      "体",
-      "買",
-      "春"
-    ],
-    "id": "jlpt-n4-kanji-163"
+    "id": "jlpt-n4-kanji-163",
+    "distractor_words": [
+      "姉",
+      "主",
+      "鳥"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「妹」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"younger sister\".",
     "options": [
-      "walk",
-      "autumn",
-      "younger sister",
-      "dwell"
+      "同",
+      "研",
+      "妹",
+      "歩"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "妹",
     "explanation": "「妹」 can mean “younger sister.”",
-    "distractor_ids": [
-      "住",
-      "歩",
-      "秋"
-    ],
-    "id": "jlpt-n4-kanji-164"
+    "id": "jlpt-n4-kanji-164",
+    "distractor_words": [
+      "同",
+      "研",
+      "歩"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「姉」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"elder sister\".",
     "options": [
-      "winter",
-      "uncanny",
-      "old",
-      "elder sister"
+      "悪",
+      "度",
+      "私",
+      "姉"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "姉",
     "explanation": "「姉」 can mean “elder sister.”",
-    "distractor_ids": [
-      "古",
-      "凄",
-      "冬"
-    ],
-    "id": "jlpt-n4-kanji-165"
+    "id": "jlpt-n4-kanji-165",
+    "distractor_words": [
+      "悪",
+      "度",
+      "私"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「漢」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"Sino-\".",
     "options": [
-      "Sino-",
-      "hold",
-      "winter",
-      "thing"
+      "漢",
+      "黒",
+      "借",
+      "歩"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "漢",
     "explanation": "「漢」 can mean “Sino-.”",
-    "distractor_ids": [
-      "冬",
-      "物",
-      "持"
-    ],
-    "id": "jlpt-n4-kanji-166"
+    "id": "jlpt-n4-kanji-166",
+    "distractor_words": [
+      "黒",
+      "借",
+      "歩"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「坊」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"boy\".",
     "options": [
-      "topic",
-      "dog",
-      "reflect",
-      "boy"
+      "問",
+      "買",
+      "料",
+      "坊"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "坊",
     "explanation": "「坊」 can mean “boy.”",
-    "distractor_ids": [
-      "映",
-      "題",
-      "犬"
-    ],
-    "id": "jlpt-n4-kanji-167"
+    "id": "jlpt-n4-kanji-167",
+    "distractor_words": [
+      "問",
+      "買",
+      "料"
+    ]
   },
   {
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「凄」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"uncanny\".",
     "options": [
-      "make",
-      "uncanny",
-      "station",
-      "body"
+      "坊",
+      "凄",
+      "親",
+      "売"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "凄",
     "explanation": "「凄」 can mean “uncanny.”",
-    "distractor_ids": [
-      "作",
-      "体",
-      "駅"
-    ],
-    "id": "jlpt-n4-kanji-168"
+    "id": "jlpt-n4-kanji-168",
+    "distractor_words": [
+      "坊",
+      "親",
+      "売"
+    ]
   },
   {
     "level": "N4",

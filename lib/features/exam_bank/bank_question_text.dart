@@ -25,6 +25,10 @@ BankText bankPrompt(StudyQuestion question) {
       japanese: '次の英語に合う日本語はどれですか。',
       english: source.english,
     ),
+    'meaning_to_kanji' => (
+      japanese: '次の英語の意味に合う漢字はどれですか。',
+      english: source.english,
+    ),
     'reading' || 'reading_in_word' => (
       japanese: target.isEmpty ? choose : '「$target」の読み方はどれですか。',
       english: gloss == null
@@ -56,7 +60,7 @@ BankText bankPrompt(StudyQuestion question) {
     ),
     'sentence_meaning' => (
       japanese: '音声を聞いて、内容に合う文を選んでください。',
-      english: source.english,
+      english: 'Listen and choose the matching Japanese sentence.',
     ),
     _ => (
       japanese: source.japanese.isEmpty ? choose : source.japanese,
@@ -72,19 +76,18 @@ BankText bankPrompt(StudyQuestion question) {
   );
 }
 
-BankText bankOption(StudyQuestion question, QuestionOption option) =>
-    _splitText(option.text);
-
-/// English-only choices can reveal their source Japanese headword after grading.
-String bankJapaneseAnswer(StudyQuestion question, QuestionOption option) {
-  final japanese = bankOption(question, option).japanese;
-  if (japanese.isNotEmpty || !question.correctAnswers.contains(option.id)) {
-    return japanese;
+BankText bankOption(StudyQuestion question, QuestionOption option) {
+  final text = question.type == 'audio'
+      ? option.text.split('\n').first.trim()
+      : option.text.trim();
+  if (text.isEmpty ||
+      !_japaneseCharacter.hasMatch(text) ||
+      _latinLetter.hasMatch(text)) {
+    throw FormatException(
+      'Invalid Japanese option in ${question.id}: ${option.id}',
+    );
   }
-  return switch (question.subcategory) {
-    'word_to_meaning' || 'meaning' => _target(question),
-    _ => '',
-  };
+  return (japanese: text, english: '');
 }
 
 String bankJapaneseExplanation(StudyQuestion question) {
@@ -114,7 +117,9 @@ String bankJapaneseExplanation(StudyQuestion question) {
         return terms.length == 3 ? '$usage「${terms[2]}」と読みます。' : usage;
     }
   }
-  if (question.subcategory == 'meaning' && terms.length == 1) {
+  if ((question.subcategory == 'meaning' ||
+          question.subcategory == 'meaning_to_kanji') &&
+      terms.length == 1) {
     return '「${terms.single}」';
   }
   return _japaneseExplanation(source);

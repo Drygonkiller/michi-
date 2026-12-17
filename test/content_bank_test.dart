@@ -96,7 +96,11 @@ void main() {
       expect(listeningReview.map((item) => item.id), contains(question.id));
       expect(question.options, hasLength(4));
       expect(
-        question.options.every((option) => option.text.split('\n').length == 2),
+        question.options.every(
+          (option) =>
+              !option.text.contains('\n') &&
+              !RegExp(r'[A-Za-z]').hasMatch(option.text),
+        ),
         isTrue,
       );
       final raw = jsonDecode(

@@ -44,10 +44,10 @@ StudyQuestion _example(String id, {bool listening = false}) => StudyQuestion(
           QuestionOption(id: 'fourth', text: '雪です。\nIt is snowing.'),
         ]
       : const [
-          QuestionOption(id: 'wrong', text: 'First sample'),
-          QuestionOption(id: 'answer', text: 'Second sample'),
-          QuestionOption(id: 'third', text: 'Third sample'),
-          QuestionOption(id: 'fourth', text: 'Fourth sample'),
+          QuestionOption(id: 'wrong', text: '朝'),
+          QuestionOption(id: 'answer', text: '夜'),
+          QuestionOption(id: 'third', text: '雨'),
+          QuestionOption(id: 'fourth', text: '雪'),
         ],
 );
 
@@ -183,17 +183,13 @@ void main() {
       final (repo, _) = await _mount(tester);
       await _open(tester, _vocabSection);
       final elapsed = Stopwatch()..start();
-      tester.binding.handleAppLifecycleStateChanged(
-        AppLifecycleState.paused,
-      );
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.paused);
       final paused = Stopwatch()..start();
       await tester.runAsync(
         () => Future<void>.delayed(const Duration(milliseconds: 2200)),
       );
       paused.stop();
-      tester.binding.handleAppLifecycleStateChanged(
-        AppLifecycleState.resumed,
-      );
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
       await _answer(tester, 'answer');
       await tester.tap(find.byKey(const ValueKey('bank-finish-early')));
       await pumpUntil(
@@ -305,13 +301,13 @@ void main() {
     await _mount(tester, audio: audio);
     await _open(tester, _listeningSection);
     expect(find.text('夜です。'), findsOneWidget);
-    expect(find.text('It is night.'), findsOneWidget);
+    expect(find.text('It is night.'), findsNothing);
     expect(find.text('朝です。'), findsOneWidget);
-    expect(find.text('It is morning.'), findsOneWidget);
+    expect(find.text('It is morning.'), findsNothing);
     await tester.tap(find.byKey(_audioButton));
     await tester.pump();
     expect(find.text('Loading audio…'), findsOneWidget);
-    expect(find.text('It is night.'), findsOneWidget);
+    expect(find.text('It is night.'), findsNothing);
     audio.loadGate!.complete();
     await tester.pumpAndSettle();
     expect(find.text('Audio could not be played.'), findsOneWidget);

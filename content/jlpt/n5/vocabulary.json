@@ -74,22 +74,22 @@
     "id": "jlpt-n5-vocab-004",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 安い（やすい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"cheap\".",
     "options": [
-      "light",
-      "round",
-      "cheap",
-      "heavy"
+      "おもしろい",
+      "甘い",
+      "安い",
+      "小さい"
     ],
     "correctIndex": 2,
     "openjlpt_id": "33b86212ca",
     "source": "OpenJLPT",
     "explanation": "やすい — cheap",
-    "distractor_ids": [
-      "a8b9eb425d",
-      "ab36109960",
-      "cdfb776826"
+    "distractor_words": [
+      "おもしろい",
+      "甘い",
+      "小さい"
     ]
   },
   {
@@ -243,44 +243,44 @@
     "id": "jlpt-n5-vocab-011",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 仕事（しごと）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"job\".",
     "options": [
-      "time",
-      "job",
-      "name",
-      "test"
+      "結婚",
+      "仕事",
+      "散歩",
+      "授業"
     ],
     "correctIndex": 1,
     "openjlpt_id": "573bc15b1d",
     "source": "OpenJLPT",
     "explanation": "しごと — job",
-    "distractor_ids": [
-      "d5c916ca85",
-      "a812b1ac7f",
-      "90e9410bff"
+    "distractor_words": [
+      "結婚",
+      "散歩",
+      "授業"
     ]
   },
   {
     "id": "jlpt-n5-vocab-012",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for いかが（いかが）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"how\".",
     "options": [
-      "few",
-      "how",
-      "yet",
-      "very"
+      "いつも",
+      "いかが",
+      "また",
+      "どうぞ"
     ],
     "correctIndex": 1,
     "openjlpt_id": "a3f296ad9a",
     "source": "OpenJLPT",
     "explanation": "いかが — how",
-    "distractor_ids": [
-      "c373555102",
-      "6a7163f5f7",
-      "a3679ee665"
+    "distractor_words": [
+      "いつも",
+      "また",
+      "どうぞ"
     ]
   },
   {
@@ -446,22 +446,22 @@
     "id": "jlpt-n5-vocab-020",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 休み（やすみ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"rest\".",
     "options": [
-      "autumn",
-      "winter",
-      "spring",
-      "rest"
+      "大使館",
+      "庭",
+      "郵便局",
+      "休み"
     ],
     "correctIndex": 3,
     "openjlpt_id": "d4a1d27d3b",
     "source": "OpenJLPT",
     "explanation": "やすみ — rest; holiday",
-    "distractor_ids": [
-      "8dc7006bda",
-      "eb9acca7ba",
-      "f16244c585"
+    "distractor_words": [
+      "大使館",
+      "庭",
+      "郵便局"
     ]
   },
   {
@@ -517,22 +517,22 @@
     "id": "jlpt-n5-vocab-023",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 弱い（よわい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"weak\".",
     "options": [
-      "weak",
-      "busy",
-      "near",
-      "easy"
+      "弱い",
+      "古い",
+      "暗い",
+      "長い"
     ],
     "correctIndex": 0,
     "openjlpt_id": "83da293775",
     "source": "OpenJLPT",
     "explanation": "よわい — weak",
-    "distractor_ids": [
-      "cd1bcc2b1b",
-      "a21ba677f2",
-      "ead1ae2736"
+    "distractor_words": [
+      "古い",
+      "暗い",
+      "長い"
     ]
   },
   {
@@ -632,22 +632,22 @@
     "id": "jlpt-n5-vocab-028",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 飲み物（のみもの）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"a drink\".",
     "options": [
-      "black tea",
-      "water",
-      "milk",
-      "a drink"
+      "夕飯",
+      "辞書",
+      "飛行機",
+      "飲み物"
     ],
     "correctIndex": 3,
     "openjlpt_id": "5e8fc8669c",
     "source": "OpenJLPT",
     "explanation": "のみもの — a drink",
-    "distractor_ids": [
-      "1288e600be",
-      "69a792520f",
-      "797ae8d562"
+    "distractor_words": [
+      "夕飯",
+      "辞書",
+      "飛行機"
     ]
   },
   {
@@ -779,44 +779,44 @@
     "id": "jlpt-n5-vocab-034",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for コピーする（コピーする）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to copy\".",
     "options": [
-      "kitchen",
-      "ashtray",
-      "to copy",
-      "evening"
+      "料理",
+      "掃除",
+      "コピーする",
+      "練習"
     ],
     "correctIndex": 2,
     "openjlpt_id": "f586d7d023",
     "source": "OpenJLPT",
     "explanation": "コピーする — to copy",
-    "distractor_ids": [
-      "1c0b0f77b6",
-      "5cc1dad1e8",
-      "532c73de5d"
+    "distractor_words": [
+      "料理",
+      "掃除",
+      "練習"
     ]
   },
   {
     "id": "jlpt-n5-vocab-035",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 曲る（まがる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to turn\".",
     "options": [
-      "to sell",
-      "to make",
-      "to turn",
-      "to need"
+      "止まる",
+      "降る",
+      "曲る",
+      "閉まる"
     ],
     "correctIndex": 2,
     "openjlpt_id": "ae3e0a705f",
     "source": "OpenJLPT",
     "explanation": "まがる — to turn; to bend",
-    "distractor_ids": [
-      "f7e1da43df",
-      "6e922a750e",
-      "7a84208708"
+    "distractor_words": [
+      "止まる",
+      "降る",
+      "閉まる"
     ]
   },
   {
@@ -845,22 +845,22 @@
     "id": "jlpt-n5-vocab-037",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 地図（ちず）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"map\".",
     "options": [
-      "now",
-      "map",
-      "red",
-      "egg"
+      "シャワー",
+      "地図",
+      "ハンカチ",
+      "宿題"
     ],
     "correctIndex": 1,
     "openjlpt_id": "ffa3dda331",
     "source": "OpenJLPT",
     "explanation": "ちず — map",
-    "distractor_ids": [
-      "ce75c75644",
-      "2dacb910b2",
-      "4d66739694"
+    "distractor_words": [
+      "シャワー",
+      "ハンカチ",
+      "宿題"
     ]
   },
   {
@@ -889,22 +889,22 @@
     "id": "jlpt-n5-vocab-039",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 御飯（ごはん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"cooked rice\".",
     "options": [
-      "cooked rice",
-      "boxed lunch",
-      "chicken meat",
-      "vegetable"
+      "御飯",
+      "頭",
+      "冷蔵庫",
+      "教室"
     ],
     "correctIndex": 0,
     "openjlpt_id": "a2694d259e",
     "source": "OpenJLPT",
     "explanation": "ごはん — cooked rice; meal",
-    "distractor_ids": [
-      "7a073616e5",
-      "3669c65744",
-      "936289666e"
+    "distractor_words": [
+      "頭",
+      "冷蔵庫",
+      "教室"
     ]
   },
   {
@@ -1112,22 +1112,22 @@
     "id": "jlpt-n5-vocab-048",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ちゃわん（ちゃわん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"rice bowl\".",
     "options": [
-      "rice bowl",
-      "chopsticks",
-      "a glass",
-      "a vase"
+      "ちゃわん",
+      "両親",
+      "お茶",
+      "角"
     ],
     "correctIndex": 0,
     "openjlpt_id": "3d12036023",
     "source": "OpenJLPT",
     "explanation": "ちゃわん — rice bowl",
-    "distractor_ids": [
-      "7ce7f7d305",
-      "2da7034c1e",
-      "749f78c9d1"
+    "distractor_words": [
+      "両親",
+      "お茶",
+      "角"
     ]
   },
   {
@@ -1205,22 +1205,22 @@
     "id": "jlpt-n5-vocab-052",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 降る（ふる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to fall (e.g. rain or snow)\".",
     "options": [
-      "to fall (e.g. rain or snow)",
-      "to take a photo or record a film",
-      "to come to a halt",
-      "to become cloudy"
+      "降る",
+      "曲る",
+      "なる",
+      "閉まる"
     ],
     "correctIndex": 0,
     "openjlpt_id": "5791e248f1",
     "source": "OpenJLPT",
     "explanation": "ふる — to fall (e.g. rain or snow)",
-    "distractor_ids": [
-      "4cc27797ba",
-      "9d1aa046d6",
-      "c34fdb6092"
+    "distractor_words": [
+      "曲る",
+      "なる",
+      "閉まる"
     ]
   },
   {
@@ -1254,66 +1254,66 @@
     "id": "jlpt-n5-vocab-054",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 新聞（しんぶん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"newspaper\".",
     "options": [
-      "postcard",
-      "newspaper",
-      "notebook",
-      "dictionary"
+      "箱",
+      "新聞",
+      "風",
+      "弟"
     ],
     "correctIndex": 1,
     "openjlpt_id": "b8317395af",
     "source": "OpenJLPT",
     "explanation": "しんぶん — newspaper",
-    "distractor_ids": [
-      "645e1e3b4d",
-      "278c1e0e04",
-      "8ec35978bd"
+    "distractor_words": [
+      "箱",
+      "風",
+      "弟"
     ]
   },
   {
     "id": "jlpt-n5-vocab-055",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 西（にし）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"west\".",
     "options": [
-      "east",
-      "south",
-      "north",
-      "west"
+      "ハンカチ",
+      "砂糖",
+      "曇り",
+      "西"
     ],
     "correctIndex": 3,
     "openjlpt_id": "436f1c3c65",
     "source": "OpenJLPT",
     "explanation": "にし — west",
-    "distractor_ids": [
-      "0a38c65004",
-      "84e465b526",
-      "fa320a51ea"
+    "distractor_words": [
+      "ハンカチ",
+      "砂糖",
+      "曇り"
     ]
   },
   {
     "id": "jlpt-n5-vocab-056",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 小さい（ちいさい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"little\".",
     "options": [
-      "little",
-      "narrow",
-      "round",
-      "heavy"
+      "小さい",
+      "少ない",
+      "安い",
+      "つまらない"
     ],
     "correctIndex": 0,
     "openjlpt_id": "d4779ac36c",
     "source": "OpenJLPT",
     "explanation": "ちいさい — little",
-    "distractor_ids": [
-      "d12ee2e932",
-      "ab36109960",
-      "cdfb776826"
+    "distractor_words": [
+      "少ない",
+      "安い",
+      "つまらない"
     ]
   },
   {
@@ -1342,22 +1342,22 @@
     "id": "jlpt-n5-vocab-058",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for お茶（おちゃ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"green tea\".",
     "options": [
-      "alcohol",
-      "coffee",
-      "water",
-      "green tea"
+      "しょうゆ",
+      "花瓶",
+      "家族",
+      "お茶"
     ],
     "correctIndex": 3,
     "openjlpt_id": "edca336b1f",
     "source": "OpenJLPT",
     "explanation": "おちゃ — green tea",
-    "distractor_ids": [
-      "f843b00173",
-      "67126059f1",
-      "69a792520f"
+    "distractor_words": [
+      "しょうゆ",
+      "花瓶",
+      "家族"
     ]
   },
   {
@@ -1496,44 +1496,44 @@
     "id": "jlpt-n5-vocab-065",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 皆さん（みなさん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"everyone\".",
     "options": [
-      "one person",
-      "two people",
-      "everyone",
-      "hospital"
+      "コーヒー",
+      "一緒",
+      "皆さん",
+      "グラム"
     ],
     "correctIndex": 2,
     "openjlpt_id": "d2b9c47656",
     "source": "OpenJLPT",
     "explanation": "みなさん — everyone",
-    "distractor_ids": [
-      "3fb1b70809",
-      "94c2076821",
-      "734d275fd9"
+    "distractor_words": [
+      "コーヒー",
+      "一緒",
+      "グラム"
     ]
   },
   {
     "id": "jlpt-n5-vocab-066",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 国（くに）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"country\".",
     "options": [
-      "country",
-      "village",
-      "stairs",
-      "mountain"
+      "国",
+      "切手",
+      "上",
+      "三日"
     ],
     "correctIndex": 0,
     "openjlpt_id": "b55dd305d1",
     "source": "OpenJLPT",
     "explanation": "くに — country",
-    "distractor_ids": [
-      "5028971b39",
-      "7cb27c411e",
-      "e8a5cbdf0a"
+    "distractor_words": [
+      "切手",
+      "上",
+      "三日"
     ]
   },
   {
@@ -1611,22 +1611,22 @@
     "id": "jlpt-n5-vocab-070",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 分かる（わかる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to be understood\".",
     "options": [
-      "to become cloudy",
-      "to take something",
-      "to come to a halt",
-      "to be understood"
+      "止まる",
+      "曲る",
+      "入る",
+      "分かる"
     ],
     "correctIndex": 3,
     "openjlpt_id": "ecee43eb04",
     "source": "OpenJLPT",
     "explanation": "わかる — to be understood",
-    "distractor_ids": [
-      "c34fdb6092",
-      "1313ed47fb",
-      "9d1aa046d6"
+    "distractor_words": [
+      "止まる",
+      "曲る",
+      "入る"
     ]
   },
   {
@@ -1726,88 +1726,88 @@
     "id": "jlpt-n5-vocab-075",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 吸う（すう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to smoke\".",
     "options": [
-      "to smoke",
-      "to learn",
-      "to wash",
-      "to differ"
+      "吸う",
+      "言う",
+      "買う",
+      "習う"
     ],
     "correctIndex": 0,
     "openjlpt_id": "e82727193e",
     "source": "OpenJLPT",
     "explanation": "すう — to smoke; to suck",
-    "distractor_ids": [
-      "a95b0a87ad",
-      "f8fa96946f",
-      "35e9881c22"
+    "distractor_words": [
+      "言う",
+      "買う",
+      "習う"
     ]
   },
   {
     "id": "jlpt-n5-vocab-076",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 締める（しめる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to tie\".",
     "options": [
-      "to tie",
-      "to eat",
-      "to see",
-      "to open"
+      "締める",
+      "かける",
+      "あびる",
+      "つける"
     ],
     "correctIndex": 0,
     "openjlpt_id": "8e6c15bef9",
     "source": "OpenJLPT",
     "explanation": "しめる — to tie",
-    "distractor_ids": [
-      "86f67e2dc3",
-      "85b37b6884",
-      "321963ed35"
+    "distractor_words": [
+      "かける",
+      "あびる",
+      "つける"
     ]
   },
   {
     "id": "jlpt-n5-vocab-077",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 一昨年（おととし）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"year before last\".",
     "options": [
-      "next month",
-      "year before last",
-      "this week",
-      "department store"
+      "冬",
+      "一昨年",
+      "来週",
+      "一昨日"
     ],
     "correctIndex": 1,
     "openjlpt_id": "b75778f0ce",
     "source": "OpenJLPT",
     "explanation": "おととし — year before last",
-    "distractor_ids": [
-      "61fd50f12e",
-      "7a27eadef1",
-      "0144505953"
+    "distractor_words": [
+      "冬",
+      "来週",
+      "一昨日"
     ]
   },
   {
     "id": "jlpt-n5-vocab-078",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for そば（そば）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"near\".",
     "options": [
-      "below",
-      "middle",
-      "near",
-      "before"
+      "二人",
+      "おまわりさん",
+      "そば",
+      "二十日"
     ],
     "correctIndex": 2,
     "openjlpt_id": "38c854e97f",
     "source": "OpenJLPT",
     "explanation": "そば — near; beside",
-    "distractor_ids": [
-      "dd36cae3a9",
-      "5d32281da9",
-      "319e218950"
+    "distractor_words": [
+      "二人",
+      "おまわりさん",
+      "二十日"
     ]
   },
   {
@@ -2000,22 +2000,22 @@
     "id": "jlpt-n5-vocab-087",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 零（れい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"zero\".",
     "options": [
-      "area",
-      "taxi",
-      "zero",
-      "bird"
+      "学校",
+      "お菓子",
+      "零",
+      "妹"
     ],
     "correctIndex": 2,
     "openjlpt_id": "92b3bb727e",
     "source": "OpenJLPT",
     "explanation": "れい — zero",
-    "distractor_ids": [
-      "71c372d7b2",
-      "2d5a93eb11",
-      "7e4fccba7f"
+    "distractor_words": [
+      "学校",
+      "お菓子",
+      "妹"
     ]
   },
   {
@@ -2240,22 +2240,22 @@
     "id": "jlpt-n5-vocab-097",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ポスト（ポスト）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"post\".",
     "options": [
-      "word",
-      "beef",
-      "room",
-      "post"
+      "犬",
+      "交番",
+      "人",
+      "ポスト"
     ],
     "correctIndex": 3,
     "openjlpt_id": "2dbe65ee1d",
     "source": "OpenJLPT",
     "explanation": "ポスト — post",
-    "distractor_ids": [
-      "491cfa69be",
-      "b4faf372f3",
-      "e78074927c"
+    "distractor_words": [
+      "犬",
+      "交番",
+      "人"
     ]
   },
   {
@@ -2311,22 +2311,22 @@
     "id": "jlpt-n5-vocab-100",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 手（て）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"hand\".",
     "options": [
-      "hand",
-      "body",
-      "nose",
-      "foot"
+      "手",
+      "魚",
+      "デパート",
+      "犬"
     ],
     "correctIndex": 0,
     "openjlpt_id": "5b9670420a",
     "source": "OpenJLPT",
     "explanation": "て — hand",
-    "distractor_ids": [
-      "a556e5edce",
-      "8b5843f7fb",
-      "27df3d5802"
+    "distractor_words": [
+      "魚",
+      "デパート",
+      "犬"
     ]
   },
   {
@@ -2426,22 +2426,22 @@
     "id": "jlpt-n5-vocab-105",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 初め（はじめ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"beginning\".",
     "options": [
-      "last week",
-      "beginning",
-      "nine days",
-      "aeroplane"
+      "毎晩",
+      "初め",
+      "日曜日",
+      "春"
     ],
     "correctIndex": 1,
     "openjlpt_id": "e5b36d7b24",
     "source": "OpenJLPT",
     "explanation": "はじめ — beginning",
-    "distractor_ids": [
-      "b8c4cd80db",
-      "f114f6f499",
-      "a81612169c"
+    "distractor_words": [
+      "毎晩",
+      "日曜日",
+      "春"
     ]
   },
   {
@@ -2492,22 +2492,22 @@
     "id": "jlpt-n5-vocab-108",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for お菓子（おかし）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"sweets\".",
     "options": [
-      "butter",
-      "sweets",
-      "sugar",
-      "salt"
+      "ズボン",
+      "お菓子",
+      "たて",
+      "コート"
     ],
     "correctIndex": 1,
     "openjlpt_id": "669019c625",
     "source": "OpenJLPT",
     "explanation": "おかし — sweets; candy",
-    "distractor_ids": [
-      "4385616659",
-      "8af5030b7a",
-      "b366a3d677"
+    "distractor_words": [
+      "ズボン",
+      "たて",
+      "コート"
     ]
   },
   {
@@ -2688,22 +2688,22 @@
     "id": "jlpt-n5-vocab-116",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ズボン（ズボン）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"trousers\".",
     "options": [
-      "trousers",
-      "slippers",
-      "sweater",
-      "socks"
+      "ズボン",
+      "時間",
+      "駅",
+      "シャツ"
     ],
     "correctIndex": 0,
     "openjlpt_id": "10fe0704ca",
     "source": "OpenJLPT",
     "explanation": "ズボン — trousers",
-    "distractor_ids": [
-      "508131fe89",
-      "4b0b49a42d",
-      "20a1278928"
+    "distractor_words": [
+      "時間",
+      "駅",
+      "シャツ"
     ]
   },
   {
@@ -2759,22 +2759,22 @@
     "id": "jlpt-n5-vocab-119",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 川（かわ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"river\".",
     "options": [
-      "garden",
-      "bridge",
-      "river",
-      "stairs"
+      "スカート",
+      "入口",
+      "川",
+      "お金"
     ],
     "correctIndex": 2,
     "openjlpt_id": "bcf12e002d",
     "source": "OpenJLPT",
     "explanation": "かわ — river",
-    "distractor_ids": [
-      "9ef6c9d703",
-      "8f663254b0",
-      "7cb27c411e"
+    "distractor_words": [
+      "スカート",
+      "入口",
+      "お金"
     ]
   },
   {
@@ -2879,22 +2879,22 @@
     "id": "jlpt-n5-vocab-124",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 少ない（すくない）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"a few\".",
     "options": [
-      "a few",
-      "black",
-      "sweet",
-      "cheap"
+      "少ない",
+      "暖かい",
+      "涼しい",
+      "難しい"
     ],
     "correctIndex": 0,
     "openjlpt_id": "0d38b01113",
     "source": "OpenJLPT",
     "explanation": "すくない — a few",
-    "distractor_ids": [
-      "5e5300cf62",
-      "4afffe5811",
-      "33b86212ca"
+    "distractor_words": [
+      "暖かい",
+      "涼しい",
+      "難しい"
     ]
   },
   {
@@ -2928,22 +2928,22 @@
     "id": "jlpt-n5-vocab-126",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for タクシー（タクシー）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"taxi\".",
     "options": [
-      "bus",
-      "taxi",
-      "car",
-      "bicycle"
+      "戸",
+      "タクシー",
+      "電車",
+      "本棚"
     ],
     "correctIndex": 1,
     "openjlpt_id": "2d5a93eb11",
     "source": "OpenJLPT",
     "explanation": "タクシー — taxi",
-    "distractor_ids": [
-      "bd7df6c7a2",
-      "d6b85573f3",
-      "ebf194a316"
+    "distractor_words": [
+      "戸",
+      "電車",
+      "本棚"
     ]
   },
   {
@@ -3190,44 +3190,44 @@
     "id": "jlpt-n5-vocab-137",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 動物（どうぶつ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"animal\".",
     "options": [
-      "fish",
-      "animal",
-      "bird",
-      "pet"
+      "手",
+      "動物",
+      "飛行機",
+      "町"
     ],
     "correctIndex": 1,
     "openjlpt_id": "03d03cf25d",
     "source": "OpenJLPT",
     "explanation": "どうぶつ — animal",
-    "distractor_ids": [
-      "dbd7cd319c",
-      "7e4fccba7f",
-      "db38ebd955"
+    "distractor_words": [
+      "手",
+      "飛行機",
+      "町"
     ]
   },
   {
     "id": "jlpt-n5-vocab-138",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 欲しい（ほしい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"want\".",
     "options": [
-      "easy",
-      "thin",
-      "near",
-      "want"
+      "カメラ",
+      "そうして",
+      "十",
+      "欲しい"
     ],
     "correctIndex": 3,
     "openjlpt_id": "418493d941",
     "source": "OpenJLPT",
     "explanation": "ほしい — want",
-    "distractor_ids": [
-      "ead1ae2736",
-      "d2b2316e45",
-      "a21ba677f2"
+    "distractor_words": [
+      "カメラ",
+      "そうして",
+      "十"
     ]
   },
   {
@@ -3332,66 +3332,66 @@
     "id": "jlpt-n5-vocab-143",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 赤（あか）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"red\".",
     "options": [
-      "blue",
-      "red",
-      "black",
-      "white"
+      "黒",
+      "赤",
+      "ほか",
+      "大勢"
     ],
     "correctIndex": 1,
     "openjlpt_id": "2dacb910b2",
     "source": "OpenJLPT",
     "explanation": "あか — red",
-    "distractor_ids": [
-      "ebec658463",
-      "3c32cfb08a",
-      "98eace7008"
+    "distractor_words": [
+      "黒",
+      "ほか",
+      "大勢"
     ]
   },
   {
     "id": "jlpt-n5-vocab-144",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for コップ（コップ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"a glass\".",
     "options": [
-      "a vase",
-      "rice bowl",
-      "spoon",
-      "a glass"
+      "鶏肉",
+      "スリッパ",
+      "横",
+      "コップ"
     ],
     "correctIndex": 3,
     "openjlpt_id": "2da7034c1e",
     "source": "OpenJLPT",
     "explanation": "コップ — a glass",
-    "distractor_ids": [
-      "749f78c9d1",
-      "3d12036023",
-      "938a169f6c"
+    "distractor_words": [
+      "鶏肉",
+      "スリッパ",
+      "横"
     ]
   },
   {
     "id": "jlpt-n5-vocab-145",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for たて（たて）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"length\".",
     "options": [
-      "record",
-      "length",
-      "friend",
-      "wallet"
+      "零",
+      "たて",
+      "誕生日",
+      "手紙"
     ],
     "correctIndex": 1,
     "openjlpt_id": "e7ca1b2fd5",
     "source": "OpenJLPT",
     "explanation": "たて — length; height",
-    "distractor_ids": [
-      "0455201fe6",
-      "72c525f37a",
-      "a96e3a2b33"
+    "distractor_words": [
+      "零",
+      "誕生日",
+      "手紙"
     ]
   },
   {
@@ -3486,22 +3486,22 @@
     "id": "jlpt-n5-vocab-150",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for みんな（みんな）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"everyone\".",
     "options": [
-      "everyone",
-      "one person",
-      "two people",
-      "homework"
+      "みんな",
+      "楽しい",
+      "誕生日",
+      "九"
     ],
     "correctIndex": 0,
     "openjlpt_id": "2676514561",
     "source": "OpenJLPT",
     "explanation": "みんな — everyone",
-    "distractor_ids": [
-      "3fb1b70809",
-      "94c2076821",
-      "4daa103d7d"
+    "distractor_words": [
+      "楽しい",
+      "誕生日",
+      "九"
     ]
   },
   {
@@ -3574,22 +3574,22 @@
     "id": "jlpt-n5-vocab-154",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 撮る（とる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to take a photo or record a film\".",
     "options": [
-      "to fall (e.g. rain or snow)",
-      "to take a photo or record a film",
-      "to go back",
-      "to cut"
+      "作る",
+      "撮る",
+      "売る",
+      "知る"
     ],
     "correctIndex": 1,
     "openjlpt_id": "4cc27797ba",
     "source": "OpenJLPT",
     "explanation": "とる — to take a photo or record a film",
-    "distractor_ids": [
-      "5791e248f1",
-      "1d22f1d023",
-      "cf23f5fba1"
+    "distractor_words": [
+      "作る",
+      "売る",
+      "知る"
     ]
   },
   {
@@ -3623,22 +3623,22 @@
     "id": "jlpt-n5-vocab-156",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for おばあさん（おばあさん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"grandmother\".",
     "options": [
-      "grandmother",
-      "both parents",
-      "younger brother",
-      "(honorable) wife"
+      "おばあさん",
+      "靴下",
+      "色",
+      "問題"
     ],
     "correctIndex": 0,
     "openjlpt_id": "12d9487797",
     "source": "OpenJLPT",
     "explanation": "おばあさん — grandmother; female senior-citizen",
-    "distractor_ids": [
-      "0139a208fe",
-      "db32745bbc",
-      "6c4661d672"
+    "distractor_words": [
+      "靴下",
+      "色",
+      "問題"
     ]
   },
   {
@@ -3672,22 +3672,22 @@
     "id": "jlpt-n5-vocab-158",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 同じ（おなじ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"same\".",
     "options": [
-      "hate",
-      "many",
-      "truth",
-      "same"
+      "角",
+      "暑い",
+      "手",
+      "同じ"
     ],
     "correctIndex": 3,
     "openjlpt_id": "7c134ec812",
     "source": "OpenJLPT",
     "explanation": "おなじ — same",
-    "distractor_ids": [
-      "d106dac023",
-      "a7c72d9bb1",
-      "849baaf2c3"
+    "distractor_words": [
+      "角",
+      "暑い",
+      "手"
     ]
   },
   {
@@ -3716,44 +3716,44 @@
     "id": "jlpt-n5-vocab-160",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for いろいろ（いろいろ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"various\".",
     "options": [
-      "strong",
-      "various",
-      "splendid",
-      "pretty"
+      "好き",
+      "いろいろ",
+      "旅行",
+      "村"
     ],
     "correctIndex": 1,
     "openjlpt_id": "f74dd1ee9a",
     "source": "OpenJLPT",
     "explanation": "いろいろ — various",
-    "distractor_ids": [
-      "50525927ee",
-      "a45af4ed89",
-      "43cd9825f0"
+    "distractor_words": [
+      "好き",
+      "旅行",
+      "村"
     ]
   },
   {
     "id": "jlpt-n5-vocab-161",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 口（くち）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"mouth\".",
     "options": [
-      "tooth",
-      "hand",
-      "mouth",
-      "height"
+      "果物",
+      "ギター",
+      "口",
+      "スプーン"
     ],
     "correctIndex": 2,
     "openjlpt_id": "a123a147d7",
     "source": "OpenJLPT",
     "explanation": "くち — mouth; opening",
-    "distractor_ids": [
-      "390ac6443d",
-      "5b9670420a",
-      "898b067287"
+    "distractor_words": [
+      "果物",
+      "ギター",
+      "スプーン"
     ]
   },
   {
@@ -3995,22 +3995,22 @@
     "id": "jlpt-n5-vocab-172",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 三日（みっか）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"three days\".",
     "options": [
-      "entry hall",
-      "last night",
-      "three days",
-      "afterwards"
+      "灰皿",
+      "地図",
+      "三日",
+      "アパート"
     ],
     "correctIndex": 2,
     "openjlpt_id": "1713d0bbe8",
     "source": "OpenJLPT",
     "explanation": "みっか — three days; third day of the month",
-    "distractor_ids": [
-      "2e1642b248",
-      "39fff8fc4b",
-      "4f134c9b38"
+    "distractor_words": [
+      "灰皿",
+      "地図",
+      "アパート"
     ]
   },
   {
@@ -4110,22 +4110,22 @@
     "id": "jlpt-n5-vocab-177",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 取る（とる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to take something\".",
     "options": [
-      "to come to a halt",
-      "to be understood",
-      "to take something",
-      "to become cloudy"
+      "作る",
+      "知る",
+      "取る",
+      "撮る"
     ],
     "correctIndex": 2,
     "openjlpt_id": "1313ed47fb",
     "source": "OpenJLPT",
     "explanation": "とる — to take something",
-    "distractor_ids": [
-      "9d1aa046d6",
-      "ecee43eb04",
-      "c34fdb6092"
+    "distractor_words": [
+      "作る",
+      "知る",
+      "撮る"
     ]
   },
   {
@@ -4154,22 +4154,22 @@
     "id": "jlpt-n5-vocab-179",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for あの（あの）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"that over there\".",
     "options": [
-      "little",
-      "which",
-      "that over there",
-      "such"
+      "どの",
+      "こんな",
+      "あの",
+      "大きな"
     ],
     "correctIndex": 2,
     "openjlpt_id": "ac4706068b",
     "source": "OpenJLPT",
     "explanation": "あの — that over there",
-    "distractor_ids": [
-      "38a8411ec3",
-      "cd4b8c6381",
-      "e1978f90df"
+    "distractor_words": [
+      "どの",
+      "こんな",
+      "大きな"
     ]
   },
   {
@@ -4220,22 +4220,22 @@
     "id": "jlpt-n5-vocab-182",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 昼（ひる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"noon\".",
     "options": [
-      "noon",
-      "evening",
-      "morning",
-      "afternoon"
+      "昼",
+      "鼻",
+      "ラジオ",
+      "猫"
     ],
     "correctIndex": 0,
     "openjlpt_id": "5d7a8d133b",
     "source": "OpenJLPT",
     "explanation": "ひる — noon; daytime",
-    "distractor_ids": [
-      "1a0aec6793",
-      "c92dbe626a",
-      "9a7c962266"
+    "distractor_words": [
+      "鼻",
+      "ラジオ",
+      "猫"
     ]
   },
   {
@@ -4286,22 +4286,22 @@
     "id": "jlpt-n5-vocab-185",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 誕生日（たんじょうび）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"birthday\".",
     "options": [
-      "sentence",
-      "birthday",
-      "six days",
-      "to clean"
+      "ドア",
+      "誕生日",
+      "スプーン",
+      "ラジオ"
     ],
     "correctIndex": 1,
     "openjlpt_id": "2e610178ae",
     "source": "OpenJLPT",
     "explanation": "たんじょうび — birthday",
-    "distractor_ids": [
-      "79ddbb2b98",
-      "bf44ddad08",
-      "501df34d31"
+    "distractor_words": [
+      "ドア",
+      "スプーン",
+      "ラジオ"
     ]
   },
   {
@@ -4352,22 +4352,22 @@
     "id": "jlpt-n5-vocab-188",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 冷蔵庫（れいぞうこ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"refrigerator\".",
     "options": [
-      "evening meal",
-      "fountain pen",
-      "refrigerator",
-      "intersection"
+      "スポーツ",
+      "帽子",
+      "冷蔵庫",
+      "猫"
     ],
     "correctIndex": 2,
     "openjlpt_id": "f7a15687a1",
     "source": "OpenJLPT",
     "explanation": "れいぞうこ — refrigerator",
-    "distractor_ids": [
-      "246b5ae84d",
-      "6318b0423a",
-      "8699b8bec2"
+    "distractor_words": [
+      "スポーツ",
+      "帽子",
+      "猫"
     ]
   },
   {
@@ -4401,44 +4401,44 @@
     "id": "jlpt-n5-vocab-190",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for あっち（あっち）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"over there\".",
     "options": [
-      "(humble) I",
-      "over there",
-      "which of two",
-      "oneself"
+      "あれ",
+      "あっち",
+      "誰",
+      "どなた"
     ],
     "correctIndex": 1,
     "openjlpt_id": "60dd63379e",
     "source": "OpenJLPT",
     "explanation": "あっち — over there",
-    "distractor_ids": [
-      "d5c2e69813",
-      "5480c153dc",
-      "995a632b12"
+    "distractor_words": [
+      "あれ",
+      "誰",
+      "どなた"
     ]
   },
   {
     "id": "jlpt-n5-vocab-191",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 答える（こたえる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to answer\".",
     "options": [
-      "to answer",
-      "to borrow",
-      "to appear",
-      "to put in"
+      "答える",
+      "寝る",
+      "できる",
+      "疲れる"
     ],
     "correctIndex": 0,
     "openjlpt_id": "d5d8c608aa",
     "source": "OpenJLPT",
     "explanation": "こたえる — to answer",
-    "distractor_ids": [
-      "8cd440a181",
-      "5ef4f7dde9",
-      "6d824d5110"
+    "distractor_words": [
+      "寝る",
+      "できる",
+      "疲れる"
     ]
   },
   {
@@ -4587,22 +4587,22 @@
     "id": "jlpt-n5-vocab-198",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 無くす（なくす）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to lose something\".",
     "options": [
-      "to return something",
-      "to stretch out hands",
-      "to erase",
-      "to lose something"
+      "出す",
+      "話す",
+      "渡す",
+      "無くす"
     ],
     "correctIndex": 3,
     "openjlpt_id": "04015c3825",
     "source": "OpenJLPT",
     "explanation": "なくす — to lose something",
-    "distractor_ids": [
-      "8ea4b03d7f",
-      "4e2aefb855",
-      "19f270c68f"
+    "distractor_words": [
+      "出す",
+      "話す",
+      "渡す"
     ]
   },
   {
@@ -4729,22 +4729,22 @@
     "id": "jlpt-n5-vocab-204",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 千（せん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"thousand\".",
     "options": [
-      "hundred",
-      "eight",
-      "seven",
-      "thousand"
+      "六つ",
+      "八",
+      "九つ",
+      "千"
     ],
     "correctIndex": 3,
     "openjlpt_id": "1729d60f09",
     "source": "OpenJLPT",
     "explanation": "せん — thousand",
-    "distractor_ids": [
-      "13696bc9b5",
-      "6eeff514e0",
-      "988db98632"
+    "distractor_words": [
+      "六つ",
+      "八",
+      "九つ"
     ]
   },
   {
@@ -4778,22 +4778,22 @@
     "id": "jlpt-n5-vocab-206",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for こんばんは（こんばんは）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"good evening\".",
     "options": [
-      "Thank you",
-      "well…",
-      "good evening",
-      "yes"
+      "どうも",
+      "さようなら",
+      "こんばんは",
+      "おはよう"
     ],
     "correctIndex": 2,
     "openjlpt_id": "6c0551dd8a",
     "source": "OpenJLPT",
     "explanation": "こんばんは — good evening",
-    "distractor_ids": [
-      "93461820fe",
-      "7ba7ba2434",
-      "542f39c93d"
+    "distractor_words": [
+      "どうも",
+      "さようなら",
+      "おはよう"
     ]
   },
   {
@@ -4822,22 +4822,22 @@
     "id": "jlpt-n5-vocab-208",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for できる（できる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to be able to\".",
     "options": [
-      "to get tired",
-      "to go to bed",
-      "to disappear",
-      "to be able to"
+      "寝る",
+      "晴れる",
+      "疲れる",
+      "できる"
     ],
     "correctIndex": 3,
     "openjlpt_id": "69d0d632fa",
     "source": "OpenJLPT",
     "explanation": "できる — to be able to",
-    "distractor_ids": [
-      "156f17113e",
-      "0c6e923ef9",
-      "6030b50276"
+    "distractor_words": [
+      "寝る",
+      "晴れる",
+      "疲れる"
     ]
   },
   {
@@ -4893,44 +4893,44 @@
     "id": "jlpt-n5-vocab-211",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 速い（はやい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"quick\".",
     "options": [
-      "black",
-      "short",
-      "noisy",
-      "quick"
+      "安い",
+      "長い",
+      "冷たい",
+      "速い"
     ],
     "correctIndex": 3,
     "openjlpt_id": "406d15f6e9",
     "source": "OpenJLPT",
     "explanation": "はやい — quick",
-    "distractor_ids": [
-      "5e5300cf62",
-      "e25cf6ed2f",
-      "7ecfe0d248"
+    "distractor_words": [
+      "安い",
+      "長い",
+      "冷たい"
     ]
   },
   {
     "id": "jlpt-n5-vocab-212",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 何（なん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"what\".",
     "options": [
-      "this",
-      "what",
-      "here",
-      "when"
+      "あなた",
+      "何",
+      "あっち",
+      "そっち"
     ],
     "correctIndex": 1,
     "openjlpt_id": "558866ef86",
     "source": "OpenJLPT",
     "explanation": "なん — what",
-    "distractor_ids": [
-      "6313cc9cb5",
-      "05123676c2",
-      "fac6fc0838"
+    "distractor_words": [
+      "あなた",
+      "あっち",
+      "そっち"
     ]
   },
   {
@@ -5003,22 +5003,22 @@
     "id": "jlpt-n5-vocab-216",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 甘い（あまい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"sweet\".",
     "options": [
-      "spicy",
-      "warm",
-      "sweet",
-      "delicious"
+      "暖かい",
+      "遠い",
+      "甘い",
+      "安い"
     ],
     "correctIndex": 2,
     "openjlpt_id": "4afffe5811",
     "source": "OpenJLPT",
     "explanation": "あまい — sweet",
-    "distractor_ids": [
-      "d2546ac97b",
-      "f665c2128a",
-      "7f02ae8fa1"
+    "distractor_words": [
+      "暖かい",
+      "遠い",
+      "安い"
     ]
   },
   {
@@ -5123,44 +5123,44 @@
     "id": "jlpt-n5-vocab-221",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 悪い（わるい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"bad\".",
     "options": [
-      "fat",
-      "far",
-      "bad",
-      "hot"
+      "暖かい",
+      "狭い",
+      "悪い",
+      "熱い"
     ],
     "correctIndex": 2,
     "openjlpt_id": "13b6dbec03",
     "source": "OpenJLPT",
     "explanation": "わるい — bad",
-    "distractor_ids": [
-      "4162724f9a",
-      "f840779b9e",
-      "7b4aecdf7b"
+    "distractor_words": [
+      "暖かい",
+      "狭い",
+      "熱い"
     ]
   },
   {
     "id": "jlpt-n5-vocab-222",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 前（まえ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"before\".",
     "options": [
-      "behind",
-      "before",
-      "beside",
-      "middle"
+      "交差点",
+      "前",
+      "箱",
+      "奥さん"
     ],
     "correctIndex": 1,
     "openjlpt_id": "319e218950",
     "source": "OpenJLPT",
     "explanation": "まえ — before",
-    "distractor_ids": [
-      "93bdc81dd9",
-      "4cb7c969c4",
-      "5d32281da9"
+    "distractor_words": [
+      "交差点",
+      "箱",
+      "奥さん"
     ]
   },
   {
@@ -5194,22 +5194,22 @@
     "id": "jlpt-n5-vocab-224",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ここ（ここ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"here\".",
     "options": [
-      "that",
-      "here",
-      "what",
-      "when"
+      "私",
+      "ここ",
+      "どれ",
+      "あっち"
     ],
     "correctIndex": 1,
     "openjlpt_id": "05123676c2",
     "source": "OpenJLPT",
     "explanation": "ここ — here",
-    "distractor_ids": [
-      "79d922e359",
-      "558866ef86",
-      "fac6fc0838"
+    "distractor_words": [
+      "私",
+      "どれ",
+      "あっち"
     ]
   },
   {
@@ -5238,22 +5238,22 @@
     "id": "jlpt-n5-vocab-226",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 玄関（げんかん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"entry hall\".",
     "options": [
-      "apartment",
-      "entry hall",
-      "household",
-      "bathroom"
+      "鳥",
+      "玄関",
+      "クラス",
+      "年"
     ],
     "correctIndex": 1,
     "openjlpt_id": "2e1642b248",
     "source": "OpenJLPT",
     "explanation": "げんかん — entry hall",
-    "distractor_ids": [
-      "0cf05b3a0d",
-      "66eeeb818b",
-      "75a36b034c"
+    "distractor_words": [
+      "鳥",
+      "クラス",
+      "年"
     ]
   },
   {
@@ -5282,22 +5282,22 @@
     "id": "jlpt-n5-vocab-228",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for テープ（テープ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"tape\".",
     "options": [
-      "watch",
-      "radio",
-      "record",
-      "tape"
+      "階段",
+      "飛行機",
+      "川",
+      "テープ"
     ],
     "correctIndex": 3,
     "openjlpt_id": "0cf2b43e9c",
     "source": "OpenJLPT",
     "explanation": "テープ — tape",
-    "distractor_ids": [
-      "e3ad76810f",
-      "670f2dd0dc",
-      "0455201fe6"
+    "distractor_words": [
+      "階段",
+      "飛行機",
+      "川"
     ]
   },
   {
@@ -5326,44 +5326,44 @@
     "id": "jlpt-n5-vocab-230",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 秋（あき）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"autumn\".",
     "options": [
-      "spring",
-      "winter",
-      "autumn",
-      "summer"
+      "来月",
+      "土曜日",
+      "秋",
+      "いくら"
     ],
     "correctIndex": 2,
     "openjlpt_id": "8dc7006bda",
     "source": "OpenJLPT",
     "explanation": "あき — autumn",
-    "distractor_ids": [
-      "f16244c585",
-      "eb9acca7ba",
-      "641ddbf693"
+    "distractor_words": [
+      "来月",
+      "土曜日",
+      "いくら"
     ]
   },
   {
     "id": "jlpt-n5-vocab-231",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 太い（ふとい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"fat\".",
     "options": [
-      "big",
-      "fat",
-      "far",
-      "thin"
+      "難しい",
+      "太い",
+      "遠い",
+      "暗い"
     ],
     "correctIndex": 1,
     "openjlpt_id": "4162724f9a",
     "source": "OpenJLPT",
     "explanation": "ふとい — fat",
-    "distractor_ids": [
-      "8fa5a63fc7",
-      "f840779b9e",
-      "785adc4f9d"
+    "distractor_words": [
+      "難しい",
+      "遠い",
+      "暗い"
     ]
   },
   {
@@ -5419,22 +5419,22 @@
     "id": "jlpt-n5-vocab-234",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 晴れる（はれる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to be sunny\".",
     "options": [
-      "to remember",
-      "to be sunny",
-      "to go to bed",
-      "to get off"
+      "疲れる",
+      "晴れる",
+      "答える",
+      "できる"
     ],
     "correctIndex": 1,
     "openjlpt_id": "3be88666ba",
     "source": "OpenJLPT",
     "explanation": "はれる — to be sunny",
-    "distractor_ids": [
-      "dad2d16220",
-      "0c6e923ef9",
-      "ae00442122"
+    "distractor_words": [
+      "疲れる",
+      "答える",
+      "できる"
     ]
   },
   {
@@ -5463,22 +5463,22 @@
     "id": "jlpt-n5-vocab-236",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for おなか（おなか）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"stomach\".",
     "options": [
-      "height",
-      "tooth",
-      "stomach",
-      "mouth"
+      "上着",
+      "休み",
+      "おなか",
+      "お父さん"
     ],
     "correctIndex": 2,
     "openjlpt_id": "3707072a6b",
     "source": "OpenJLPT",
     "explanation": "おなか — stomach",
-    "distractor_ids": [
-      "898b067287",
-      "390ac6443d",
-      "a123a147d7"
+    "distractor_words": [
+      "上着",
+      "休み",
+      "お父さん"
     ]
   },
   {
@@ -5512,44 +5512,44 @@
     "id": "jlpt-n5-vocab-238",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 私（わたくし）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"(humble) I\".",
     "options": [
-      "oneself",
-      "(humble) I",
-      "you",
-      "who"
+      "自分",
+      "私",
+      "あなた",
+      "そっち"
     ],
     "correctIndex": 1,
     "openjlpt_id": "d5c2e69813",
     "source": "OpenJLPT",
     "explanation": "わたくし — (humble) I; myself",
-    "distractor_ids": [
-      "995a632b12",
-      "afdf384f68",
-      "3d2ca62c5f"
+    "distractor_words": [
+      "自分",
+      "あなた",
+      "そっち"
     ]
   },
   {
     "id": "jlpt-n5-vocab-239",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for こっち（こっち）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"this person or way\".",
     "options": [
-      "which (of three or more)",
-      "over there",
-      "this person or way",
-      "(humble) I"
+      "誰",
+      "あっち",
+      "こっち",
+      "それ"
     ],
     "correctIndex": 2,
     "openjlpt_id": "be9b8bcb5e",
     "source": "OpenJLPT",
     "explanation": "こっち — this person or way",
-    "distractor_ids": [
-      "b21477c7db",
-      "60dd63379e",
-      "d5c2e69813"
+    "distractor_words": [
+      "誰",
+      "あっち",
+      "それ"
     ]
   },
   {
@@ -5583,22 +5583,22 @@
     "id": "jlpt-n5-vocab-241",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 来る（くる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to come\".",
     "options": [
-      "to need",
-      "to come",
-      "to rest",
-      "to meet"
+      "交番",
+      "来る",
+      "皆さん",
+      "練習"
     ],
     "correctIndex": 1,
     "openjlpt_id": "2e2abd26ca",
     "source": "OpenJLPT",
     "explanation": "くる — to come",
-    "distractor_ids": [
-      "7a84208708",
-      "3e3efcb45f",
-      "ada066edfd"
+    "distractor_words": [
+      "交番",
+      "皆さん",
+      "練習"
     ]
   },
   {
@@ -5632,88 +5632,88 @@
     "id": "jlpt-n5-vocab-243",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 質問（しつもん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"question\".",
     "options": [
-      "meaning",
-      "problem",
-      "number",
-      "question"
+      "夕方",
+      "男の子",
+      "学校",
+      "質問"
     ],
     "correctIndex": 3,
     "openjlpt_id": "2c5c99977c",
     "source": "OpenJLPT",
     "explanation": "しつもん — question",
-    "distractor_ids": [
-      "cb29ccdd2a",
-      "4f0f6b6ae7",
-      "67775e3b25"
+    "distractor_words": [
+      "夕方",
+      "男の子",
+      "学校"
     ]
   },
   {
     "id": "jlpt-n5-vocab-244",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 作る（つくる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to make\".",
     "options": [
-      "to need",
-      "to make",
-      "to sell",
-      "to turn"
+      "取る",
+      "作る",
+      "売る",
+      "撮る"
     ],
     "correctIndex": 1,
     "openjlpt_id": "6e922a750e",
     "source": "OpenJLPT",
     "explanation": "つくる — to make",
-    "distractor_ids": [
-      "7a84208708",
-      "f7e1da43df",
-      "ae3e0a705f"
+    "distractor_words": [
+      "取る",
+      "売る",
+      "撮る"
     ]
   },
   {
     "id": "jlpt-n5-vocab-245",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 違う（ちがう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to differ\".",
     "options": [
-      "to learn",
-      "to smoke",
-      "to differ",
-      "to wash"
+      "会う",
+      "口",
+      "違う",
+      "いる"
     ],
     "correctIndex": 2,
     "openjlpt_id": "35e9881c22",
     "source": "OpenJLPT",
     "explanation": "ちがう — to differ",
-    "distractor_ids": [
-      "a95b0a87ad",
-      "e82727193e",
-      "f8fa96946f"
+    "distractor_words": [
+      "会う",
+      "口",
+      "いる"
     ]
   },
   {
     "id": "jlpt-n5-vocab-246",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for そうして（そうして）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"and\".",
     "options": [
-      "and",
-      "but",
-      "big",
-      "eye"
+      "そうして",
+      "しかし",
+      "じゃ",
+      "でも"
     ],
     "correctIndex": 0,
     "openjlpt_id": "e75777d218",
     "source": "OpenJLPT",
     "explanation": "そうして — and",
-    "distractor_ids": [
-      "3f71089c32",
-      "3a2de0afca",
-      "ae534d4ca8"
+    "distractor_words": [
+      "しかし",
+      "じゃ",
+      "でも"
     ]
   },
   {
@@ -5769,44 +5769,44 @@
     "id": "jlpt-n5-vocab-249",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 寒い（さむい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"cold\".",
     "options": [
-      "cold",
-      "warm",
-      "bright",
-      "gloomy"
+      "寒い",
+      "若い",
+      "明るい",
+      "忙しい"
     ],
     "correctIndex": 0,
     "openjlpt_id": "688bc67044",
     "source": "OpenJLPT",
     "explanation": "さむい — cold",
-    "distractor_ids": [
-      "f665c2128a",
-      "91987ae840",
-      "01a0587b49"
+    "distractor_words": [
+      "若い",
+      "明るい",
+      "忙しい"
     ]
   },
   {
     "id": "jlpt-n5-vocab-250",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for まだ（まだ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"yet\".",
     "options": [
-      "how",
-      "few",
-      "very",
-      "yet"
+      "たぶん",
+      "また",
+      "ちょうど",
+      "まだ"
     ],
     "correctIndex": 3,
     "openjlpt_id": "6a7163f5f7",
     "source": "OpenJLPT",
     "explanation": "まだ — yet; still",
-    "distractor_ids": [
-      "a3f296ad9a",
-      "c373555102",
-      "e04372c490"
+    "distractor_words": [
+      "たぶん",
+      "また",
+      "ちょうど"
     ]
   },
   {
@@ -5982,22 +5982,22 @@
     "id": "jlpt-n5-vocab-258",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 寝る（ねる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to go to bed\".",
     "options": [
-      "to disappear",
-      "to get tired",
-      "to go to bed",
-      "to be sunny"
+      "疲れる",
+      "答える",
+      "寝る",
+      "できる"
     ],
     "correctIndex": 2,
     "openjlpt_id": "0c6e923ef9",
     "source": "OpenJLPT",
     "explanation": "ねる — to go to bed; to sleep",
-    "distractor_ids": [
-      "6030b50276",
-      "156f17113e",
-      "3be88666ba"
+    "distractor_words": [
+      "疲れる",
+      "答える",
+      "できる"
     ]
   },
   {
@@ -6070,66 +6070,66 @@
     "id": "jlpt-n5-vocab-262",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 話（はなし）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"talk\".",
     "options": [
-      "song",
-      "talk",
-      "news",
-      "music"
+      "自動車",
+      "話",
+      "お酒",
+      "絵"
     ],
     "correctIndex": 1,
     "openjlpt_id": "1ed0362cc3",
     "source": "OpenJLPT",
     "explanation": "はなし — talk; story",
-    "distractor_ids": [
-      "036f4180a2",
-      "b824bec2c5",
-      "cdea017272"
+    "distractor_words": [
+      "自動車",
+      "お酒",
+      "絵"
     ]
   },
   {
     "id": "jlpt-n5-vocab-263",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for あれ（あれ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"that\".",
     "options": [
-      "when",
-      "what",
-      "that",
-      "here"
+      "そっち",
+      "どっち",
+      "あれ",
+      "いつ"
     ],
     "correctIndex": 2,
     "openjlpt_id": "d727a76b22",
     "source": "OpenJLPT",
     "explanation": "あれ — that",
-    "distractor_ids": [
-      "fac6fc0838",
-      "558866ef86",
-      "05123676c2"
+    "distractor_words": [
+      "そっち",
+      "どっち",
+      "いつ"
     ]
   },
   {
     "id": "jlpt-n5-vocab-264",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 渡る（わたる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to go across\".",
     "options": [
-      "to be worried",
-      "to go across",
-      "to finish",
-      "to get on"
+      "要る",
+      "渡る",
+      "なる",
+      "走る"
     ],
     "correctIndex": 1,
     "openjlpt_id": "78255b9860",
     "source": "OpenJLPT",
     "explanation": "わたる — to go across",
-    "distractor_ids": [
-      "61994485cb",
-      "d7960dc78d",
-      "822c5e11a6"
+    "distractor_words": [
+      "要る",
+      "なる",
+      "走る"
     ]
   },
   {
@@ -6180,44 +6180,44 @@
     "id": "jlpt-n5-vocab-267",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for より（より）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"than\".",
     "options": [
-      "et cetera",
-      "than",
-      "milk",
-      "easy"
+      "おまわりさん",
+      "より",
+      "冷たい",
+      "毎年"
     ],
     "correctIndex": 1,
     "openjlpt_id": "6c214111ea",
     "source": "OpenJLPT",
     "explanation": "より — than; (used for comparison)",
-    "distractor_ids": [
-      "cf58476318",
-      "797ae8d562",
-      "ead1ae2736"
+    "distractor_words": [
+      "おまわりさん",
+      "冷たい",
+      "毎年"
     ]
   },
   {
     "id": "jlpt-n5-vocab-268",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 便利（べんり）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"useful\".",
     "options": [
-      "strong",
-      "useful",
-      "health",
-      "famous"
+      "きれい",
+      "便利",
+      "有名",
+      "大切"
     ],
     "correctIndex": 1,
     "openjlpt_id": "84887dde48",
     "source": "OpenJLPT",
     "explanation": "べんり — useful; convenient",
-    "distractor_ids": [
-      "50525927ee",
-      "442c4aa1ca",
-      "50b217ed0b"
+    "distractor_words": [
+      "きれい",
+      "有名",
+      "大切"
     ]
   },
   {
@@ -6427,22 +6427,22 @@
     "id": "jlpt-n5-vocab-278",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 先（さき）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"the future\".",
     "options": [
-      "the future",
-      "dictionary",
-      "one person",
-      "restaurant"
+      "先",
+      "ほか",
+      "晴れ",
+      "茶色"
     ],
     "correctIndex": 0,
     "openjlpt_id": "20fcc4f54f",
     "source": "OpenJLPT",
     "explanation": "さき — the future; previous",
-    "distractor_ids": [
-      "6156bfb418",
-      "3fb1b70809",
-      "31893e4378"
+    "distractor_words": [
+      "ほか",
+      "晴れ",
+      "茶色"
     ]
   },
   {
@@ -7132,22 +7132,22 @@
     "id": "jlpt-n5-vocab-308",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for また（また）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"again\".",
     "options": [
-      "often",
-      "slowly",
-      "again",
-      "more"
+      "まだ",
+      "どう",
+      "また",
+      "もっと"
     ],
     "correctIndex": 2,
     "openjlpt_id": "162e00c6ef",
     "source": "OpenJLPT",
     "explanation": "また — again; and",
-    "distractor_ids": [
-      "19db29fbbb",
-      "d980cb1531",
-      "a8f5f4c59e"
+    "distractor_words": [
+      "まだ",
+      "どう",
+      "もっと"
     ]
   },
   {
@@ -7269,22 +7269,22 @@
     "id": "jlpt-n5-vocab-314",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 涼しい（すずしい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"refreshing\".",
     "options": [
-      "gloomy",
-      "bright",
-      "warm",
-      "refreshing"
+      "甘い",
+      "弱い",
+      "辛い",
+      "涼しい"
     ],
     "correctIndex": 3,
     "openjlpt_id": "67f5908e10",
     "source": "OpenJLPT",
     "explanation": "すずしい — refreshing",
-    "distractor_ids": [
-      "01a0587b49",
-      "91987ae840",
-      "f665c2128a"
+    "distractor_words": [
+      "甘い",
+      "弱い",
+      "辛い"
     ]
   },
   {
@@ -7384,66 +7384,66 @@
     "id": "jlpt-n5-vocab-319",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 毎晩（まいばん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"every night\".",
     "options": [
-      "cooked rice",
-      "grandfather",
-      "post office",
-      "every night"
+      "夜",
+      "午前",
+      "毎日",
+      "毎晩"
     ],
     "correctIndex": 3,
     "openjlpt_id": "2584943533",
     "source": "OpenJLPT",
     "explanation": "まいばん — every night",
-    "distractor_ids": [
-      "a2694d259e",
-      "1b89f0f993",
-      "8b86921749"
+    "distractor_words": [
+      "夜",
+      "午前",
+      "毎日"
     ]
   },
   {
     "id": "jlpt-n5-vocab-320",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for いる（いる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to be\".",
     "options": [
-      "to tie",
-      "to see",
-      "to be",
-      "to eat"
+      "曲る",
+      "授業",
+      "いる",
+      "カメラ"
     ],
     "correctIndex": 2,
     "openjlpt_id": "9438889173",
     "source": "OpenJLPT",
     "explanation": "いる — to be; to have (used for people and animals)",
-    "distractor_ids": [
-      "8e6c15bef9",
-      "85b37b6884",
-      "86f67e2dc3"
+    "distractor_words": [
+      "曲る",
+      "授業",
+      "カメラ"
     ]
   },
   {
     "id": "jlpt-n5-vocab-321",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 日曜日（にちようび）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"Sunday\".",
     "options": [
-      "Monday",
-      "Sunday",
-      "Friday",
-      "Tuesday"
+      "今朝",
+      "日曜日",
+      "月曜日",
+      "先月"
     ],
     "correctIndex": 1,
     "openjlpt_id": "d8c3a3f0d0",
     "source": "OpenJLPT",
     "explanation": "にちようび — Sunday",
-    "distractor_ids": [
-      "04e80a2ba1",
-      "b00c4af0a2",
-      "0dbf9ef8ca"
+    "distractor_words": [
+      "今朝",
+      "月曜日",
+      "先月"
     ]
   },
   {
@@ -7521,44 +7521,44 @@
     "id": "jlpt-n5-vocab-325",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for たくさん（たくさん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"many\".",
     "options": [
-      "many",
-      "exit",
-      "bank",
-      "pork"
+      "たくさん",
+      "卵",
+      "それでは",
+      "地下鉄"
     ],
     "correctIndex": 0,
     "openjlpt_id": "a7c72d9bb1",
     "source": "OpenJLPT",
     "explanation": "たくさん — many",
-    "distractor_ids": [
-      "151fd72164",
-      "a59efa3057",
-      "c518fb9116"
+    "distractor_words": [
+      "卵",
+      "それでは",
+      "地下鉄"
     ]
   },
   {
     "id": "jlpt-n5-vocab-326",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ドア（ドア）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"Western style door\".",
     "options": [
-      "entry hall",
-      "elevator",
-      "Western style door",
-      "window"
+      "眼鏡",
+      "昼御飯",
+      "ドア",
+      "ハンカチ"
     ],
     "correctIndex": 2,
     "openjlpt_id": "677d3c5fac",
     "source": "OpenJLPT",
     "explanation": "ドア — Western style door",
-    "distractor_ids": [
-      "2e1642b248",
-      "eb1695baf6",
-      "7734194821"
+    "distractor_words": [
+      "眼鏡",
+      "昼御飯",
+      "ハンカチ"
     ]
   },
   {
@@ -7920,88 +7920,88 @@
     "id": "jlpt-n5-vocab-342",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 木（き）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"tree\".",
     "options": [
-      "tree",
-      "fruit",
-      "green",
-      "flower"
+      "木",
+      "灰皿",
+      "昼御飯",
+      "ギター"
     ],
     "correctIndex": 0,
     "openjlpt_id": "22836046e2",
     "source": "OpenJLPT",
     "explanation": "き — tree; wood",
-    "distractor_ids": [
-      "6b454b895e",
-      "85e4ba2f28",
-      "6485c3c2a7"
+    "distractor_words": [
+      "灰皿",
+      "昼御飯",
+      "ギター"
     ]
   },
   {
     "id": "jlpt-n5-vocab-343",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 女の子（おんなのこ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"girl\".",
     "options": [
-      "sorry",
-      "again",
-      "girl",
-      "please"
+      "男の子",
+      "警官",
+      "女の子",
+      "零"
     ],
     "correctIndex": 2,
     "openjlpt_id": "e6afab391a",
     "source": "OpenJLPT",
     "explanation": "おんなのこ — girl",
-    "distractor_ids": [
-      "feae64eac4",
-      "3ae16ad93a",
-      "4df6eda2a2"
+    "distractor_words": [
+      "男の子",
+      "警官",
+      "零"
     ]
   },
   {
     "id": "jlpt-n5-vocab-344",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for お祖父さん（おじいさん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"grandfather\".",
     "options": [
-      "both parents",
-      "younger brother",
-      "family",
-      "grandfather"
+      "塩",
+      "プール",
+      "パン",
+      "お祖父さん"
     ],
     "correctIndex": 3,
     "openjlpt_id": "1b89f0f993",
     "source": "OpenJLPT",
     "explanation": "おじいさん — grandfather; male senior citizen",
-    "distractor_ids": [
-      "0139a208fe",
-      "db32745bbc",
-      "1c9db63bdc"
+    "distractor_words": [
+      "塩",
+      "プール",
+      "パン"
     ]
   },
   {
     "id": "jlpt-n5-vocab-345",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for レコード（レコード）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"record\".",
     "options": [
-      "record",
-      "camera",
-      "radio",
-      "watch"
+      "レコード",
+      "零",
+      "葉書",
+      "いす"
     ],
     "correctIndex": 0,
     "openjlpt_id": "0455201fe6",
     "source": "OpenJLPT",
     "explanation": "レコード — record",
-    "distractor_ids": [
-      "9d648d38ad",
-      "670f2dd0dc",
-      "e3ad76810f"
+    "distractor_words": [
+      "零",
+      "葉書",
+      "いす"
     ]
   },
   {
@@ -8057,22 +8057,22 @@
     "id": "jlpt-n5-vocab-348",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 泳ぐ（およぐ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to swim\".",
     "options": [
-      "to swim",
-      "to take off clothes",
-      "to play",
-      "to sing"
+      "泳ぐ",
+      "あさって",
+      "風邪",
+      "高い"
     ],
     "correctIndex": 0,
     "openjlpt_id": "3c5bb8f223",
     "source": "OpenJLPT",
     "explanation": "およぐ — to swim",
-    "distractor_ids": [
-      "3af80b5b2a",
-      "2d55571300",
-      "3464318c23"
+    "distractor_words": [
+      "あさって",
+      "風邪",
+      "高い"
     ]
   },
   {
@@ -8167,22 +8167,22 @@
     "id": "jlpt-n5-vocab-353",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for いくつ（いくつ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"how many?\".",
     "options": [
-      "sometimes",
-      "how many?",
-      "gradually",
-      "instantly"
+      "まだ",
+      "いくつ",
+      "ちょっと",
+      "たぶん"
     ],
     "correctIndex": 1,
     "openjlpt_id": "026ae57b50",
     "source": "OpenJLPT",
     "explanation": "いくつ — how many?; how old?",
-    "distractor_ids": [
-      "978a2cefa5",
-      "55dbb815ba",
-      "a8722990f1"
+    "distractor_words": [
+      "まだ",
+      "ちょっと",
+      "たぶん"
     ]
   },
   {
@@ -8233,22 +8233,22 @@
     "id": "jlpt-n5-vocab-356",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 人（ひと）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"person\".",
     "options": [
-      "person",
-      "friend",
-      "child",
-      "adult"
+      "人",
+      "歌",
+      "動物",
+      "デパート"
     ],
     "correctIndex": 0,
     "openjlpt_id": "d91ee7a9ed",
     "source": "OpenJLPT",
     "explanation": "ひと — person",
-    "distractor_ids": [
-      "72c525f37a",
-      "1f4bb6e503",
-      "6f5049e2d4"
+    "distractor_words": [
+      "歌",
+      "動物",
+      "デパート"
     ]
   },
   {
@@ -8451,22 +8451,22 @@
     "id": "jlpt-n5-vocab-365",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 右（みぎ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"right side\".",
     "options": [
-      "right side",
-      "north",
-      "south",
-      "west"
+      "右",
+      "ほか",
+      "外国",
+      "次"
     ],
     "correctIndex": 0,
     "openjlpt_id": "f1046f3190",
     "source": "OpenJLPT",
     "explanation": "みぎ — right side",
-    "distractor_ids": [
-      "fa320a51ea",
-      "84e465b526",
-      "436f1c3c65"
+    "distractor_words": [
+      "ほか",
+      "外国",
+      "次"
     ]
   },
   {
@@ -8615,22 +8615,22 @@
     "id": "jlpt-n5-vocab-372",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for マッチ（マッチ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"match\".",
     "options": [
-      "match",
-      "luggage",
-      "box",
-      "ashtray"
+      "マッチ",
+      "曇り",
+      "机",
+      "アパート"
     ],
     "correctIndex": 0,
     "openjlpt_id": "27f9d40392",
     "source": "OpenJLPT",
     "explanation": "マッチ — match",
-    "distractor_ids": [
-      "2e6c7d2d9d",
-      "658b912df8",
-      "5cc1dad1e8"
+    "distractor_words": [
+      "曇り",
+      "机",
+      "アパート"
     ]
   },
   {
@@ -8686,22 +8686,22 @@
     "id": "jlpt-n5-vocab-375",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 弟（おとうと）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"younger brother\".",
     "options": [
-      "younger brother",
-      "(honorable) wife",
-      "(humble) siblings",
-      "(honorable) mother"
+      "弟",
+      "お手洗い",
+      "風邪",
+      "天気"
     ],
     "correctIndex": 0,
     "openjlpt_id": "db32745bbc",
     "source": "OpenJLPT",
     "explanation": "おとうと — younger brother",
-    "distractor_ids": [
-      "6c4661d672",
-      "976c4f7174",
-      "2007947770"
+    "distractor_words": [
+      "お手洗い",
+      "風邪",
+      "天気"
     ]
   },
   {
@@ -8774,22 +8774,22 @@
     "id": "jlpt-n5-vocab-379",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 入る（はいる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to enter\".",
     "options": [
-      "to climb",
-      "to enter",
-      "to close",
-      "to begin"
+      "止まる",
+      "入る",
+      "渡る",
+      "閉まる"
     ],
     "correctIndex": 1,
     "openjlpt_id": "c428d02d43",
     "source": "OpenJLPT",
     "explanation": "はいる — to enter; to contain",
-    "distractor_ids": [
-      "7817fc9d64",
-      "01420cdf0f",
-      "8fea1e3f3c"
+    "distractor_words": [
+      "止まる",
+      "渡る",
+      "閉まる"
     ]
   },
   {
@@ -9068,22 +9068,22 @@
     "id": "jlpt-n5-vocab-391",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 頭（あたま）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"head\".",
     "options": [
-      "hand",
-      "nose",
-      "head",
-      "body"
+      "夕飯",
+      "外",
+      "頭",
+      "雑誌"
     ],
     "correctIndex": 2,
     "openjlpt_id": "b62cb9ce4c",
     "source": "OpenJLPT",
     "explanation": "あたま — head",
-    "distractor_ids": [
-      "5b9670420a",
-      "8b5843f7fb",
-      "a556e5edce"
+    "distractor_words": [
+      "夕飯",
+      "外",
+      "雑誌"
     ]
   },
   {
@@ -9379,22 +9379,22 @@
     "id": "jlpt-n5-vocab-404",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 百（ひゃく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"hundred\".",
     "options": [
-      "thousand",
-      "eight",
-      "seven",
-      "hundred"
+      "七",
+      "十",
+      "三つ",
+      "百"
     ],
     "correctIndex": 3,
     "openjlpt_id": "13696bc9b5",
     "source": "OpenJLPT",
     "explanation": "ひゃく — hundred",
-    "distractor_ids": [
-      "1729d60f09",
-      "6eeff514e0",
-      "988db98632"
+    "distractor_words": [
+      "七",
+      "十",
+      "三つ"
     ]
   },
   {
@@ -9450,22 +9450,22 @@
     "id": "jlpt-n5-vocab-407",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 売る（うる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to sell\".",
     "options": [
-      "to know",
-      "to make",
-      "to need",
-      "to sell"
+      "知る",
+      "作る",
+      "撮る",
+      "売る"
     ],
     "correctIndex": 3,
     "openjlpt_id": "f7e1da43df",
     "source": "OpenJLPT",
     "explanation": "うる — to sell",
-    "distractor_ids": [
-      "1fcb2fece8",
-      "6e922a750e",
-      "7a84208708"
+    "distractor_words": [
+      "知る",
+      "作る",
+      "撮る"
     ]
   },
   {
@@ -9668,22 +9668,22 @@
     "id": "jlpt-n5-vocab-416",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 二（に）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"two\".",
     "options": [
-      "six",
-      "one",
-      "two",
-      "ten"
+      "九つ",
+      "五つ",
+      "二",
+      "千"
     ],
     "correctIndex": 2,
     "openjlpt_id": "34108268e1",
     "source": "OpenJLPT",
     "explanation": "に — two",
-    "distractor_ids": [
-      "f9ccc7bfdf",
-      "9d8f862791",
-      "db9f5d4422"
+    "distractor_words": [
+      "九つ",
+      "五つ",
+      "千"
     ]
   },
   {
@@ -9783,22 +9783,22 @@
     "id": "jlpt-n5-vocab-421",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 覚える（おぼえる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to remember\".",
     "options": [
-      "to be sunny",
-      "to turn on",
-      "to remember",
-      "to get tired"
+      "並べる",
+      "閉める",
+      "覚える",
+      "見る"
     ],
     "correctIndex": 2,
     "openjlpt_id": "dad2d16220",
     "source": "OpenJLPT",
     "explanation": "おぼえる — to remember",
-    "distractor_ids": [
-      "3be88666ba",
-      "edc22b8d98",
-      "156f17113e"
+    "distractor_words": [
+      "並べる",
+      "閉める",
+      "見る"
     ]
   },
   {
@@ -9871,22 +9871,22 @@
     "id": "jlpt-n5-vocab-425",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for フィルム（フィルム）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"roll of film\".",
     "options": [
-      "tape recorder",
-      "television",
-      "telephone",
-      "roll of film"
+      "喫茶店",
+      "水",
+      "番号",
+      "フィルム"
     ],
     "correctIndex": 3,
     "openjlpt_id": "ef9babb012",
     "source": "OpenJLPT",
     "explanation": "フィルム — roll of film",
-    "distractor_ids": [
-      "dc0ae29019",
-      "c7e14d8454",
-      "3c039918ba"
+    "distractor_words": [
+      "喫茶店",
+      "水",
+      "番号"
     ]
   },
   {
@@ -10057,22 +10057,22 @@
     "id": "jlpt-n5-vocab-433",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 写真（しゃしん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"photograph\".",
     "options": [
-      "picture",
-      "music",
-      "movie",
-      "photograph"
+      "ワイシャツ",
+      "たばこ",
+      "伯母さん",
+      "写真"
     ],
     "correctIndex": 3,
     "openjlpt_id": "5101640e7e",
     "source": "OpenJLPT",
     "explanation": "しゃしん — photograph",
-    "distractor_ids": [
-      "5bb390da0b",
-      "cdea017272",
-      "92b1621231"
+    "distractor_words": [
+      "ワイシャツ",
+      "たばこ",
+      "伯母さん"
     ]
   },
   {
@@ -10204,22 +10204,22 @@
     "id": "jlpt-n5-vocab-439",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 見る（みる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to see\".",
     "options": [
-      "to see",
-      "to tie",
-      "to eat",
-      "to show"
+      "見る",
+      "見せる",
+      "食べる",
+      "並べる"
     ],
     "correctIndex": 0,
     "openjlpt_id": "85b37b6884",
     "source": "OpenJLPT",
     "explanation": "みる — to see; to watch",
-    "distractor_ids": [
-      "8e6c15bef9",
-      "86f67e2dc3",
-      "db35a99e28"
+    "distractor_words": [
+      "見せる",
+      "食べる",
+      "並べる"
     ]
   },
   {
@@ -10248,22 +10248,22 @@
     "id": "jlpt-n5-vocab-441",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 今（いま）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"now\".",
     "options": [
-      "sea",
-      "hat",
-      "now",
-      "map"
+      "近く",
+      "全部",
+      "今",
+      "食べ物"
     ],
     "correctIndex": 2,
     "openjlpt_id": "ce75c75644",
     "source": "OpenJLPT",
     "explanation": "いま — now",
-    "distractor_ids": [
-      "06ac21dc7d",
-      "cfc75623ae",
-      "ffa3dda331"
+    "distractor_words": [
+      "近く",
+      "全部",
+      "食べ物"
     ]
   },
   {
@@ -10319,22 +10319,22 @@
     "id": "jlpt-n5-vocab-444",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 今年（ことし）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"this year\".",
     "options": [
-      "last week",
-      "next month",
-      "this year",
-      "green tea"
+      "月曜日",
+      "夜",
+      "今年",
+      "一昨年"
     ],
     "correctIndex": 2,
     "openjlpt_id": "0020b9ee4e",
     "source": "OpenJLPT",
     "explanation": "ことし — this year",
-    "distractor_ids": [
-      "b8c4cd80db",
-      "61fd50f12e",
-      "edca336b1f"
+    "distractor_words": [
+      "月曜日",
+      "夜",
+      "一昨年"
     ]
   },
   {
@@ -10407,22 +10407,22 @@
     "id": "jlpt-n5-vocab-448",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 着く（つく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to arrive at\".",
     "options": [
-      "to arrive at",
-      "to brush teeth",
-      "to bloom",
-      "to write"
+      "着く",
+      "歩く",
+      "開く",
+      "咲く"
     ],
     "correctIndex": 0,
     "openjlpt_id": "9d4a68ce12",
     "source": "OpenJLPT",
     "explanation": "つく — to arrive at",
-    "distractor_ids": [
-      "7309a238e8",
-      "4c39babf5f",
-      "f7c7f35d9e"
+    "distractor_words": [
+      "歩く",
+      "開く",
+      "咲く"
     ]
   },
   {
@@ -10522,22 +10522,22 @@
     "id": "jlpt-n5-vocab-453",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ラジカセ（ラジカセ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"radio cassette player\".",
     "options": [
-      "radio cassette player",
-      "tape recorder",
-      "roll of film",
-      "television"
+      "ラジカセ",
+      "卵",
+      "歌",
+      "ズボン"
     ],
     "correctIndex": 0,
     "openjlpt_id": "924572e50c",
     "source": "OpenJLPT",
     "explanation": "ラジカセ — radio cassette player",
-    "distractor_ids": [
-      "dc0ae29019",
-      "ef9babb012",
-      "c7e14d8454"
+    "distractor_words": [
+      "卵",
+      "歌",
+      "ズボン"
     ]
   },
   {
@@ -10637,22 +10637,22 @@
     "id": "jlpt-n5-vocab-458",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for こちら（こちら）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"this person or way\".",
     "options": [
-      "which (of three or more)",
-      "(humble) I",
-      "this person or way",
-      "that place"
+      "どっち",
+      "どちら",
+      "こちら",
+      "どなた"
     ],
     "correctIndex": 2,
     "openjlpt_id": "e9e492c68a",
     "source": "OpenJLPT",
     "explanation": "こちら — this person or way",
-    "distractor_ids": [
-      "b21477c7db",
-      "d5c2e69813",
-      "5ef867ff81"
+    "distractor_words": [
+      "どっち",
+      "どちら",
+      "どなた"
     ]
   },
   {
@@ -10752,22 +10752,22 @@
     "id": "jlpt-n5-vocab-463",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for なる（なる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to become\".",
     "options": [
-      "to become",
-      "to finish",
-      "to get on",
-      "to climb"
+      "なる",
+      "乗る",
+      "曲る",
+      "入る"
     ],
     "correctIndex": 0,
     "openjlpt_id": "e05de4981d",
     "source": "OpenJLPT",
     "explanation": "なる — to become",
-    "distractor_ids": [
-      "d7960dc78d",
-      "822c5e11a6",
-      "7817fc9d64"
+    "distractor_words": [
+      "乗る",
+      "曲る",
+      "入る"
     ]
   },
   {
@@ -10796,22 +10796,22 @@
     "id": "jlpt-n5-vocab-465",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for りっぱ（りっぱ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"splendid\".",
     "options": [
-      "likeable",
-      "splendid",
-      "bustling",
-      "various"
+      "大切",
+      "りっぱ",
+      "便利",
+      "有名"
     ],
     "correctIndex": 1,
     "openjlpt_id": "a45af4ed89",
     "source": "OpenJLPT",
     "explanation": "りっぱ — splendid",
-    "distractor_ids": [
-      "20cbecd474",
-      "c17f97fafc",
-      "f74dd1ee9a"
+    "distractor_words": [
+      "大切",
+      "便利",
+      "有名"
     ]
   },
   {
@@ -10899,66 +10899,66 @@
     "id": "jlpt-n5-vocab-469",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 箱（はこ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"box\".",
     "options": [
-      "match",
-      "box",
-      "ashtray",
-      "tobacco"
+      "薬",
+      "箱",
+      "頭",
+      "フィルム"
     ],
     "correctIndex": 1,
     "openjlpt_id": "658b912df8",
     "source": "OpenJLPT",
     "explanation": "はこ — box",
-    "distractor_ids": [
-      "27f9d40392",
-      "5cc1dad1e8",
-      "80beed00bf"
+    "distractor_words": [
+      "薬",
+      "頭",
+      "フィルム"
     ]
   },
   {
     "id": "jlpt-n5-vocab-470",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 煩い（うるさい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"noisy\".",
     "options": [
-      "noisy",
-      "sweet",
-      "white",
-      "black"
+      "煩い",
+      "明るい",
+      "弱い",
+      "おもしろい"
     ],
     "correctIndex": 0,
     "openjlpt_id": "7ecfe0d248",
     "source": "OpenJLPT",
     "explanation": "うるさい — noisy; annoying",
-    "distractor_ids": [
-      "4afffe5811",
-      "8997f64f52",
-      "5e5300cf62"
+    "distractor_words": [
+      "明るい",
+      "弱い",
+      "おもしろい"
     ]
   },
   {
     "id": "jlpt-n5-vocab-471",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 曇り（くもり）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"cloudy weather\".",
     "options": [
-      "snow",
-      "wind",
-      "cloudy weather",
-      "rain"
+      "靴",
+      "お姉さん",
+      "曇り",
+      "グラム"
     ],
     "correctIndex": 2,
     "openjlpt_id": "eec0f93991",
     "source": "OpenJLPT",
     "explanation": "くもり — cloudy weather",
-    "distractor_ids": [
-      "78c044b951",
-      "c1a28465a2",
-      "277a58c9df"
+    "distractor_words": [
+      "靴",
+      "お姉さん",
+      "グラム"
     ]
   },
   {
@@ -11085,66 +11085,66 @@
     "id": "jlpt-n5-vocab-477",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for どっち（どっち）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"which\".",
     "options": [
-      "where",
-      "there",
-      "which",
-      "that"
+      "こっち",
+      "ここ",
+      "どっち",
+      "どちら"
     ],
     "correctIndex": 2,
     "openjlpt_id": "e8a4843059",
     "source": "OpenJLPT",
     "explanation": "どっち — which",
-    "distractor_ids": [
-      "ad884a3b70",
-      "34e6f7d220",
-      "79d922e359"
+    "distractor_words": [
+      "こっち",
+      "ここ",
+      "どちら"
     ]
   },
   {
     "id": "jlpt-n5-vocab-478",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 下（した）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"below\".",
     "options": [
-      "before",
-      "near",
-      "below",
-      "middle"
+      "お茶",
+      "目",
+      "下",
+      "家族"
     ],
     "correctIndex": 2,
     "openjlpt_id": "dd36cae3a9",
     "source": "OpenJLPT",
     "explanation": "した — below",
-    "distractor_ids": [
-      "319e218950",
-      "38c854e97f",
-      "5d32281da9"
+    "distractor_words": [
+      "お茶",
+      "目",
+      "家族"
     ]
   },
   {
     "id": "jlpt-n5-vocab-479",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 三（さん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"three\".",
     "options": [
-      "eight",
-      "seven",
-      "nine",
-      "three"
+      "九つ",
+      "六つ",
+      "九",
+      "三"
     ],
     "correctIndex": 3,
     "openjlpt_id": "5cb07674a3",
     "source": "OpenJLPT",
     "explanation": "さん — three",
-    "distractor_ids": [
-      "6eeff514e0",
-      "988db98632",
-      "8f81565ad7"
+    "distractor_words": [
+      "九つ",
+      "六つ",
+      "九"
     ]
   },
   {
@@ -11239,22 +11239,22 @@
     "id": "jlpt-n5-vocab-484",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for お願いします（おねがいします）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"please\".",
     "options": [
-      "again",
-      "sorry",
-      "please",
-      "girl"
+      "ごめんなさい",
+      "それでは",
+      "お願いします",
+      "どうぞよろしく"
     ],
     "correctIndex": 2,
     "openjlpt_id": "4df6eda2a2",
     "source": "OpenJLPT",
     "explanation": "おねがいします — please",
-    "distractor_ids": [
-      "3ae16ad93a",
-      "feae64eac4",
-      "e6afab391a"
+    "distractor_words": [
+      "ごめんなさい",
+      "それでは",
+      "どうぞよろしく"
     ]
   },
   {
@@ -11332,22 +11332,22 @@
     "id": "jlpt-n5-vocab-488",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 頼む（たのむ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to ask\".",
     "options": [
-      "to rest",
-      "to ask",
-      "to read",
-      "to drink"
+      "読む",
+      "頼む",
+      "南",
+      "まだ"
     ],
     "correctIndex": 1,
     "openjlpt_id": "7e9d38afeb",
     "source": "OpenJLPT",
     "explanation": "たのむ — to ask",
-    "distractor_ids": [
-      "3e3efcb45f",
-      "eb7e675902",
-      "e0bcec9bd9"
+    "distractor_words": [
+      "読む",
+      "南",
+      "まだ"
     ]
   },
   {
@@ -11535,22 +11535,22 @@
     "id": "jlpt-n5-vocab-497",
     "level": "N5",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 授業（じゅぎょう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"lesson\".",
     "options": [
-      "washing",
-      "lesson",
-      "test",
-      "homework"
+      "結婚",
+      "授業",
+      "旅行",
+      "仕事"
     ],
     "correctIndex": 1,
     "openjlpt_id": "5bae559507",
     "source": "OpenJLPT",
     "explanation": "じゅぎょう — lesson; class work",
-    "distractor_ids": [
-      "4d0ca7b320",
-      "90e9410bff",
-      "4daa103d7d"
+    "distractor_words": [
+      "結婚",
+      "旅行",
+      "仕事"
     ]
   },
   {

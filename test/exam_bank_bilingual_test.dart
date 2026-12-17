@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:michi/core/app_controller.dart';
 import 'package:michi/core/content_bank.dart';
 import 'package:michi/core/models.dart';
+import 'package:michi/shared/widgets.dart';
 import 'package:michi/core/theme/app_theme.dart';
 import 'package:michi/features/exam_bank/exam_bank_quiz.dart';
 import 'package:michi/features/jpt/jpt_audio_controller.dart';
@@ -18,13 +19,14 @@ const _answer = ValueKey('bank-choice-bilingual-test-correct');
 const _wrong = ValueKey('bank-choice-bilingual-test-wrong');
 
 StudyQuestion _question({
+  String id = 'bilingual-test',
   required String format,
   required String prompt,
   required List<String> options,
   BankSection section = BankSection.vocabulary,
   Map<String, String> explanations = const {},
 }) => StudyQuestion(
-  id: 'bilingual-test',
+  id: id,
   exam: 'jlpt',
   level: 'N5',
   category: section.title,
@@ -49,6 +51,7 @@ Future<void> _mount(
   required StudyQuestion question,
   BankSection section = BankSection.vocabulary,
   Brightness brightness = Brightness.light,
+  BankCourse course = BankCourse.n5,
 }) async {
   tester.view.devicePixelRatio = 1;
   tester.view.physicalSize = const Size(480, 1100);
@@ -94,7 +97,7 @@ Future<void> _mount(
         supportedLocales: const [Locale('en'), Locale('ja')],
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
         home: ExamBankQuizScreen(
-          course: BankCourse.n5,
+          course: course,
           section: section,
           questions: [question],
         ),
@@ -152,47 +155,51 @@ void _expectJapaneseAnswer(WidgetTester tester) {
 
 void main() {
   testWidgets(
-    'meaning options use small English and reveal the Japanese word',
+    'JPT jpt-vocab-057 keeps four real Japanese options after a wrong answer',
     (tester) async {
+      const choices = ['遠い', 'つまらない', '美味しい', '悲しい'];
       await _mount(
         tester,
+        course: BankCourse.jpt,
         question: _question(
-          format: 'word_to_meaning',
-          prompt: 'Choose an English meaning for 威力（いりょく）.',
-          options: const ['power', 'distance', 'worry', 'pattern'],
-          explanations: const {
-            'ja': '強い力を表す言葉です。',
-            'en': 'This word refers to considerable force.',
-          },
+          id: 'jpt-vocab-057',
+          format: 'meaning_to_word',
+          prompt: 'Choose the Japanese word for "far".',
+          options: choices,
+          explanations: const {'en': 'とおい — far'},
         ),
       );
-      for (final meaning in ['power', 'distance', 'worry', 'pattern']) {
-        final english = find.text(meaning);
-        expect(english, findsOneWidget);
-        _expectSmallEnglish(
-          tester,
-          english,
-          japaneseSize: Theme.of(tester.element(english))
-              .textTheme
-              .bodyLarge!
-              .fontSize!,
-        );
+      for (final text in choices) {
+        expect(find.text(text), findsOneWidget);
       }
-
-      await _answerWrong(tester);
-      _expectJapaneseAnswer(tester);
-      expect(find.text('その他の選択肢'), findsNWidgets(2));
-      expect(find.text('選んだ選択肢'), findsOneWidget);
-      expect(
-        find.descendant(
-          of: find.byKey(_answer),
-          matching: find.text('威力（いりょく）'),
-        ),
-        findsOneWidget,
+      Finder options() => find.byWidgetPredicate(
+        (widget) =>
+            widget.key is ValueKey<String> &&
+            (widget.key as ValueKey<String>).value.startsWith(
+              'bank-choice-jpt-vocab-057-',
+            ),
       );
-      expect(find.text('強い力を表す言葉です。'), findsOneWidget);
+      expect(options(), findsNWidgets(4));
+      await tester.tap(
+        find.byKey(const ValueKey('bank-choice-jpt-vocab-057-wrong')),
+      );
+      await pumpUntil(
+        tester,
+        () =>
+            find.byKey(_finish).evaluate().isNotEmpty &&
+            tester.widget<FilledButton>(find.byKey(_finish)).onPressed != null,
+      );
+      _expectJapaneseAnswer(tester);
+      for (final text in choices) {
+        expect(find.text(text), findsOneWidget);
+      }
+      expect(options(), findsNWidgets(4));
+      for (final placeholder in ['選んだ選択肢', 'その他の選択肢', '正解の選択肢']) {
+        expect(find.text(placeholder), findsNothing);
+      }
+      expect(find.text('とおい'), findsOneWidget);
       expect(
-        find.text('This word refers to considerable force.'),
+        find.ancestor(of: find.text('とおい'), matching: find.byType(SurfaceCard)),
         findsNothing,
       );
     },
@@ -284,35 +291,40 @@ void main() {
     );
   });
 
-  testWidgets('kanji meanings use the small English option style', (
+  testWidgets('kanji meaning has a small English hint and real kanji options', (
     tester,
   ) async {
+    const prompt = 'Choose the kanji for "forest".';
     await _mount(
       tester,
       section: BankSection.kanji,
       question: _question(
         section: BankSection.kanji,
-        format: 'meaning',
-        prompt: 'Which English meaning is listed for 「森」?',
-        options: const ['forest', 'river', 'village', 'cliff'],
+        format: 'meaning_to_kanji',
+        prompt: prompt,
+        options: const ['森', '川', '村', '崖'],
       ),
     );
-    for (final meaning in ['forest', 'river', 'village', 'cliff']) {
-      final english = find.text(meaning);
-      expect(english, findsOneWidget);
-      _expectSmallEnglish(
+    _expectSmallEnglish(
+      tester,
+      find.text(prompt),
+      japaneseSize: _renderedStyle(
         tester,
-        english,
-        japaneseSize: Theme.of(tester.element(english))
-            .textTheme
-            .bodyLarge!
-            .fontSize!,
-      );
+        find.text('次の英語の意味に合う漢字はどれですか。'),
+      ).fontSize!,
+    );
+    for (final choice in ['森', '川', '村', '崖']) {
+      expect(find.text(choice), findsOneWidget);
+    }
+    await _answerWrong(tester);
+    _expectJapaneseAnswer(tester);
+    for (final choice in ['森', '川', '村', '崖']) {
+      expect(find.text(choice), findsOneWidget);
     }
   });
 
   testWidgets(
-    'listening pairs lose English after grading and results stay English',
+    'listening choices are Japanese before and after grading; results stay unchanged',
     (tester) async {
       await _mount(
         tester,
@@ -339,15 +351,7 @@ void main() {
       final japanese = find.text('夜です。');
       final english = find.text('It is night.');
       expect(japanese, findsOneWidget);
-      _expectSmallEnglish(
-        tester,
-        english,
-        japaneseSize: _renderedStyle(tester, japanese).fontSize!,
-      );
-      expect(
-        tester.getTopLeft(english).dy,
-        greaterThan(tester.getTopLeft(japanese).dy),
-      );
+      expect(english, findsNothing);
 
       await _answerWrong(tester);
       _expectJapaneseAnswer(tester);

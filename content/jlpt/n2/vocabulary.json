@@ -3,2750 +3,2750 @@
     "id": "jlpt-n2-vocab-001",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 伝染（でんせん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"contagion\".",
     "options": [
-      "brushy",
-      "contagion",
-      "dial",
-      "here and there"
+      "応対",
+      "伝染",
+      "造船",
+      "昼寝"
     ],
     "correctIndex": 1,
     "openjlpt_id": "024a87f7b7",
     "source": "OpenJLPT",
     "explanation": "でんせん — contagion",
-    "distractor_ids": [
-      "0aa9e30a0b",
-      "c14d253e1f",
-      "09ac423c73"
+    "distractor_words": [
+      "応対",
+      "造船",
+      "昼寝"
     ]
   },
   {
     "id": "jlpt-n2-vocab-002",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ナイロン（ナイロン）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"nylon\".",
     "options": [
-      "with trouble",
-      "cowardice",
-      "circumference",
-      "nylon"
+      "文脈",
+      "シーズン",
+      "用語",
+      "ナイロン"
     ],
     "correctIndex": 3,
     "openjlpt_id": "5543a2efce",
     "source": "OpenJLPT",
     "explanation": "ナイロン — nylon",
-    "distractor_ids": [
-      "e482b08f7b",
-      "d098b11716",
-      "37a4d0c9b3"
+    "distractor_words": [
+      "文脈",
+      "シーズン",
+      "用語"
     ]
   },
   {
     "id": "jlpt-n2-vocab-003",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for チップ（チップ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"gratuity\".",
     "options": [
-      "gratuity",
-      "each time",
-      "training",
-      "unclean"
+      "チップ",
+      "便所",
+      "ボーナス",
+      "四つ角"
     ],
     "correctIndex": 0,
     "openjlpt_id": "f1135a84c1",
     "source": "OpenJLPT",
     "explanation": "チップ — gratuity",
-    "distractor_ids": [
-      "1be45c0ac4",
-      "5dbc73b387",
-      "bc08ae4b7c"
+    "distractor_words": [
+      "便所",
+      "ボーナス",
+      "四つ角"
     ]
   },
   {
     "id": "jlpt-n2-vocab-004",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 通ずる（つうずる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to be open (to traffic)\".",
     "options": [
-      "combination",
-      "to shrink",
-      "to be open (to traffic)",
-      "excess"
+      "編集",
+      "歯磨き",
+      "通ずる",
+      "ねじ"
     ],
     "correctIndex": 2,
     "openjlpt_id": "3089fb911f",
     "source": "OpenJLPT",
     "explanation": "つうずる — to be open (to traffic)",
-    "distractor_ids": [
-      "f7f23b46b2",
-      "8d8b3995cd",
-      "c59118f03e"
+    "distractor_words": [
+      "編集",
+      "歯磨き",
+      "ねじ"
     ]
   },
   {
     "id": "jlpt-n2-vocab-005",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 平野（へいや）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"plain\".",
     "options": [
-      "plain",
-      "sleep-wear",
-      "seminar",
-      "gear"
+      "平野",
+      "爪",
+      "ガム",
+      "目上"
     ],
     "correctIndex": 0,
     "openjlpt_id": "88886a432e",
     "source": "OpenJLPT",
     "explanation": "へいや — plain",
-    "distractor_ids": [
-      "198574a71b",
-      "4937331a58",
-      "a6db149a73"
+    "distractor_words": [
+      "爪",
+      "ガム",
+      "目上"
     ]
   },
   {
     "id": "jlpt-n2-vocab-006",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 取り消す（とりけす）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to cancel\".",
     "options": [
-      "to cancel",
-      "diffusion",
-      "to ask after (health)",
-      "to knit"
+      "取り消す",
+      "散らかす",
+      "亡くす",
+      "濡らす"
     ],
     "correctIndex": 0,
     "openjlpt_id": "64e102cee4",
     "source": "OpenJLPT",
     "explanation": "とりけす — to cancel",
-    "distractor_ids": [
-      "24966008ef",
-      "fb73ee2899",
-      "41ab03b928"
+    "distractor_words": [
+      "散らかす",
+      "亡くす",
+      "濡らす"
     ]
   },
   {
     "id": "jlpt-n2-vocab-007",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for スライド（スライド）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"slide\".",
     "options": [
-      "likes and dislikes",
-      "chock",
-      "razor",
-      "slide"
+      "長女",
+      "小遣い",
+      "衣食住",
+      "スライド"
     ],
     "correctIndex": 3,
     "openjlpt_id": "1fca295d01",
     "source": "OpenJLPT",
     "explanation": "スライド — slide",
-    "distractor_ids": [
-      "ca55cc7ec9",
-      "ba569eb176",
-      "b21d464467"
+    "distractor_words": [
+      "長女",
+      "小遣い",
+      "衣食住"
     ]
   },
   {
     "id": "jlpt-n2-vocab-008",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 紺（こん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"navy blue\".",
     "options": [
-      "fragment",
-      "(taking) notes",
-      "navy blue",
-      "regular holiday"
+      "正方形",
+      "祝日",
+      "紺",
+      "淡水"
     ],
     "correctIndex": 2,
     "openjlpt_id": "d197a98346",
     "source": "OpenJLPT",
     "explanation": "こん — navy blue",
-    "distractor_ids": [
-      "23b8c22f05",
-      "22def1bae6",
-      "976f457eb1"
+    "distractor_words": [
+      "正方形",
+      "祝日",
+      "淡水"
     ]
   },
   {
     "id": "jlpt-n2-vocab-009",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 在学（ざいがく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"(enrolled) in school\".",
     "options": [
-      "band",
-      "wastepaper",
-      "area",
-      "(enrolled) in school"
+      "仲直り",
+      "登場",
+      "回転",
+      "在学"
     ],
     "correctIndex": 3,
     "openjlpt_id": "a761bdb540",
     "source": "OpenJLPT",
     "explanation": "ざいがく — (enrolled) in school",
-    "distractor_ids": [
-      "26ac2e6e2c",
-      "216a25fa32",
-      "4e0ee519ff"
+    "distractor_words": [
+      "仲直り",
+      "登場",
+      "回転"
     ]
   },
   {
     "id": "jlpt-n2-vocab-010",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 羨ましい（うらやましい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"envious\".",
     "options": [
-      "careless",
-      "envious",
-      "square",
-      "heavy"
+      "物凄い",
+      "羨ましい",
+      "だらしない",
+      "懐かしい"
     ],
     "correctIndex": 1,
     "openjlpt_id": "d40a8e4a7f",
     "source": "OpenJLPT",
     "explanation": "うらやましい — envious",
-    "distractor_ids": [
-      "f4192e4cee",
-      "30b0419cee",
-      "832c092cc8"
+    "distractor_words": [
+      "物凄い",
+      "だらしない",
+      "懐かしい"
     ]
   },
   {
     "id": "jlpt-n2-vocab-011",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 延びる（のびる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to be prolonged\".",
     "options": [
-      "to be prolonged",
-      "union",
-      "to obtain",
-      "difference"
+      "延びる",
+      "放れる",
+      "生える",
+      "煮える"
     ],
     "correctIndex": 0,
     "openjlpt_id": "3eb9301644",
     "source": "OpenJLPT",
     "explanation": "のびる — to be prolonged",
-    "distractor_ids": [
-      "1be15a39e4",
-      "8b9f651fdb",
-      "b34032ae3f"
+    "distractor_words": [
+      "放れる",
+      "生える",
+      "煮える"
     ]
   },
   {
     "id": "jlpt-n2-vocab-012",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for しびれる（しびれる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to become numb\".",
     "options": [
-      "to be finished",
-      "cross",
-      "to become numb",
-      "a rest"
+      "外れる",
+      "放れる",
+      "しびれる",
+      "生える"
     ],
     "correctIndex": 2,
     "openjlpt_id": "fea2ab6e2e",
     "source": "OpenJLPT",
     "explanation": "しびれる — to become numb",
-    "distractor_ids": [
-      "d75d3e2220",
-      "66ee085d61",
-      "7aceba5b88"
+    "distractor_words": [
+      "外れる",
+      "放れる",
+      "生える"
     ]
   },
   {
     "id": "jlpt-n2-vocab-013",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for マイナス（マイナス）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"minus\".",
     "options": [
-      "to remove",
-      "minus",
-      "here and there",
-      "course"
+      "修繕",
+      "マイナス",
+      "リポート",
+      "区分"
     ],
     "correctIndex": 1,
     "openjlpt_id": "286b27e0f2",
     "source": "OpenJLPT",
     "explanation": "マイナス — minus",
-    "distractor_ids": [
-      "930ef80781",
-      "c14d253e1f",
-      "986998f6c6"
+    "distractor_words": [
+      "修繕",
+      "リポート",
+      "区分"
     ]
   },
   {
     "id": "jlpt-n2-vocab-014",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 冷やす（ひやす）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to cool\".",
     "options": [
-      "prevention",
-      "print",
-      "to cool",
-      "to trick"
+      "卸す",
+      "注す",
+      "冷やす",
+      "濡らす"
     ],
     "correctIndex": 2,
     "openjlpt_id": "30d9cc84d3",
     "source": "OpenJLPT",
     "explanation": "ひやす — to cool",
-    "distractor_ids": [
-      "6861953f14",
-      "a992ca5e44",
-      "931842c186"
+    "distractor_words": [
+      "卸す",
+      "注す",
+      "濡らす"
     ]
   },
   {
     "id": "jlpt-n2-vocab-015",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 漁業（ぎょぎょう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"fishing (industry)\".",
     "options": [
-      "opportunity",
-      "fisherman",
-      "meeting",
-      "fishing (industry)"
+      "受取",
+      "銅",
+      "小遣い",
+      "漁業"
     ],
     "correctIndex": 3,
     "openjlpt_id": "adc5e4cf48",
     "source": "OpenJLPT",
     "explanation": "ぎょぎょう — fishing (industry)",
-    "distractor_ids": [
-      "2e9324e58b",
-      "e7815da48e",
-      "fc4bbe285e"
+    "distractor_words": [
+      "受取",
+      "銅",
+      "小遣い"
     ]
   },
   {
     "id": "jlpt-n2-vocab-016",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 鈴（すず）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"bell\".",
     "options": [
-      "calligraphy",
-      "bell",
-      "biography",
-      "directing arrow"
+      "テーマ",
+      "鈴",
+      "領事",
+      "プラットホーム"
     ],
     "correctIndex": 1,
     "openjlpt_id": "6f9035b499",
     "source": "OpenJLPT",
     "explanation": "すず — bell",
-    "distractor_ids": [
-      "eddf7e2d4e",
-      "4495c01e89",
-      "ca5e766ec3"
+    "distractor_words": [
+      "テーマ",
+      "領事",
+      "プラットホーム"
     ]
   },
   {
     "id": "jlpt-n2-vocab-017",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 並行（へいこう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"(going) side by side\".",
     "options": [
-      "(going) side by side",
-      "to be reflected",
-      "dumb",
-      "boundary"
+      "並行",
+      "対立",
+      "裏口",
+      "行列"
     ],
     "correctIndex": 0,
     "openjlpt_id": "e59175c727",
     "source": "OpenJLPT",
     "explanation": "へいこう — (going) side by side",
-    "distractor_ids": [
-      "46b2bb8278",
-      "34b4191f3c",
-      "a34e91aa05"
+    "distractor_words": [
+      "対立",
+      "裏口",
+      "行列"
     ]
   },
   {
     "id": "jlpt-n2-vocab-018",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 払い戻す（はらいもどす）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to repay\".",
     "options": [
-      "bringing",
-      "to warm",
-      "to repay",
-      "classification"
+      "取り出す",
+      "蒸す",
+      "払い戻す",
+      "延ばす"
     ],
     "correctIndex": 2,
     "openjlpt_id": "eecaaf06e0",
     "source": "OpenJLPT",
     "explanation": "はらいもどす — to repay",
-    "distractor_ids": [
-      "1c8441a1d8",
-      "a7a7a09d5d",
-      "e0669895cc"
+    "distractor_words": [
+      "取り出す",
+      "蒸す",
+      "延ばす"
     ]
   },
   {
     "id": "jlpt-n2-vocab-019",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 祝日（しゅくじつ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"national holiday\".",
     "options": [
-      "national holiday",
-      "pupil (of eye)",
-      "training",
-      "shell"
+      "祝日",
+      "伝記",
+      "正方形",
+      "防犯"
     ],
     "correctIndex": 0,
     "openjlpt_id": "b215f81bda",
     "source": "OpenJLPT",
     "explanation": "しゅくじつ — national holiday",
-    "distractor_ids": [
-      "1d5c12f6ef",
-      "7283639663",
-      "973a798dc6"
+    "distractor_words": [
+      "伝記",
+      "正方形",
+      "防犯"
     ]
   },
   {
     "id": "jlpt-n2-vocab-020",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 間隔（かんかく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"space\".",
     "options": [
-      "carpenter",
-      "landlord",
-      "social sciences",
-      "space"
+      "不通",
+      "敬語",
+      "将棋",
+      "間隔"
     ],
     "correctIndex": 3,
     "openjlpt_id": "1974a3d703",
     "source": "OpenJLPT",
     "explanation": "かんかく — space",
-    "distractor_ids": [
-      "68ab7ff29a",
-      "7b3793ce89",
-      "ef02a97b60"
+    "distractor_words": [
+      "不通",
+      "敬語",
+      "将棋"
     ]
   },
   {
     "id": "jlpt-n2-vocab-021",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 蘇る（よみがえる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to be resurrected\".",
     "options": [
-      "to be resurrected",
-      "to be tied together",
-      "to grow",
-      "to run into"
+      "蘇る",
+      "迫る",
+      "上る",
+      "暖まる"
     ],
     "correctIndex": 0,
     "openjlpt_id": "369ccb3349",
     "source": "OpenJLPT",
     "explanation": "よみがえる — to be resurrected",
-    "distractor_ids": [
-      "4223cee806",
-      "5cee671ad8",
-      "0d38dcb15b"
+    "distractor_words": [
+      "迫る",
+      "上る",
+      "暖まる"
     ]
   },
   {
     "id": "jlpt-n2-vocab-022",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 強引（ごういん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"overbearing\".",
     "options": [
-      "filial piety",
-      "overbearing",
-      "indirection",
-      "knitting wool"
+      "不規則",
+      "強引",
+      "派手",
+      "物騒"
     ],
     "correctIndex": 1,
     "openjlpt_id": "0e34bf193f",
     "source": "OpenJLPT",
     "explanation": "ごういん — overbearing",
-    "distractor_ids": [
-      "8dc2573306",
-      "36c872b693",
-      "4a553ba46b"
+    "distractor_words": [
+      "不規則",
+      "派手",
+      "物騒"
     ]
   },
   {
     "id": "jlpt-n2-vocab-023",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 調味料（ちょうみりょう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"condiment\".",
     "options": [
-      "elbow",
-      "poster",
-      "condiment",
-      "probability"
+      "寝巻",
+      "確率",
+      "調味料",
+      "夕立"
     ],
     "correctIndex": 2,
     "openjlpt_id": "e96e1a98b6",
     "source": "OpenJLPT",
     "explanation": "ちょうみりょう — condiment",
-    "distractor_ids": [
-      "9b7b87e488",
-      "1558d7ee11",
-      "33cd091e92"
+    "distractor_words": [
+      "寝巻",
+      "確率",
+      "夕立"
     ]
   },
   {
     "id": "jlpt-n2-vocab-024",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 連合（れんごう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"union\".",
     "options": [
-      "cleaning",
-      "sewing machine",
-      "ocean",
-      "union"
+      "乾燥",
+      "発電",
+      "輸血",
+      "連合"
     ],
     "correctIndex": 3,
     "openjlpt_id": "b34032ae3f",
     "source": "OpenJLPT",
     "explanation": "れんごう — union",
-    "distractor_ids": [
-      "49cdd6ad6a",
-      "63e012c794",
-      "90c68d3dba"
+    "distractor_words": [
+      "乾燥",
+      "発電",
+      "輸血"
     ]
   },
   {
     "id": "jlpt-n2-vocab-025",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 繋がる（つながる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to be tied together\".",
     "options": [
-      "to be tied together",
-      "to adopt (measure, proposal)",
-      "yawn",
-      "to tell"
+      "繋がる",
+      "近寄る",
+      "迫る",
+      "上る"
     ],
     "correctIndex": 0,
     "openjlpt_id": "5cee671ad8",
     "source": "OpenJLPT",
     "explanation": "つながる — to be tied together",
-    "distractor_ids": [
-      "cce9ade407",
-      "4f70e78ef3",
-      "616b7719e0"
+    "distractor_words": [
+      "近寄る",
+      "迫る",
+      "上る"
     ]
   },
   {
     "id": "jlpt-n2-vocab-026",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 回数券（かいすうけん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"book of tickets\".",
     "options": [
-      "book of tickets",
-      "end",
-      "utensil",
-      "writing"
+      "回数券",
+      "間隔",
+      "区域",
+      "随筆"
     ],
     "correctIndex": 0,
     "openjlpt_id": "c7d511e624",
     "source": "OpenJLPT",
     "explanation": "かいすうけん — book of tickets",
-    "distractor_ids": [
-      "780f916fa8",
-      "99315b3aee",
-      "1c91d6bc15"
+    "distractor_words": [
+      "間隔",
+      "区域",
+      "随筆"
     ]
   },
   {
     "id": "jlpt-n2-vocab-027",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 自習（じしゅう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"self-study\".",
     "options": [
-      "inspection",
-      "underline",
-      "crown",
-      "self-study"
+      "応援",
+      "製作",
+      "抽象",
+      "自習"
     ],
     "correctIndex": 3,
     "openjlpt_id": "2a85f686f4",
     "source": "OpenJLPT",
     "explanation": "じしゅう — self-study",
-    "distractor_ids": [
-      "0221781ce9",
-      "1350b0aa0e",
-      "3786c907e1"
+    "distractor_words": [
+      "応援",
+      "製作",
+      "抽象"
     ]
   },
   {
     "id": "jlpt-n2-vocab-028",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 郵送（ゆうそう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"mailing\".",
     "options": [
-      "to punctuate",
-      "symbol",
-      "to rub",
-      "mailing"
+      "自習",
+      "解放",
+      "鑑賞",
+      "郵送"
     ],
     "correctIndex": 3,
     "openjlpt_id": "571cc2e0e4",
     "source": "OpenJLPT",
     "explanation": "ゆうそう — mailing",
-    "distractor_ids": [
-      "d986b84f53",
-      "a81e282d67",
-      "88cf21661c"
+    "distractor_words": [
+      "自習",
+      "解放",
+      "鑑賞"
     ]
   },
   {
     "id": "jlpt-n2-vocab-029",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 観測（かんそく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"observation\".",
     "options": [
-      "the foot",
-      "observation",
-      "to threaten",
-      "government official"
+      "受験",
+      "観測",
+      "発売",
+      "抽象"
     ],
     "correctIndex": 1,
     "openjlpt_id": "8c683a54cf",
     "source": "OpenJLPT",
     "explanation": "かんそく — observation",
-    "distractor_ids": [
-      "3744253331",
-      "7c38991890",
-      "1277bd1687"
+    "distractor_words": [
+      "受験",
+      "発売",
+      "抽象"
     ]
   },
   {
     "id": "jlpt-n2-vocab-030",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 一休み（ひとやすみ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"a rest\".",
     "options": [
-      "pleasure",
-      "mutual",
-      "a rest",
-      "thumb"
+      "引越し",
+      "改札",
+      "一休み",
+      "出勤"
     ],
     "correctIndex": 2,
     "openjlpt_id": "d75d3e2220",
     "source": "OpenJLPT",
     "explanation": "ひとやすみ — a rest",
-    "distractor_ids": [
-      "434ce23ca6",
-      "fa78df043e",
-      "56a3bbe2fa"
+    "distractor_words": [
+      "引越し",
+      "改札",
+      "出勤"
     ]
   },
   {
     "id": "jlpt-n2-vocab-031",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ほどく（ほどく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to unfasten\".",
     "options": [
-      "to remove",
-      "to burn",
-      "to unfasten",
-      "to be taught"
+      "突く",
+      "砕く",
+      "ほどく",
+      "拭く"
     ],
     "correctIndex": 2,
     "openjlpt_id": "33932ce3b2",
     "source": "OpenJLPT",
     "explanation": "ほどく — to unfasten",
-    "distractor_ids": [
-      "acbef70f9e",
-      "986998f6c6",
-      "991f3cdf5d"
+    "distractor_words": [
+      "突く",
+      "砕く",
+      "拭く"
     ]
   },
   {
     "id": "jlpt-n2-vocab-032",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 埋める（うめる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to bury\".",
     "options": [
-      "to connect",
-      "to bury",
-      "to brush gently",
-      "to burn"
+      "揃える",
+      "埋める",
+      "言付ける",
+      "含める"
     ],
     "correctIndex": 1,
     "openjlpt_id": "04779b98e7",
     "source": "OpenJLPT",
     "explanation": "うめる — to bury",
-    "distractor_ids": [
-      "9b2486562a",
-      "af6be1f335",
-      "3a13a46214"
+    "distractor_words": [
+      "揃える",
+      "言付ける",
+      "含める"
     ]
   },
   {
     "id": "jlpt-n2-vocab-033",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 殻（から）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"shell\".",
     "options": [
-      "shell",
-      "mutual",
-      "maid",
-      "self-defense"
+      "殻",
+      "吐き気",
+      "和英",
+      "コーラス"
     ],
     "correctIndex": 0,
     "openjlpt_id": "1d5c12f6ef",
     "source": "OpenJLPT",
     "explanation": "から — shell",
-    "distractor_ids": [
-      "2797d01152",
-      "434ce23ca6",
-      "43664d2055"
+    "distractor_words": [
+      "吐き気",
+      "和英",
+      "コーラス"
     ]
   },
   {
     "id": "jlpt-n2-vocab-034",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 砕ける（くだける）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to break\".",
     "options": [
-      "to be shut out",
-      "to break",
-      "to behave",
-      "end"
+      "生える",
+      "砕ける",
+      "煮える",
+      "放れる"
     ],
     "correctIndex": 1,
     "openjlpt_id": "9b6426d781",
     "source": "OpenJLPT",
     "explanation": "くだける — to break",
-    "distractor_ids": [
-      "a2d96b6d4b",
-      "780f916fa8",
-      "5d0fdd4eb9"
+    "distractor_words": [
+      "生える",
+      "煮える",
+      "放れる"
     ]
   },
   {
     "id": "jlpt-n2-vocab-035",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 素質（そしつ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"character\".",
     "options": [
-      "public",
-      "hiccough",
-      "character",
-      "standard"
+      "風呂敷",
+      "敬語",
+      "素質",
+      "独り言"
     ],
     "correctIndex": 2,
     "openjlpt_id": "5880c88977",
     "source": "OpenJLPT",
     "explanation": "そしつ — character",
-    "distractor_ids": [
-      "47b2831015",
-      "eaed415671",
-      "d1d2e93a7e"
+    "distractor_words": [
+      "風呂敷",
+      "敬語",
+      "独り言"
     ]
   },
   {
     "id": "jlpt-n2-vocab-036",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 衣食住（いしょくじゅう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"necessities of life (food, clothing, etc.)\".",
     "options": [
-      "necessities of life (food, clothing, etc.)",
-      "true adjective",
-      "filial piety",
-      "geological features"
+      "衣食住",
+      "植木",
+      "水平線",
+      "和英"
     ],
     "correctIndex": 0,
     "openjlpt_id": "05292c6357",
     "source": "OpenJLPT",
     "explanation": "いしょくじゅう — necessities of life (food, clothing, etc.)",
-    "distractor_ids": [
-      "1dd7773559",
-      "4a553ba46b",
-      "c482b68182"
+    "distractor_words": [
+      "植木",
+      "水平線",
+      "和英"
     ]
   },
   {
     "id": "jlpt-n2-vocab-037",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 悔しい（くやしい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"regrettable\".",
     "options": [
-      "dull (e.g. a knife)",
-      "insistent",
-      "pale",
-      "regrettable"
+      "危うい",
+      "懐かしい",
+      "清い",
+      "悔しい"
     ],
     "correctIndex": 3,
     "openjlpt_id": "07f20a5682",
     "source": "OpenJLPT",
     "explanation": "くやしい — regrettable",
-    "distractor_ids": [
-      "9aeb7de3a0",
-      "f24da46d2e",
-      "bef1949982"
+    "distractor_words": [
+      "危うい",
+      "懐かしい",
+      "清い"
     ]
   },
   {
     "id": "jlpt-n2-vocab-038",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 親指（おやゆび）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"thumb\".",
     "options": [
-      "suspension",
-      "thumb",
-      "term",
-      "medicine(s)"
+      "剃刀",
+      "親指",
+      "恩恵",
+      "実力"
     ],
     "correctIndex": 1,
     "openjlpt_id": "fa78df043e",
     "source": "OpenJLPT",
     "explanation": "おやゆび — thumb",
-    "distractor_ids": [
-      "03d04bc918",
-      "9821841c8a",
-      "52ce5488e0"
+    "distractor_words": [
+      "剃刀",
+      "恩恵",
+      "実力"
     ]
   },
   {
     "id": "jlpt-n2-vocab-039",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 受取（うけとり）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"receipt\".",
     "options": [
-      "excuse",
-      "nausea",
-      "attached",
-      "receipt"
+      "顕微鏡",
+      "響き",
+      "都心",
+      "受取"
     ],
     "correctIndex": 3,
     "openjlpt_id": "503bf9a13e",
     "source": "OpenJLPT",
     "explanation": "うけとり — receipt",
-    "distractor_ids": [
-      "c78f53bc65",
-      "116a3145bb",
-      "c377958d2d"
+    "distractor_words": [
+      "顕微鏡",
+      "響き",
+      "都心"
     ]
   },
   {
     "id": "jlpt-n2-vocab-040",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 上る（のぼる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to ascend\".",
     "options": [
-      "to ascend",
-      "to deify",
-      "to heat",
-      "to let go"
+      "上る",
+      "重なる",
+      "生る",
+      "蘇る"
     ],
     "correctIndex": 0,
     "openjlpt_id": "ca7d4e8426",
     "source": "OpenJLPT",
     "explanation": "のぼる — to ascend",
-    "distractor_ids": [
-      "83e03509af",
-      "f28930bb60",
-      "a8392b4138"
+    "distractor_words": [
+      "重なる",
+      "生る",
+      "蘇る"
     ]
   },
   {
     "id": "jlpt-n2-vocab-041",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 定休日（ていきゅうび）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"regular holiday\".",
     "options": [
-      "revision",
-      "regular holiday",
-      "porcelain bowl",
-      "zero"
+      "ねじ",
+      "定休日",
+      "スカーフ",
+      "弱点"
     ],
     "correctIndex": 1,
     "openjlpt_id": "976f457eb1",
     "source": "OpenJLPT",
     "explanation": "ていきゅうび — regular holiday",
-    "distractor_ids": [
-      "e8edb84ce0",
-      "8ad5593989",
-      "7a30ecc911"
+    "distractor_words": [
+      "ねじ",
+      "スカーフ",
+      "弱点"
     ]
   },
   {
     "id": "jlpt-n2-vocab-042",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 厳重（げんじゅう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"strict\".",
     "options": [
-      "pointed end",
-      "unclean",
-      "noun",
-      "strict"
+      "卑怯",
+      "派手",
+      "不規則",
+      "厳重"
     ],
     "correctIndex": 3,
     "openjlpt_id": "970abb48c1",
     "source": "OpenJLPT",
     "explanation": "げんじゅう — strict",
-    "distractor_ids": [
-      "f00e187c45",
-      "bc08ae4b7c",
-      "7864bfeb34"
+    "distractor_words": [
+      "卑怯",
+      "派手",
+      "不規則"
     ]
   },
   {
     "id": "jlpt-n2-vocab-043",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 執筆（しっぴつ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"writing\".",
     "options": [
-      "to punctuate",
-      "exceptional",
-      "writing",
-      "misunderstanding"
+      "受験",
+      "特売",
+      "執筆",
+      "指定"
     ],
     "correctIndex": 2,
     "openjlpt_id": "99315b3aee",
     "source": "OpenJLPT",
     "explanation": "しっぴつ — writing",
-    "distractor_ids": [
-      "d2028709e8",
-      "d986b84f53",
-      "bb3f226564"
+    "distractor_words": [
+      "受験",
+      "特売",
+      "指定"
     ]
   },
   {
     "id": "jlpt-n2-vocab-044",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 線路（せんろ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"line\".",
     "options": [
-      "line",
-      "freezing",
-      "request",
-      "bandage"
+      "線路",
+      "湿気",
+      "塊",
+      "盆"
     ],
     "correctIndex": 0,
     "openjlpt_id": "018cb37372",
     "source": "OpenJLPT",
     "explanation": "せんろ — line",
-    "distractor_ids": [
-      "86c59f38ea",
-      "fbfef46ca3",
-      "f77bd3fe09"
+    "distractor_words": [
+      "湿気",
+      "塊",
+      "盆"
     ]
   },
   {
     "id": "jlpt-n2-vocab-045",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for うんと（うんと）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"a great deal\".",
     "options": [
-      "a great deal",
-      "clever",
-      "once",
-      "to one's heart's content"
+      "うんと",
+      "いよいよ",
+      "比較的",
+      "大して"
     ],
     "correctIndex": 0,
     "openjlpt_id": "b3f892f900",
     "source": "OpenJLPT",
     "explanation": "うんと — a great deal",
-    "distractor_ids": [
-      "46ba179deb",
-      "4799821899",
-      "99ff21adbb"
+    "distractor_words": [
+      "いよいよ",
+      "比較的",
+      "大して"
     ]
   },
   {
     "id": "jlpt-n2-vocab-046",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 区分（くぶん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"division\".",
     "options": [
-      "two days after tomorrow",
-      "to hang",
-      "police",
-      "division"
+      "包装",
+      "包帯",
+      "応用",
+      "区分"
     ],
     "correctIndex": 3,
     "openjlpt_id": "23d7da744e",
     "source": "OpenJLPT",
     "explanation": "くぶん — division",
-    "distractor_ids": [
-      "4799d6a1c2",
-      "b589376271",
-      "5be78c1183"
+    "distractor_words": [
+      "包装",
+      "包帯",
+      "応用"
     ]
   },
   {
     "id": "jlpt-n2-vocab-047",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 取り出す（とりだす）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to take out\".",
     "options": [
-      "to take out",
-      "prevention",
-      "to press",
-      "to mince"
+      "取り出す",
+      "超す",
+      "払い戻す",
+      "転がす"
     ],
     "correctIndex": 0,
     "openjlpt_id": "ba14fcca73",
     "source": "OpenJLPT",
     "explanation": "とりだす — to take out",
-    "distractor_ids": [
-      "74cbfdc674",
-      "9cfafbb8c6",
-      "931842c186"
+    "distractor_words": [
+      "超す",
+      "払い戻す",
+      "転がす"
     ]
   },
   {
     "id": "jlpt-n2-vocab-048",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 寮（りょう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"hostel\".",
     "options": [
-      "hostel",
-      "punctuation marks",
-      "rounding up (fractions)",
-      "katakana"
+      "寮",
+      "電球",
+      "碗",
+      "手続き"
     ],
     "correctIndex": 0,
     "openjlpt_id": "cbaa0ef1a5",
     "source": "OpenJLPT",
     "explanation": "りょう — hostel",
-    "distractor_ids": [
-      "828b802390",
-      "855762ebcc",
-      "597a6eed85"
+    "distractor_words": [
+      "電球",
+      "碗",
+      "手続き"
     ]
   },
   {
     "id": "jlpt-n2-vocab-049",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 基礎（きそ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"foundation\".",
     "options": [
-      "free",
-      "band",
-      "foundation",
-      "fairy tale"
+      "防犯",
+      "編物",
+      "基礎",
+      "実物"
     ],
     "correctIndex": 2,
     "openjlpt_id": "cf3f89597d",
     "source": "OpenJLPT",
     "explanation": "きそ — foundation",
-    "distractor_ids": [
-      "d434669f71",
-      "ea25add742",
-      "26ac2e6e2c"
+    "distractor_words": [
+      "防犯",
+      "編物",
+      "実物"
     ]
   },
   {
     "id": "jlpt-n2-vocab-050",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for またぐ（またぐ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to straddle\".",
     "options": [
-      "to bury",
-      "to govern",
-      "to straddle",
-      "to accomplish"
+      "嗅ぐ",
+      "担ぐ",
+      "またぐ",
+      "坊や"
     ],
     "correctIndex": 2,
     "openjlpt_id": "9113dd771d",
     "source": "OpenJLPT",
     "explanation": "またぐ — to straddle",
-    "distractor_ids": [
-      "49a74a09d2",
-      "04779b98e7",
-      "758801b3ed"
+    "distractor_words": [
+      "嗅ぐ",
+      "担ぐ",
+      "坊や"
     ]
   },
   {
     "id": "jlpt-n2-vocab-051",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 中身（なかみ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"contents\".",
     "options": [
-      "contents",
-      "capacity",
-      "restroom",
-      "grade school student"
+      "中身",
+      "県庁",
+      "手前",
+      "遊園地"
     ],
     "correctIndex": 0,
     "openjlpt_id": "9f7b77e398",
     "source": "OpenJLPT",
     "explanation": "なかみ — contents",
-    "distractor_ids": [
-      "5ff53bdd4b",
-      "56af2956cf",
-      "070b42aa61"
+    "distractor_words": [
+      "県庁",
+      "手前",
+      "遊園地"
     ]
   },
   {
     "id": "jlpt-n2-vocab-052",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for まあまあ（まあまあ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"so-so\".",
     "options": [
-      "so-so",
-      "fraction (part of)",
-      "private",
-      "prevention of crime"
+      "まあまあ",
+      "敬語",
+      "刺す",
+      "利害"
     ],
     "correctIndex": 0,
     "openjlpt_id": "1e3e361278",
     "source": "OpenJLPT",
     "explanation": "まあまあ — so-so",
-    "distractor_ids": [
-      "ec35d72f72",
-      "93cb131fbe",
-      "a82d4898b1"
+    "distractor_words": [
+      "敬語",
+      "刺す",
+      "利害"
     ]
   },
   {
     "id": "jlpt-n2-vocab-053",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 注す（さす）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to pour (drink)\".",
     "options": [
-      "writing",
-      "to pour (drink)",
-      "to tell",
-      "to pierce"
+      "為す",
+      "注す",
+      "取り出す",
+      "亡くす"
     ],
     "correctIndex": 1,
     "openjlpt_id": "815d723df8",
     "source": "OpenJLPT",
     "explanation": "さす — to pour (drink)",
-    "distractor_ids": [
-      "319bcb97fb",
-      "99315b3aee",
-      "4219eb63bc"
+    "distractor_words": [
+      "為す",
+      "取り出す",
+      "亡くす"
     ]
   },
   {
     "id": "jlpt-n2-vocab-054",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 速力（そくりょく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"speed\".",
     "options": [
-      "interpretation",
-      "speed",
-      "moat",
-      "bathrobe"
+      "食器",
+      "速力",
+      "溶岩",
+      "会館"
     ],
     "correctIndex": 1,
     "openjlpt_id": "944327c467",
     "source": "OpenJLPT",
     "explanation": "そくりょく — speed",
-    "distractor_ids": [
-      "57b588755b",
-      "ad94c2b563",
-      "1a3e85188c"
+    "distractor_words": [
+      "食器",
+      "溶岩",
+      "会館"
     ]
   },
   {
     "id": "jlpt-n2-vocab-055",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 絵の具（えのぐ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"colors\".",
     "options": [
-      "colors",
-      "opening",
-      "blood pressure",
-      "freezing"
+      "絵の具",
+      "女の人",
+      "スマート",
+      "免税"
     ],
     "correctIndex": 0,
     "openjlpt_id": "5b77043dfc",
     "source": "OpenJLPT",
     "explanation": "えのぐ — colors",
-    "distractor_ids": [
-      "2e616b4606",
-      "fbfef46ca3",
-      "c85140bde0"
+    "distractor_words": [
+      "女の人",
+      "スマート",
+      "免税"
     ]
   },
   {
     "id": "jlpt-n2-vocab-056",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for しぼむ（しぼむ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to wither\".",
     "options": [
-      "interview",
-      "dwelling",
-      "to wither",
-      "self-defense"
+      "飛び込む",
+      "清む",
+      "しぼむ",
+      "思い込む"
     ],
     "correctIndex": 2,
     "openjlpt_id": "ff3e20c269",
     "source": "OpenJLPT",
     "explanation": "しぼむ — to wither",
-    "distractor_ids": [
-      "af4ec56b6b",
-      "43664d2055",
-      "571cef47c2"
+    "distractor_words": [
+      "飛び込む",
+      "清む",
+      "思い込む"
     ]
   },
   {
     "id": "jlpt-n2-vocab-057",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 四つ角（よつかど）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"four corners\".",
     "options": [
-      "four corners",
-      "base",
-      "exit and entrance",
-      "bed"
+      "四つ角",
+      "叔母さん",
+      "英文",
+      "剃刀"
     ],
     "correctIndex": 0,
     "openjlpt_id": "f94edce7c7",
     "source": "OpenJLPT",
     "explanation": "よつかど — four corners",
-    "distractor_ids": [
-      "e1f1434b63",
-      "c2522be364",
-      "573b247c42"
+    "distractor_words": [
+      "叔母さん",
+      "英文",
+      "剃刀"
     ]
   },
   {
     "id": "jlpt-n2-vocab-058",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 鐘（かね）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"bell\".",
     "options": [
-      "nylon",
-      "base",
-      "bell",
-      "good weather"
+      "坊や",
+      "地盤",
+      "鐘",
+      "庖丁"
     ],
     "correctIndex": 2,
     "openjlpt_id": "b7fdaa59f1",
     "source": "OpenJLPT",
     "explanation": "かね — bell",
-    "distractor_ids": [
-      "bf9ca7e7bf",
-      "5543a2efce",
-      "c2522be364"
+    "distractor_words": [
+      "坊や",
+      "地盤",
+      "庖丁"
     ]
   },
   {
     "id": "jlpt-n2-vocab-059",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 清む（すむ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to become clear (water, air, etc.)\".",
     "options": [
-      "to starve",
-      "failure of electricity",
-      "to step aside",
-      "to become clear (water, air, etc.)"
+      "思い込む",
+      "しぼむ",
+      "飛び込む",
+      "清む"
     ],
     "correctIndex": 3,
     "openjlpt_id": "aac375dbab",
     "source": "OpenJLPT",
     "explanation": "すむ — to become clear (water, air, etc.)",
-    "distractor_ids": [
-      "2f31e3b193",
-      "79095736b4",
-      "c20bb40c25"
+    "distractor_words": [
+      "思い込む",
+      "しぼむ",
+      "飛び込む"
     ]
   },
   {
     "id": "jlpt-n2-vocab-060",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 引き止める（ひきとめる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to detain\".",
     "options": [
-      "to increase",
-      "to detain",
-      "to raise",
-      "to collect"
+      "埋める",
+      "引き止める",
+      "治める",
+      "詫びる"
     ],
     "correctIndex": 1,
     "openjlpt_id": "d19f56d467",
     "source": "OpenJLPT",
     "explanation": "ひきとめる — to detain",
-    "distractor_ids": [
-      "c3c21a7396",
-      "6bb4cc0f8f",
-      "8c256fc677"
+    "distractor_words": [
+      "埋める",
+      "治める",
+      "詫びる"
     ]
   },
   {
     "id": "jlpt-n2-vocab-061",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 留守番（るすばん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"care-taking\".",
     "options": [
-      "enquiry",
-      "end",
-      "care-taking",
-      "alcove"
+      "解答",
+      "勝負",
+      "留守番",
+      "造船"
     ],
     "correctIndex": 2,
     "openjlpt_id": "f7e0cf6ddd",
     "source": "OpenJLPT",
     "explanation": "るすばん — care-taking",
-    "distractor_ids": [
-      "210e2fdd0b",
-      "4b0f18eaab",
-      "780f916fa8"
+    "distractor_words": [
+      "解答",
+      "勝負",
+      "造船"
     ]
   },
   {
     "id": "jlpt-n2-vocab-062",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 含める（ふくめる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to include\".",
     "options": [
-      "marking",
-      "to translate",
-      "to include",
-      "designation"
+      "混ぜる",
+      "引き止める",
+      "含める",
+      "存じる"
     ],
     "correctIndex": 2,
     "openjlpt_id": "c77f6491db",
     "source": "OpenJLPT",
     "explanation": "ふくめる — to include",
-    "distractor_ids": [
-      "202a506f55",
-      "b79565a0c1",
-      "c34c2c465e"
+    "distractor_words": [
+      "混ぜる",
+      "引き止める",
+      "存じる"
     ]
   },
   {
     "id": "jlpt-n2-vocab-063",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 応用（おうよう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"application\".",
     "options": [
-      "application",
-      "prize",
-      "grumbling",
-      "in addition"
+      "応用",
+      "お代わり",
+      "断定",
+      "指定"
     ],
     "correctIndex": 0,
     "openjlpt_id": "8ccc07ea5d",
     "source": "OpenJLPT",
     "explanation": "おうよう — application",
-    "distractor_ids": [
-      "7ad4368b60",
-      "ee82459309",
-      "826de86dee"
+    "distractor_words": [
+      "お代わり",
+      "断定",
+      "指定"
     ]
   },
   {
     "id": "jlpt-n2-vocab-064",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 為替（かわせ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"money order\".",
     "options": [
-      "established price",
-      "questions and answers",
-      "commuter pass",
-      "money order"
+      "レベル",
+      "校庭",
+      "瀬戸物",
+      "為替"
     ],
     "correctIndex": 3,
     "openjlpt_id": "4dc356b41b",
     "source": "OpenJLPT",
     "explanation": "かわせ — money order",
-    "distractor_ids": [
-      "4877098dca",
-      "ee838de1c4",
-      "89e28626e0"
+    "distractor_words": [
+      "レベル",
+      "校庭",
+      "瀬戸物"
     ]
   },
   {
     "id": "jlpt-n2-vocab-065",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 初旬（しょじゅん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"first 10 days of the month\".",
     "options": [
-      "first 10 days of the month",
-      "chest of drawers",
-      "suddenly",
-      "rust (colour)"
+      "初旬",
+      "始終",
+      "平日",
+      "毎度"
     ],
     "correctIndex": 0,
     "openjlpt_id": "e76bcb6926",
     "source": "OpenJLPT",
     "explanation": "しょじゅん — first 10 days of the month",
-    "distractor_ids": [
-      "c1935c3827",
-      "313b301ef7",
-      "92b4c96bb2"
+    "distractor_words": [
+      "始終",
+      "平日",
+      "毎度"
     ]
   },
   {
     "id": "jlpt-n2-vocab-066",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for サイレン（サイレン）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"siren\".",
     "options": [
-      "private railway",
-      "packing",
-      "siren",
-      "freezing"
+      "早口",
+      "初級",
+      "サイレン",
+      "実物"
     ],
     "correctIndex": 2,
     "openjlpt_id": "6e6f741279",
     "source": "OpenJLPT",
     "explanation": "サイレン — siren",
-    "distractor_ids": [
-      "fbfef46ca3",
-      "df23c49a07",
-      "ba4823a59d"
+    "distractor_words": [
+      "早口",
+      "初級",
+      "実物"
     ]
   },
   {
     "id": "jlpt-n2-vocab-067",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 刺す（さす）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to pierce\".",
     "options": [
-      "to spread",
-      "conclusion",
-      "to be taught",
-      "to pierce"
+      "転がす",
+      "耕す",
+      "取り消す",
+      "刺す"
     ],
     "correctIndex": 3,
     "openjlpt_id": "4219eb63bc",
     "source": "OpenJLPT",
     "explanation": "さす — to pierce",
-    "distractor_ids": [
-      "4d386fdf0d",
-      "3a6dab968a",
-      "acbef70f9e"
+    "distractor_words": [
+      "転がす",
+      "耕す",
+      "取り消す"
     ]
   },
   {
     "id": "jlpt-n2-vocab-068",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 揃える（そろえる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to put things in order\".",
     "options": [
-      "to tell",
-      "to look again",
-      "reply",
-      "to put things in order"
+      "暖める",
+      "埋める",
+      "繋げる",
+      "揃える"
     ],
     "correctIndex": 3,
     "openjlpt_id": "b64bdd0f95",
     "source": "OpenJLPT",
     "explanation": "そろえる — to put things in order",
-    "distractor_ids": [
-      "0c08f09a61",
-      "319bcb97fb",
-      "a2d437e191"
+    "distractor_words": [
+      "暖める",
+      "埋める",
+      "繋げる"
     ]
   },
   {
     "id": "jlpt-n2-vocab-069",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 蛍光灯（けいこうとう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"fluorescent lamp\".",
     "options": [
-      "fluorescent lamp",
-      "short term",
-      "necessities",
-      "line"
+      "蛍光灯",
+      "祖先",
+      "学年",
+      "盗難"
     ],
     "correctIndex": 0,
     "openjlpt_id": "f7b99bf02c",
     "source": "OpenJLPT",
     "explanation": "けいこうとう — fluorescent lamp",
-    "distractor_ids": [
-      "af99de8ced",
-      "acc981db7a",
-      "4c123afdff"
+    "distractor_words": [
+      "祖先",
+      "学年",
+      "盗難"
     ]
   },
   {
     "id": "jlpt-n2-vocab-070",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 快晴（かいせい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"good weather\".",
     "options": [
-      "bullet train (very high speed)",
-      "good weather",
-      "weak point",
-      "colors"
+      "基礎",
+      "快晴",
+      "実物",
+      "当番"
     ],
     "correctIndex": 1,
     "openjlpt_id": "bf9ca7e7bf",
     "source": "OpenJLPT",
     "explanation": "かいせい — good weather",
-    "distractor_ids": [
-      "817a8e8089",
-      "a1700e2e42",
-      "5b77043dfc"
+    "distractor_words": [
+      "基礎",
+      "実物",
+      "当番"
     ]
   },
   {
     "id": "jlpt-n2-vocab-071",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 解説（かいせつ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"explanation\".",
     "options": [
-      "to bury",
-      "to apply",
-      "explanation",
-      "report"
+      "測量",
+      "強化",
+      "解説",
+      "作成"
     ],
     "correctIndex": 2,
     "openjlpt_id": "5b8c65c480",
     "source": "OpenJLPT",
     "explanation": "かいせつ — explanation",
-    "distractor_ids": [
-      "326d5d92a7",
-      "a5a037fa3e",
-      "04779b98e7"
+    "distractor_words": [
+      "測量",
+      "強化",
+      "作成"
     ]
   },
   {
     "id": "jlpt-n2-vocab-072",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 早速（さっそく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"at once\".",
     "options": [
-      "steadily",
-      "immediately following",
-      "light",
-      "at once"
+      "さっさと",
+      "大して",
+      "おさきに",
+      "早速"
     ],
     "correctIndex": 3,
     "openjlpt_id": "256e7a9058",
     "source": "OpenJLPT",
     "explanation": "さっそく — at once",
-    "distractor_ids": [
-      "ec5e038faf",
-      "b14b139308",
-      "c974175389"
+    "distractor_words": [
+      "さっさと",
+      "大して",
+      "おさきに"
     ]
   },
   {
     "id": "jlpt-n2-vocab-073",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 順序（じゅんじょ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"order\".",
     "options": [
-      "order",
-      "abacus",
-      "reply",
-      "system"
+      "順序",
+      "書留",
+      "三角",
+      "受取"
     ],
     "correctIndex": 0,
     "openjlpt_id": "e4c2d40066",
     "source": "OpenJLPT",
     "explanation": "じゅんじょ — order",
-    "distractor_ids": [
-      "fa1efb5872",
-      "a2d437e191",
-      "0632807791"
+    "distractor_words": [
+      "書留",
+      "三角",
+      "受取"
     ]
   },
   {
     "id": "jlpt-n2-vocab-074",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ひとまず（ひとまず）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"for the present\".",
     "options": [
-      "stealthily",
-      "the other day",
-      "in order",
-      "for the present"
+      "早速",
+      "なにしろ",
+      "ぜひとも",
+      "ひとまず"
     ],
     "correctIndex": 3,
     "openjlpt_id": "0e1f5e1a46",
     "source": "OpenJLPT",
     "explanation": "ひとまず — for the present",
-    "distractor_ids": [
-      "fb8a8984be",
-      "9bc707785c",
-      "694809c6ed"
+    "distractor_words": [
+      "早速",
+      "なにしろ",
+      "ぜひとも"
     ]
   },
   {
     "id": "jlpt-n2-vocab-075",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 超す（こす）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to cross\".",
     "options": [
-      "to cross",
-      "to command",
-      "designation",
-      "to print"
+      "超す",
+      "乾かす",
+      "為す",
+      "おどかす"
     ],
     "correctIndex": 0,
     "openjlpt_id": "fa011c8770",
     "source": "OpenJLPT",
     "explanation": "こす — to cross",
-    "distractor_ids": [
-      "f66b8d1678",
-      "202a506f55",
-      "f3d6da3eed"
+    "distractor_words": [
+      "乾かす",
+      "為す",
+      "おどかす"
     ]
   },
   {
     "id": "jlpt-n2-vocab-076",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 納める（おさめる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to obtain\".",
     "options": [
-      "to stray (turn) from subject",
-      "to grow",
-      "to dig",
-      "to obtain"
+      "埋める",
+      "存じる",
+      "妨げる",
+      "納める"
     ],
     "correctIndex": 3,
     "openjlpt_id": "1be15a39e4",
     "source": "OpenJLPT",
     "explanation": "おさめる — to obtain",
-    "distractor_ids": [
-      "0d38dcb15b",
-      "9b36079d07",
-      "a29550babf"
+    "distractor_words": [
+      "埋める",
+      "存じる",
+      "妨げる"
     ]
   },
   {
     "id": "jlpt-n2-vocab-077",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 妨げる（さまたげる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to disturb\".",
     "options": [
-      "copy",
-      "analysis",
-      "to become cool",
-      "to disturb"
+      "納める",
+      "揚げる",
+      "溜める",
+      "妨げる"
     ],
     "correctIndex": 3,
     "openjlpt_id": "665fe9ee0b",
     "source": "OpenJLPT",
     "explanation": "さまたげる — to disturb",
-    "distractor_ids": [
-      "da73d5aa2c",
-      "0a69c6fc44",
-      "e9eff104ec"
+    "distractor_words": [
+      "納める",
+      "揚げる",
+      "溜める"
     ]
   },
   {
     "id": "jlpt-n2-vocab-078",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 編む（あむ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to knit\".",
     "options": [
-      "to scatter around",
-      "to knit",
-      "to put on clothes",
-      "production"
+      "挟む",
+      "編む",
+      "くるむ",
+      "払い込む"
     ],
     "correctIndex": 1,
     "openjlpt_id": "fb73ee2899",
     "source": "OpenJLPT",
     "explanation": "あむ — to knit",
-    "distractor_ids": [
-      "a26800f569",
-      "bec933e924",
-      "0ef594e9fa"
+    "distractor_words": [
+      "挟む",
+      "くるむ",
+      "払い込む"
     ]
   },
   {
     "id": "jlpt-n2-vocab-079",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 反省（はんせい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"reflection\".",
     "options": [
-      "fixed number of regular personnel",
-      "middle",
-      "reflection",
-      "superior(s)"
+      "抽象",
+      "拡充",
+      "反省",
+      "引算"
     ],
     "correctIndex": 2,
     "openjlpt_id": "80f055ce16",
     "source": "OpenJLPT",
     "explanation": "はんせい — reflection",
-    "distractor_ids": [
-      "628bff4e9f",
-      "c864ff58da",
-      "27bf4e665a"
+    "distractor_words": [
+      "抽象",
+      "拡充",
+      "引算"
     ]
   },
   {
     "id": "jlpt-n2-vocab-080",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for かわいがる（かわいがる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to love\".",
     "options": [
-      "to love",
-      "to approach",
-      "to see off",
-      "to behead"
+      "かわいがる",
+      "あぶる",
+      "ちぎる",
+      "締め切る"
     ],
     "correctIndex": 0,
     "openjlpt_id": "53ec040c72",
     "source": "OpenJLPT",
     "explanation": "かわいがる — to love",
-    "distractor_ids": [
-      "ffd3c9c0d7",
-      "9a83f7bad1",
-      "2effe26e96"
+    "distractor_words": [
+      "あぶる",
+      "ちぎる",
+      "締め切る"
     ]
   },
   {
     "id": "jlpt-n2-vocab-081",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 偶数（ぐうすう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"even number\".",
     "options": [
-      "farewell",
-      "even number",
-      "at night",
-      "spring (e.g. coil, leaf)"
+      "防犯",
+      "偶数",
+      "毛糸",
+      "淡水"
     ],
     "correctIndex": 1,
     "openjlpt_id": "3b30a2fa68",
     "source": "OpenJLPT",
     "explanation": "ぐうすう — even number",
-    "distractor_ids": [
-      "acbd523fe5",
-      "b3718fbb1d",
-      "90910eca9c"
+    "distractor_words": [
+      "防犯",
+      "毛糸",
+      "淡水"
     ]
   },
   {
     "id": "jlpt-n2-vocab-082",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 憎らしい（にくらしい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"odious\".",
     "options": [
-      "odious",
-      "youthful",
-      "sorry (phrase)",
-      "regrettable"
+      "憎らしい",
+      "青白い",
+      "緩い",
+      "騒がしい"
     ],
     "correctIndex": 0,
     "openjlpt_id": "9c17a2ba5e",
     "source": "OpenJLPT",
     "explanation": "にくらしい — odious",
-    "distractor_ids": [
-      "55f0256479",
-      "4a0fdf436f",
-      "787560a4dd"
+    "distractor_words": [
+      "青白い",
+      "緩い",
+      "騒がしい"
     ]
   },
   {
     "id": "jlpt-n2-vocab-083",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for なにしろ（なにしろ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"at any rate\".",
     "options": [
-      "by all means (with sense of not taking no for an answer)",
-      "carelessly",
-      "(not so) much",
-      "at any rate"
+      "おさきに",
+      "もしかすると",
+      "いよいよ",
+      "なにしろ"
     ],
     "correctIndex": 3,
     "openjlpt_id": "f699a2ccb4",
     "source": "OpenJLPT",
     "explanation": "なにしろ — at any rate",
-    "distractor_ids": [
-      "415ca8e1aa",
-      "44ac40ea81",
-      "079b23ed2d"
+    "distractor_words": [
+      "おさきに",
+      "もしかすると",
+      "いよいよ"
     ]
   },
   {
     "id": "jlpt-n2-vocab-084",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 県庁（けんちょう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"prefectural office\".",
     "options": [
-      "prefectural office",
-      "noise (jarring, grating)",
-      "discount",
-      "North Pole"
+      "県庁",
+      "規準",
+      "講師",
+      "レインコート"
     ],
     "correctIndex": 0,
     "openjlpt_id": "a866de7476",
     "source": "OpenJLPT",
     "explanation": "けんちょう — prefectural office",
-    "distractor_ids": [
-      "2bf1b2ef65",
-      "5c180d80bf",
-      "e25f2eacb5"
+    "distractor_words": [
+      "規準",
+      "講師",
+      "レインコート"
     ]
   },
   {
     "id": "jlpt-n2-vocab-085",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 椀（わん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"Japanese soup bowl\".",
     "options": [
-      "direct current",
-      "thumb",
-      "Japanese soup bowl",
-      "light bulb"
+      "夕立",
+      "風呂敷",
+      "椀",
+      "スクール"
     ],
     "correctIndex": 2,
     "openjlpt_id": "bf1161cb2c",
     "source": "OpenJLPT",
     "explanation": "わん — Japanese soup bowl",
-    "distractor_ids": [
-      "b27701113c",
-      "eceb34f9ce",
-      "fa78df043e"
+    "distractor_words": [
+      "夕立",
+      "風呂敷",
+      "スクール"
     ]
   },
   {
     "id": "jlpt-n2-vocab-086",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for うろうろ（うろうろ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"loiteringly\".",
     "options": [
-      "on and after",
-      "continuously",
-      "loiteringly",
-      "weekday"
+      "ぎっしり",
+      "点々",
+      "うろうろ",
+      "力強い"
     ],
     "correctIndex": 2,
     "openjlpt_id": "159326fcca",
     "source": "OpenJLPT",
     "explanation": "うろうろ — loiteringly",
-    "distractor_ids": [
-      "f485f00a3a",
-      "5c1a471818",
-      "744459cac8"
+    "distractor_words": [
+      "ぎっしり",
+      "点々",
+      "力強い"
     ]
   },
   {
     "id": "jlpt-n2-vocab-087",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ねじ（ねじ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"(a) screw\".",
     "options": [
-      "(a) screw",
-      "division into equal parts",
-      "plain",
-      "old book"
+      "ねじ",
+      "受取",
+      "光線",
+      "性能"
     ],
     "correctIndex": 0,
     "openjlpt_id": "fbb67f254a",
     "source": "OpenJLPT",
     "explanation": "ねじ — (a) screw",
-    "distractor_ids": [
-      "f8022a178f",
-      "4c666ae659",
-      "6c5c091b7a"
+    "distractor_words": [
+      "受取",
+      "光線",
+      "性能"
     ]
   },
   {
     "id": "jlpt-n2-vocab-088",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 区切る（くぎる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to punctuate\".",
     "options": [
-      "to collect",
-      "receipt",
-      "to punctuate",
-      "cleaning"
+      "かじる",
+      "締め切る",
+      "区切る",
+      "あぶる"
     ],
     "correctIndex": 2,
     "openjlpt_id": "d986b84f53",
     "source": "OpenJLPT",
     "explanation": "くぎる — to punctuate",
-    "distractor_ids": [
-      "6bb4cc0f8f",
-      "3d33b9e224",
-      "55bcf17097"
+    "distractor_words": [
+      "かじる",
+      "締め切る",
+      "あぶる"
     ]
   },
   {
     "id": "jlpt-n2-vocab-089",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 機関車（きかんしゃ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"locomotive\".",
     "options": [
-      "an individual",
-      "radius",
-      "official announcement",
-      "locomotive"
+      "夕刊",
+      "吐き気",
+      "国王",
+      "機関車"
     ],
     "correctIndex": 3,
     "openjlpt_id": "ac216831fa",
     "source": "OpenJLPT",
     "explanation": "きかんしゃ — locomotive",
-    "distractor_ids": [
-      "ae01f3382f",
-      "efca806408",
-      "1652de8d6b"
+    "distractor_words": [
+      "夕刊",
+      "吐き気",
+      "国王"
     ]
   },
   {
     "id": "jlpt-n2-vocab-090",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 娯楽（ごらく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"pleasure\".",
     "options": [
-      "sea bathing",
-      "itinerary",
-      "pleasure",
-      "outline"
+      "下書き",
+      "投書",
+      "娯楽",
+      "行列"
     ],
     "correctIndex": 2,
     "openjlpt_id": "56a3bbe2fa",
     "source": "OpenJLPT",
     "explanation": "ごらく — pleasure",
-    "distractor_ids": [
-      "5562be30ed",
-      "3741d0a778",
-      "aacfb8a265"
+    "distractor_words": [
+      "下書き",
+      "投書",
+      "行列"
     ]
   },
   {
     "id": "jlpt-n2-vocab-091",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 毛皮（けがわ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"fur\".",
     "options": [
-      "electro-magnetic wave",
-      "(measuring) ruler",
-      "fur",
-      "standard"
+      "椀",
+      "プラットホーム",
+      "毛皮",
+      "花嫁"
     ],
     "correctIndex": 2,
     "openjlpt_id": "57249a323c",
     "source": "OpenJLPT",
     "explanation": "けがわ — fur",
-    "distractor_ids": [
-      "a272d2c2a2",
-      "ad05abb348",
-      "4cacf4f050"
+    "distractor_words": [
+      "椀",
+      "プラットホーム",
+      "花嫁"
     ]
   },
   {
     "id": "jlpt-n2-vocab-092",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for しょうがない（しょうがない）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"there's no (other) way\".",
     "options": [
-      "noisy",
-      "there's no (other) way",
-      "happy event",
-      "inexcusable"
+      "やむをえない",
+      "しょうがない",
+      "手続き",
+      "習字"
     ],
     "correctIndex": 1,
     "openjlpt_id": "001d99a6ea",
     "source": "OpenJLPT",
     "explanation": "しょうがない — there's no (other) way",
-    "distractor_ids": [
-      "616698b578",
-      "c4d0463a66",
-      "f650563feb"
+    "distractor_words": [
+      "やむをえない",
+      "手続き",
+      "習字"
     ]
   },
   {
     "id": "jlpt-n2-vocab-093",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for お出掛け（おでかけ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"about to start out\".",
     "options": [
-      "figure",
-      "place of origin",
-      "(colloquial) urine",
-      "about to start out"
+      "中身",
+      "ローマじ",
+      "じゅうたん",
+      "お出掛け"
     ],
     "correctIndex": 3,
     "openjlpt_id": "07926933b7",
     "source": "OpenJLPT",
     "explanation": "おでかけ — about to start out",
-    "distractor_ids": [
-      "f082d73585",
-      "90d2b5236d",
-      "ae0de59adb"
+    "distractor_words": [
+      "中身",
+      "ローマじ",
+      "じゅうたん"
     ]
   },
   {
     "id": "jlpt-n2-vocab-094",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for もたれる（もたれる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to lean against\".",
     "options": [
-      "shipbuilding",
-      "answer",
-      "to lean against",
-      "to boil"
+      "溶ける",
+      "あわてる",
+      "もたれる",
+      "凍える"
     ],
     "correctIndex": 2,
     "openjlpt_id": "32ffe9094a",
     "source": "OpenJLPT",
     "explanation": "もたれる — to lean against",
-    "distractor_ids": [
-      "20c36b34c7",
-      "6db2edc7e2",
-      "60f61bf258"
+    "distractor_words": [
+      "溶ける",
+      "あわてる",
+      "凍える"
     ]
   },
   {
     "id": "jlpt-n2-vocab-095",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 謙遜（けんそん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"humble\".",
     "options": [
-      "humble",
-      "cooler",
-      "equation",
-      "suspension"
+      "謙遜",
+      "そうっと",
+      "敬語",
+      "組み立てる"
     ],
     "correctIndex": 0,
     "openjlpt_id": "84dd8f8c0c",
     "source": "OpenJLPT",
     "explanation": "けんそん — humble",
-    "distractor_ids": [
-      "999262d7d8",
-      "f48b6d18cb",
-      "81a3e89786"
+    "distractor_words": [
+      "そうっと",
+      "敬語",
+      "組み立てる"
     ]
   },
   {
     "id": "jlpt-n2-vocab-096",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 碗（わん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"bowl\".",
     "options": [
-      "comb",
-      "head",
-      "instrument",
-      "bowl"
+      "コンクール",
+      "高度",
+      "薬指",
+      "碗"
     ],
     "correctIndex": 3,
     "openjlpt_id": "c1a788035c",
     "source": "OpenJLPT",
     "explanation": "わん — bowl",
-    "distractor_ids": [
-      "e0f08f770f",
-      "669b5f080c",
-      "3c701afc3b"
+    "distractor_words": [
+      "コンクール",
+      "高度",
+      "薬指"
     ]
   },
   {
     "id": "jlpt-n2-vocab-097",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 揃う（そろう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to become complete\".",
     "options": [
-      "negligence",
-      "to be tied together",
-      "to become complete",
-      "to grow thick"
+      "整う",
+      "すれちがう",
+      "揃う",
+      "匂う"
     ],
     "correctIndex": 2,
     "openjlpt_id": "1e7604b6ba",
     "source": "OpenJLPT",
     "explanation": "そろう — to become complete",
-    "distractor_ids": [
-      "5cee671ad8",
-      "5ebf9b904d",
-      "705663b2ad"
+    "distractor_words": [
+      "整う",
+      "すれちがう",
+      "匂う"
     ]
   },
   {
     "id": "jlpt-n2-vocab-098",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 挟む（はさむ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to interpose\".",
     "options": [
-      "to interpose",
-      "to broaden",
-      "recruiting",
-      "interview"
+      "挟む",
+      "編む",
+      "くるむ",
+      "払い込む"
     ],
     "correctIndex": 0,
     "openjlpt_id": "aeac8de8f8",
     "source": "OpenJLPT",
     "explanation": "はさむ — to interpose",
-    "distractor_ids": [
-      "b1eb46ec35",
-      "439a30e9ec",
-      "9784d74af5"
+    "distractor_words": [
+      "編む",
+      "くるむ",
+      "払い込む"
     ]
   },
   {
     "id": "jlpt-n2-vocab-099",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 散る（ちる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to fall\".",
     "options": [
-      "to be blessed with",
-      "to fall",
-      "to keep in custody",
-      "self-defense"
+      "暖まる",
+      "散る",
+      "威張る",
+      "上る"
     ],
     "correctIndex": 1,
     "openjlpt_id": "1cc1f1f36a",
     "source": "OpenJLPT",
     "explanation": "ちる — to fall",
-    "distractor_ids": [
-      "eafba17b69",
-      "43664d2055",
-      "d9f7dc8efd"
+    "distractor_words": [
+      "暖まる",
+      "威張る",
+      "上る"
     ]
   },
   {
     "id": "jlpt-n2-vocab-100",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 隙間（すきま）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"crevice\".",
     "options": [
-      "pupil (of eye)",
-      "bride",
-      "crevice",
-      "lighthouse"
+      "オーバーコート",
+      "四つ角",
+      "隙間",
+      "学部"
     ],
     "correctIndex": 2,
     "openjlpt_id": "172c14a0d6",
     "source": "OpenJLPT",
     "explanation": "すきま — crevice",
-    "distractor_ids": [
-      "4ab329eb4e",
-      "fb23ffb300",
-      "7283639663"
+    "distractor_words": [
+      "オーバーコート",
+      "四つ角",
+      "学部"
     ]
   },
   {
     "id": "jlpt-n2-vocab-101",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 成分（せいぶん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"ingredient\".",
     "options": [
-      "ingredient",
-      "dangerous",
-      "month (last third of)",
-      "electric fan"
+      "成分",
+      "乾電池",
+      "不通",
+      "芸能"
     ],
     "correctIndex": 0,
     "openjlpt_id": "649455971d",
     "source": "OpenJLPT",
     "explanation": "せいぶん — ingredient",
-    "distractor_ids": [
-      "bc2ada9b5a",
-      "f1c3e724c1",
-      "1435dc6685"
+    "distractor_words": [
+      "乾電池",
+      "不通",
+      "芸能"
     ]
   },
   {
     "id": "jlpt-n2-vocab-102",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 女房（にょうぼう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"wife\".",
     "options": [
-      "necklace",
-      "wife",
-      "advanced level",
-      "both sides"
+      "剃刀",
+      "女房",
+      "小指",
+      "災難"
     ],
     "correctIndex": 1,
     "openjlpt_id": "1bec520d49",
     "source": "OpenJLPT",
     "explanation": "にょうぼう — wife",
-    "distractor_ids": [
-      "76526f6c6f",
-      "3b1ff7f0c5",
-      "ae08e25e3d"
+    "distractor_words": [
+      "剃刀",
+      "小指",
+      "災難"
     ]
   },
   {
     "id": "jlpt-n2-vocab-103",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 基盤（きばん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"foundation\".",
     "options": [
-      "arrival in Japan",
-      "foundation",
-      "law",
-      "princess"
+      "形容詞",
+      "基盤",
+      "校舎",
+      "親類"
     ],
     "correctIndex": 1,
     "openjlpt_id": "629536cb8c",
     "source": "OpenJLPT",
     "explanation": "きばん — foundation",
-    "distractor_ids": [
-      "2c59eb6f09",
-      "242ec4e108",
-      "dcd1a67561"
+    "distractor_words": [
+      "形容詞",
+      "校舎",
+      "親類"
     ]
   },
   {
     "id": "jlpt-n2-vocab-104",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 列島（れっとう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"chain of islands\".",
     "options": [
-      "shop which handles Western-style apparel and accessories",
-      "chain of islands",
-      "gang",
-      "first 10 days of the month"
+      "庖丁",
+      "列島",
+      "標本",
+      "あらすじ"
     ],
     "correctIndex": 1,
     "openjlpt_id": "77ff01a624",
     "source": "OpenJLPT",
     "explanation": "れっとう — chain of islands",
-    "distractor_ids": [
-      "0ac7cfded0",
-      "40481ab25c",
-      "e76bcb6926"
+    "distractor_words": [
+      "庖丁",
+      "標本",
+      "あらすじ"
     ]
   },
   {
     "id": "jlpt-n2-vocab-105",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for あわてる（あわてる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to become confused\".",
     "options": [
-      "to imitate",
-      "breakup",
-      "to become confused",
-      "to sit (down)"
+      "ずれる",
+      "しびれる",
+      "あわてる",
+      "外れる"
     ],
     "correctIndex": 2,
     "openjlpt_id": "dedd8df548",
     "source": "OpenJLPT",
     "explanation": "あわてる — to become confused",
-    "distractor_ids": [
-      "8852d50289",
-      "0e03441ea9",
-      "620159fe47"
+    "distractor_words": [
+      "ずれる",
+      "しびれる",
+      "外れる"
     ]
   },
   {
     "id": "jlpt-n2-vocab-106",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 掛け算（かけざん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"multiplication\".",
     "options": [
-      "multiplication",
-      "opening",
-      "idea",
-      "plain"
+      "掛け算",
+      "椀",
+      "速力",
+      "蒸気"
     ],
     "correctIndex": 0,
     "openjlpt_id": "e3cd081438",
     "source": "OpenJLPT",
     "explanation": "かけざん — multiplication",
-    "distractor_ids": [
-      "79169045a2",
-      "88886a432e",
-      "c85140bde0"
+    "distractor_words": [
+      "椀",
+      "速力",
+      "蒸気"
     ]
   },
   {
     "id": "jlpt-n2-vocab-107",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 所々（ところどころ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"here and there\".",
     "options": [
-      "musical instrument",
-      "fluorescent lamp",
-      "drum",
-      "here and there"
+      "一斉",
+      "始終",
+      "初旬",
+      "所々"
     ],
     "correctIndex": 3,
     "openjlpt_id": "c14d253e1f",
     "source": "OpenJLPT",
     "explanation": "ところどころ — here and there",
-    "distractor_ids": [
-      "f7b99bf02c",
-      "05e77cc928",
-      "9490de4029"
+    "distractor_words": [
+      "一斉",
+      "始終",
+      "初旬"
     ]
   },
   {
     "id": "jlpt-n2-vocab-108",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 溶かす（とかす）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to melt\".",
     "options": [
-      "to burn",
-      "questions and answers",
-      "to heat",
-      "to melt"
+      "刺す",
+      "濡らす",
+      "超す",
+      "溶かす"
     ],
     "correctIndex": 3,
     "openjlpt_id": "278c0d538f",
     "source": "OpenJLPT",
     "explanation": "とかす — to melt",
-    "distractor_ids": [
-      "ee838de1c4",
-      "83e03509af",
-      "991f3cdf5d"
+    "distractor_words": [
+      "刺す",
+      "濡らす",
+      "超す"
     ]
   },
   {
     "id": "jlpt-n2-vocab-109",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 初級（しょきゅう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"elementary level\".",
     "options": [
-      "judge",
-      "connection",
-      "elementary level",
-      "materials"
+      "早口",
+      "祭日",
+      "初級",
+      "編物"
     ],
     "correctIndex": 2,
     "openjlpt_id": "9756805cd8",
     "source": "OpenJLPT",
     "explanation": "しょきゅう — elementary level",
-    "distractor_ids": [
-      "50810e22cf",
-      "e9427e3ec2",
-      "3adb9ea016"
+    "distractor_words": [
+      "早口",
+      "祭日",
+      "編物"
     ]
   },
   {
     "id": "jlpt-n2-vocab-110",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 概論（がいろん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"intro\".",
     "options": [
-      "light bulb",
-      "intro",
-      "crown",
-      "necessities of life (food, clothing, etc.)"
+      "製作",
+      "概論",
+      "区分",
+      "清掃"
     ],
     "correctIndex": 1,
     "openjlpt_id": "9d3f3397da",
     "source": "OpenJLPT",
     "explanation": "がいろん — intro",
-    "distractor_ids": [
-      "eceb34f9ce",
-      "05292c6357",
-      "0221781ce9"
+    "distractor_words": [
+      "製作",
+      "区分",
+      "清掃"
     ]
   },
   {
     "id": "jlpt-n2-vocab-111",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 句読点（くとうてん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"punctuation marks\".",
     "options": [
-      "middle-aged gentleman",
-      "North Pole",
-      "punctuation marks",
-      "lumber"
+      "南極",
+      "住まい",
+      "句読点",
+      "小遣い"
     ],
     "correctIndex": 2,
     "openjlpt_id": "597a6eed85",
     "source": "OpenJLPT",
     "explanation": "くとうてん — punctuation marks",
-    "distractor_ids": [
-      "2bf1b2ef65",
-      "658b7e4c12",
-      "b6e9e55b54"
+    "distractor_words": [
+      "南極",
+      "住まい",
+      "小遣い"
     ]
   },
   {
     "id": "jlpt-n2-vocab-112",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 転がす（ころがす）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to roll\".",
     "options": [
-      "construction work",
-      "to exceed",
-      "copy",
-      "to roll"
+      "蒸す",
+      "散らかす",
+      "濡らす",
+      "転がす"
     ],
     "correctIndex": 3,
     "openjlpt_id": "0a7920d310",
     "source": "OpenJLPT",
     "explanation": "ころがす — to roll",
-    "distractor_ids": [
-      "c730681c17",
-      "da73d5aa2c",
-      "816ebfcccc"
+    "distractor_words": [
+      "蒸す",
+      "散らかす",
+      "濡らす"
     ]
   },
   {
     "id": "jlpt-n2-vocab-113",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 広々（ひろびろ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"extensive\".",
     "options": [
-      "line",
-      "extensive",
-      "yawn",
-      "dangerous"
+      "性能",
+      "広々",
+      "祭日",
+      "茶色い"
     ],
     "correctIndex": 1,
     "openjlpt_id": "32731cb8f2",
     "source": "OpenJLPT",
     "explanation": "ひろびろ — extensive",
-    "distractor_ids": [
-      "af99de8ced",
-      "1435dc6685",
-      "4f70e78ef3"
+    "distractor_words": [
+      "性能",
+      "祭日",
+      "茶色い"
     ]
   },
   {
     "id": "jlpt-n2-vocab-114",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for だらしない（だらしない）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"slovenly\".",
     "options": [
-      "smoky",
-      "reassuring",
-      "insistent",
-      "slovenly"
+      "薄暗い",
+      "懐かしい",
+      "悔しい",
+      "だらしない"
     ],
     "correctIndex": 3,
     "openjlpt_id": "69caece3b1",
     "source": "OpenJLPT",
     "explanation": "だらしない — slovenly",
-    "distractor_ids": [
-      "1a83e76669",
-      "bef1949982",
-      "5d1e8c2428"
+    "distractor_words": [
+      "薄暗い",
+      "懐かしい",
+      "悔しい"
     ]
   },
   {
     "id": "jlpt-n2-vocab-115",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 争う（あらそう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to dispute\".",
     "options": [
-      "to freeze",
-      "to come from",
-      "to dispute",
-      "to imitate"
+      "揃う",
+      "整う",
+      "争う",
+      "すれちがう"
     ],
     "correctIndex": 2,
     "openjlpt_id": "2c37f1e65a",
     "source": "OpenJLPT",
     "explanation": "あらそう — to dispute",
-    "distractor_ids": [
-      "8852d50289",
-      "b618cff56c",
-      "7b53295093"
+    "distractor_words": [
+      "揃う",
+      "整う",
+      "すれちがう"
     ]
   },
   {
     "id": "jlpt-n2-vocab-116",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 薬指（くすりゆび）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"ring finger\".",
     "options": [
-      "ring finger",
-      "suspension",
-      "scales",
-      "sentence in English"
+      "薬指",
+      "洒落",
+      "キャンパス",
+      "花嫁"
     ],
     "correctIndex": 0,
     "openjlpt_id": "1575a46d86",
     "source": "OpenJLPT",
     "explanation": "くすりゆび — ring finger",
-    "distractor_ids": [
-      "52ce5488e0",
-      "aa9dd05f1c",
-      "9d9cfcda72"
+    "distractor_words": [
+      "洒落",
+      "キャンパス",
+      "花嫁"
     ]
   },
   {
     "id": "jlpt-n2-vocab-117",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 昼寝（ひるね）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"nap (at home)\".",
     "options": [
-      "to jump",
-      "double",
-      "ruler",
-      "nap (at home)"
+      "仲直り",
+      "激増",
+      "生存",
+      "昼寝"
     ],
     "correctIndex": 3,
     "openjlpt_id": "4dcfec8f3b",
     "source": "OpenJLPT",
     "explanation": "ひるね — nap (at home)",
-    "distractor_ids": [
-      "32ae3dcc06",
-      "87313b2fe5",
-      "311803e490"
+    "distractor_words": [
+      "仲直り",
+      "激増",
+      "生存"
     ]
   },
   {
     "id": "jlpt-n2-vocab-118",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ぎっしり（ぎっしり）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"tightly\".",
     "options": [
-      "each",
-      "relatively",
-      "carelessly",
-      "tightly"
+      "うろうろ",
+      "点々",
+      "採点",
+      "ぎっしり"
     ],
     "correctIndex": 3,
     "openjlpt_id": "d84448f0f9",
     "source": "OpenJLPT",
     "explanation": "ぎっしり — tightly",
-    "distractor_ids": [
-      "079b23ed2d",
-      "121e30ca31",
-      "92f24db03c"
+    "distractor_words": [
+      "うろうろ",
+      "点々",
+      "採点"
     ]
   },
   {
     "id": "jlpt-n2-vocab-119",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for チョーク（チョーク）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"chock\".",
     "options": [
-      "chock",
-      "national holiday",
-      "(going) side by side",
-      "ticket window"
+      "チョーク",
+      "点数",
+      "物置",
+      "坊や"
     ],
     "correctIndex": 0,
     "openjlpt_id": "ba569eb176",
     "source": "OpenJLPT",
     "explanation": "チョーク — chock",
-    "distractor_ids": [
-      "950143400c",
-      "8c71b2d8dc",
-      "e59175c727"
+    "distractor_words": [
+      "点数",
+      "物置",
+      "坊や"
     ]
   },
   {
     "id": "jlpt-n2-vocab-120",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 看板（かんばん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"sign\".",
     "options": [
-      "sign",
-      "Japanese clothes",
-      "multiplication",
-      "effect"
+      "看板",
+      "時間割",
+      "きっかけ",
+      "ジャーナリスト"
     ],
     "correctIndex": 0,
     "openjlpt_id": "8af1f36bd4",
     "source": "OpenJLPT",
     "explanation": "かんばん — sign",
-    "distractor_ids": [
-      "19b3644127",
-      "e3cd081438",
-      "be99846d43"
+    "distractor_words": [
+      "時間割",
+      "きっかけ",
+      "ジャーナリスト"
     ]
   },
   {
     "id": "jlpt-n2-vocab-121",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 校舎（こうしゃ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"school building\".",
     "options": [
-      "school building",
-      "division (math)",
-      "having some knowledge of",
-      "altitude"
+      "校舎",
+      "矢印",
+      "踏切",
+      "素人"
     ],
     "correctIndex": 0,
     "openjlpt_id": "d873246045",
     "source": "OpenJLPT",
     "explanation": "こうしゃ — school building",
-    "distractor_ids": [
-      "2279b720b0",
-      "6a1dd228d7",
-      "4383ca8dd3"
+    "distractor_words": [
+      "矢印",
+      "踏切",
+      "素人"
     ]
   },
   {
     "id": "jlpt-n2-vocab-122",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 中途（ちゅうと）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"in the middle\".",
     "options": [
-      "nail",
-      "double",
-      "faucet",
-      "in the middle"
+      "貸間",
+      "おやすみ",
+      "大工",
+      "中途"
     ],
     "correctIndex": 3,
     "openjlpt_id": "d421260438",
     "source": "OpenJLPT",
     "explanation": "ちゅうと — in the middle",
-    "distractor_ids": [
-      "cfe52cc622",
-      "0525f8593c",
-      "311803e490"
+    "distractor_words": [
+      "貸間",
+      "おやすみ",
+      "大工"
     ]
   },
   {
     "id": "jlpt-n2-vocab-123",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 会館（かいかん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"meeting hall\".",
     "options": [
-      "packing",
-      "warrior",
-      "pepper",
-      "meeting hall"
+      "綱",
+      "個所",
+      "線路",
+      "会館"
     ],
     "correctIndex": 3,
     "openjlpt_id": "22bdd6c98d",
     "source": "OpenJLPT",
     "explanation": "かいかん — meeting hall",
-    "distractor_ids": [
-      "ebf84be776",
-      "32fc7863a8",
-      "df23c49a07"
+    "distractor_words": [
+      "綱",
+      "個所",
+      "線路"
     ]
   },
   {
     "id": "jlpt-n2-vocab-124",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 着ける（つける）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to attach\".",
     "options": [
-      "to taste",
-      "to attach",
-      "to hold (position)",
-      "to compare"
+      "薄める",
+      "着ける",
+      "溜める",
+      "繋げる"
     ],
     "correctIndex": 1,
     "openjlpt_id": "1122e34144",
     "source": "OpenJLPT",
     "explanation": "つける — to attach",
-    "distractor_ids": [
-      "a159655db4",
-      "8801305851",
-      "e62d8e80cc"
+    "distractor_words": [
+      "薄める",
+      "溜める",
+      "繋げる"
     ]
   },
   {
     "id": "jlpt-n2-vocab-125",
     "level": "N2",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 砕く（くだく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to break\".",
     "options": [
-      "collection",
-      "to break",
-      "to mimic",
-      "to comfort"
+      "裂く",
+      "砕く",
+      "拭く",
+      "突く"
     ],
     "correctIndex": 1,
     "openjlpt_id": "38dd9ee24e",
     "source": "OpenJLPT",
     "explanation": "くだく — to break",
-    "distractor_ids": [
-      "5313e18e96",
-      "674bed49d2",
-      "d786baf9ce"
+    "distractor_words": [
+      "裂く",
+      "拭く",
+      "突く"
     ]
   },
   {

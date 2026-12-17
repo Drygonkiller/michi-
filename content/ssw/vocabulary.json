@@ -73,22 +73,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 測る（はかる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to measure\".",
     "options": [
-      "to turn; to rotate",
-      "to put; to place",
-      "to measure",
-      "to distribute; to hand out"
+      "開ける",
+      "滑る",
+      "測る",
+      "積む"
     ],
     "correctIndex": 2,
     "word_id": "f3635c3e81",
     "source": "original",
     "explanation": "はかる — to measure",
-    "distractor_ids": [
-      "fba8500cbc",
-      "6cf70b3735",
-      "c67596aa1c"
+    "distractor_words": [
+      "開ける",
+      "滑る",
+      "積む"
     ]
   },
   {
@@ -142,22 +142,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 出口（でぐち）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"exit\".",
     "options": [
-      "transfer (person)",
-      "sterilization",
-      "exit",
-      "screwdriver"
+      "看護師",
+      "持ち帰り",
+      "出口",
+      "わかりません"
     ],
     "correctIndex": 2,
     "word_id": "7016090059",
     "source": "original",
     "explanation": "でぐち — exit",
-    "distractor_ids": [
-      "7a0a5bf124",
-      "3eeb25ee66",
-      "c2ea34287e"
+    "distractor_words": [
+      "看護師",
+      "持ち帰り",
+      "わかりません"
     ]
   },
   {
@@ -188,22 +188,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 欠勤（けっきん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"absence from work\".",
     "options": [
-      "absence from work",
-      "soup; broth",
-      "work duty; shift",
-      "stove; burner"
+      "欠勤",
+      "殺菌",
+      "禁止",
+      "コンロ"
     ],
     "correctIndex": 0,
     "word_id": "846738ba60",
     "source": "original",
     "explanation": "けっきん — absence from work",
-    "distractor_ids": [
-      "ef873bc352",
-      "85409ad46c",
-      "c63f0bc7f4"
+    "distractor_words": [
+      "殺菌",
+      "禁止",
+      "コンロ"
     ]
   },
   {
@@ -211,22 +211,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 月給（げっきゅう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"monthly salary\".",
     "options": [
-      "expiry date",
-      "facility; home",
-      "brush (paint)",
-      "monthly salary"
+      "点検",
+      "蛇口",
+      "みんな",
+      "月給"
     ],
     "correctIndex": 3,
     "word_id": "1f055c1c34",
     "source": "original",
     "explanation": "げっきゅう — monthly salary",
-    "distractor_ids": [
-      "89d505640b",
-      "0d85098a67",
-      "89f1c09c21"
+    "distractor_words": [
+      "点検",
+      "蛇口",
+      "みんな"
     ]
   },
   {
@@ -257,22 +257,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 削る（けずる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to shave; to cut down\".",
     "options": [
-      "to stir-fry",
-      "to shave; to cut down",
-      "to grill; to bake",
-      "to measure"
+      "壊す",
+      "削る",
+      "混ぜる",
+      "すすぐ"
     ],
     "correctIndex": 1,
     "word_id": "cb5cf29391",
     "source": "original",
     "explanation": "けずる — to shave; to cut down",
-    "distractor_ids": [
-      "8d9afc5b83",
-      "f3635c3e81",
-      "3fdc49e13d"
+    "distractor_words": [
+      "壊す",
+      "混ぜる",
+      "すすぐ"
     ]
   },
   {
@@ -280,22 +280,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 肉（にく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"meat\".",
     "options": [
-      "ruler",
-      "meat",
-      "leaving early",
-      "payment; bill"
+      "持ち帰り",
+      "肉",
+      "切り傷",
+      "仕事"
     ],
     "correctIndex": 1,
     "word_id": "2f79e1fce5",
     "source": "original",
     "explanation": "にく — meat",
-    "distractor_ids": [
-      "1822aa2f0b",
-      "d1e62c5f0e",
-      "6fad0b96ca"
+    "distractor_words": [
+      "持ち帰り",
+      "切り傷",
+      "仕事"
     ]
   },
   {
@@ -376,22 +376,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for のこぎり（のこぎり）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"saw\".",
     "options": [
-      "saw",
-      "vegetables",
-      "overtime work",
-      "cleaning"
+      "のこぎり",
+      "コンクリート",
+      "出勤",
+      "穴"
     ],
     "correctIndex": 0,
     "word_id": "5f3c3f7ed5",
     "source": "original",
     "explanation": "のこぎり — saw",
-    "distractor_ids": [
-      "9fd67a1496",
-      "49aaf03988",
-      "866822ad80"
+    "distractor_words": [
+      "コンクリート",
+      "出勤",
+      "穴"
     ]
   },
   {
@@ -399,22 +399,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 次に（つぎに）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"next\".",
     "options": [
-      "surely; always",
-      "next",
-      "how",
-      "for example"
+      "たまに",
+      "次に",
+      "高齢者",
+      "ドア"
     ],
     "correctIndex": 1,
     "word_id": "1162f0c058",
     "source": "original",
     "explanation": "つぎに — next",
-    "distractor_ids": [
-      "d5f6d866ef",
-      "1455934d05",
-      "bfdefc262a"
+    "distractor_words": [
+      "たまに",
+      "高齢者",
+      "ドア"
     ]
   },
   {
@@ -564,22 +564,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 上司（じょうし）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"boss; supervisor\".",
     "options": [
-      "transport; carrying",
-      "cooking; preparation",
-      "evacuation drill",
-      "boss; supervisor"
+      "道具",
+      "時給",
+      "フォーク",
+      "上司"
     ],
     "correctIndex": 3,
     "word_id": "c408874d46",
     "source": "original",
     "explanation": "じょうし — boss; supervisor",
-    "distractor_ids": [
-      "55e086abd6",
-      "7b5911bc8b",
-      "8c54cbb9d4"
+    "distractor_words": [
+      "道具",
+      "時給",
+      "フォーク"
     ]
   },
   {
@@ -756,22 +756,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 磨く（みがく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to polish; to brush\".",
     "options": [
-      "to get an electric shock",
-      "to stir-fry",
-      "to get tired",
-      "to polish; to brush"
+      "話す",
+      "持つ",
+      "腐る",
+      "磨く"
     ],
     "correctIndex": 3,
     "word_id": "b55da9d3e7",
     "source": "original",
     "explanation": "みがく — to polish; to brush",
-    "distractor_ids": [
-      "97ca0663d6",
-      "4ef562580a",
-      "8d9afc5b83"
+    "distractor_words": [
+      "話す",
+      "持つ",
+      "腐る"
     ]
   },
   {
@@ -852,22 +852,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 片付け（かたづけ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"tidying up; putting away\".",
     "options": [
-      "tidying up; putting away",
-      "work duty; shift",
-      "fire (disaster)",
-      "frying pan"
+      "片付け",
+      "血圧",
+      "介護",
+      "ご飯"
     ],
     "correctIndex": 0,
     "word_id": "5a6aa2b428",
     "source": "original",
     "explanation": "かたづけ — tidying up; putting away",
-    "distractor_ids": [
-      "7be020a7b0",
-      "7690e434fa",
-      "c63f0bc7f4"
+    "distractor_words": [
+      "血圧",
+      "介護",
+      "ご飯"
     ]
   },
   {
@@ -929,22 +929,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 忘れる（わすれる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to forget\".",
     "options": [
-      "to forget",
-      "to fall down; to collapse",
-      "to stir-fry",
-      "to pile up; to load"
+      "忘れる",
+      "手伝う",
+      "腐る",
+      "設置する"
     ],
     "correctIndex": 0,
     "word_id": "2a438695d5",
     "source": "original",
     "explanation": "わすれる — to forget",
-    "distractor_ids": [
-      "3f222ed08b",
-      "eed54c7394",
-      "8d9afc5b83"
+    "distractor_words": [
+      "手伝う",
+      "腐る",
+      "設置する"
     ]
   },
   {
@@ -998,22 +998,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ゴミ箱（ごみばこ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"trash can\".",
     "options": [
-      "child",
-      "cardboard box",
-      "trash can",
-      "broken bone; fracture"
+      "量",
+      "土",
+      "ゴミ箱",
+      "火災"
     ],
     "correctIndex": 2,
     "word_id": "7b1191d166",
     "source": "original",
     "explanation": "ごみばこ — trash can",
-    "distractor_ids": [
-      "1491a826f3",
-      "1e0fb7bad2",
-      "3cf171b6b8"
+    "distractor_words": [
+      "量",
+      "土",
+      "火災"
     ]
   },
   {
@@ -1094,22 +1094,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 気をつけて（きをつけて）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"Take care.\".",
     "options": [
-      "Please check.",
-      "Take care.",
-      "Excuse me for leaving first.",
-      "Nice to meet you; please treat me well."
+      "飲み物",
+      "気をつけて",
+      "下膳",
+      "お待たせしました"
     ],
     "correctIndex": 1,
     "word_id": "547d3b09c2",
     "source": "original",
     "explanation": "きをつけて — Take care.",
-    "distractor_ids": [
-      "68414bd403",
-      "219d5d9a9e",
-      "a4dc79718e"
+    "distractor_words": [
+      "飲み物",
+      "下膳",
+      "お待たせしました"
     ]
   },
   {
@@ -1236,22 +1236,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ありがとうございます（ありがとうございます）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"Thank you very much.\".",
     "options": [
-      "Are you OK?",
-      "I don't understand.",
-      "Please check.",
-      "Thank you very much."
+      "謝る",
+      "設置する",
+      "積む",
+      "ありがとうございます"
     ],
     "correctIndex": 3,
     "word_id": "21b2ba1811",
     "source": "original",
     "explanation": "ありがとうございます — Thank you very much.",
-    "distractor_ids": [
-      "f56b90092d",
-      "c8533c0af7",
-      "219d5d9a9e"
+    "distractor_words": [
+      "謝る",
+      "設置する",
+      "積む"
     ]
   },
   {
@@ -1259,22 +1259,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for レジ（レジ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"cash register\".",
     "options": [
-      "work gloves",
-      "cash register",
-      "egg",
-      "report"
+      "ベッド",
+      "レジ",
+      "塗装",
+      "受付"
     ],
     "correctIndex": 1,
     "word_id": "10ac27144e",
     "source": "original",
     "explanation": "レジ — cash register",
-    "distractor_ids": [
-      "44b17a7ff2",
-      "d9ac2c62dd",
-      "64442e2b72"
+    "distractor_words": [
+      "ベッド",
+      "塗装",
+      "受付"
     ]
   },
   {
@@ -1305,22 +1305,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 報告（ほうこく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"report\".",
     "options": [
-      "report",
-      "interview",
-      "taking medicine",
-      "vegetables"
+      "報告",
+      "カウンター",
+      "コンセント",
+      "流し"
     ],
     "correctIndex": 0,
     "word_id": "64442e2b72",
     "source": "original",
     "explanation": "ほうこく — report",
-    "distractor_ids": [
-      "cf15bb6dca",
-      "cdbcca581b",
-      "9fd67a1496"
+    "distractor_words": [
+      "カウンター",
+      "コンセント",
+      "流し"
     ]
   },
   {
@@ -1374,22 +1374,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 長さ（ながさ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"length\".",
     "options": [
-      "juice",
-      "length",
-      "first-aid kit",
-      "salary; pay"
+      "建設",
+      "長さ",
+      "寸法",
+      "患者"
     ],
     "correctIndex": 1,
     "word_id": "c4cd195750",
     "source": "original",
     "explanation": "ながさ — length",
-    "distractor_ids": [
-      "e8de2a0b73",
-      "4d0b5449c8",
-      "16c25d039a"
+    "distractor_words": [
+      "建設",
+      "寸法",
+      "患者"
     ]
   },
   {
@@ -1520,22 +1520,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 申し送り（もうしおくり）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"handover (report)\".",
     "options": [
-      "handover (report)",
-      "helmet",
-      "construction work",
-      "résumé"
+      "申し送り",
+      "壁",
+      "クレーム",
+      "大丈夫"
     ],
     "correctIndex": 0,
     "word_id": "41150dc459",
     "source": "original",
     "explanation": "もうしおくり — handover (report)",
-    "distractor_ids": [
-      "d2b3cdae5d",
-      "9367c005ae",
-      "980035d541"
+    "distractor_words": [
+      "壁",
+      "クレーム",
+      "大丈夫"
     ]
   },
   {
@@ -1589,22 +1589,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 呼吸（こきゅう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"breathing\".",
     "options": [
-      "blood pressure",
-      "futon; bedding",
-      "ladder",
-      "breathing"
+      "もちろん",
+      "いらっしゃいませ",
+      "水",
+      "呼吸"
     ],
     "correctIndex": 3,
     "word_id": "280e12a8d2",
     "source": "original",
     "explanation": "こきゅう — breathing",
-    "distractor_ids": [
-      "fb680f5999",
-      "6318f8f663",
-      "1cf8a4519b"
+    "distractor_words": [
+      "もちろん",
+      "いらっしゃいませ",
+      "水"
     ]
   },
   {
@@ -1635,22 +1635,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 長靴（ながぐつ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"rubber boots\".",
     "options": [
-      "soy sauce",
-      "blanket",
-      "dessert",
-      "rubber boots"
+      "刃物",
+      "みんな",
+      "遅刻",
+      "長靴"
     ],
     "correctIndex": 3,
     "word_id": "84ed89a6b3",
     "source": "original",
     "explanation": "ながぐつ — rubber boots",
-    "distractor_ids": [
-      "76e3bdc5c2",
-      "3a0602b737",
-      "fb28e5a896"
+    "distractor_words": [
+      "刃物",
+      "みんな",
+      "遅刻"
     ]
   },
   {
@@ -1658,22 +1658,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 勤務（きんむ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"work duty; shift\".",
     "options": [
-      "cooking; preparation",
-      "work duty; shift",
-      "clearing dishes",
-      "doctor"
+      "テーブル",
+      "勤務",
+      "どうやって",
+      "ゴミ"
     ],
     "correctIndex": 1,
     "word_id": "c63f0bc7f4",
     "source": "original",
     "explanation": "きんむ — work duty; shift",
-    "distractor_ids": [
-      "ac2c087a47",
-      "6ba187ec5e",
-      "55e086abd6"
+    "distractor_words": [
+      "テーブル",
+      "どうやって",
+      "ゴミ"
     ]
   },
   {
@@ -1812,22 +1812,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for わかりません（わかりません）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"I don't understand.\".",
     "options": [
-      "Certainly; understood.",
-      "I'm sorry.",
-      "Excuse me; I'm sorry.",
-      "I don't understand."
+      "禁止",
+      "ドライバー",
+      "蛇口",
+      "わかりません"
     ],
     "correctIndex": 3,
     "word_id": "c8533c0af7",
     "source": "original",
     "explanation": "わかりません — I don't understand.",
-    "distractor_ids": [
-      "de8c57eb96",
-      "20c6441222",
-      "5bbca21646"
+    "distractor_words": [
+      "禁止",
+      "ドライバー",
+      "蛇口"
     ]
   },
   {
@@ -1835,22 +1835,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for しまう（しまう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to put away\".",
     "options": [
-      "to open",
-      "to push",
-      "to tell; to convey",
-      "to put away"
+      "炒める",
+      "始まる",
+      "いつ",
+      "しまう"
     ],
     "correctIndex": 3,
     "word_id": "fab102aae8",
     "source": "original",
     "explanation": "しまう — to put away",
-    "distractor_ids": [
-      "8156a0974f",
-      "ced972c22a",
-      "bc5dffadac"
+    "distractor_words": [
+      "炒める",
+      "始まる",
+      "いつ"
     ]
   },
   {
@@ -1881,22 +1881,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 入れる（いれる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to put in\".",
     "options": [
-      "to boil; to simmer",
-      "to weld",
-      "to put in",
-      "to put away"
+      "提供する",
+      "しまう",
+      "入れる",
+      "ありがとうございます"
     ],
     "correctIndex": 2,
     "word_id": "8f80377ddd",
     "source": "original",
     "explanation": "いれる — to put in",
-    "distractor_ids": [
-      "2c26412029",
-      "a26b95c327",
-      "fab102aae8"
+    "distractor_words": [
+      "提供する",
+      "しまう",
+      "ありがとうございます"
     ]
   },
   {
@@ -2104,22 +2104,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for はじめまして（はじめまして）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"Nice to meet you.\".",
     "options": [
-      "Please tell me.",
-      "Please.",
-      "Nice to meet you.",
-      "Take care."
+      "地震",
+      "ジュース",
+      "はじめまして",
+      "急な"
     ],
     "correctIndex": 2,
     "word_id": "1a7b00c205",
     "source": "original",
     "explanation": "はじめまして — Nice to meet you.",
-    "distractor_ids": [
-      "547d3b09c2",
-      "61b867287a",
-      "c5c3df248e"
+    "distractor_words": [
+      "地震",
+      "ジュース",
+      "急な"
     ]
   },
   {
@@ -2127,22 +2127,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 行く（いく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to go\".",
     "options": [
-      "to teach; to tell",
-      "to go",
-      "to install; to set up",
-      "to warm up"
+      "止める",
+      "行く",
+      "頼む",
+      "重ねる"
     ],
     "correctIndex": 1,
     "word_id": "d74a571ffa",
     "source": "original",
     "explanation": "いく — to go",
-    "distractor_ids": [
-      "906314228f",
-      "0bfffc6498",
-      "b6a3c3ae07"
+    "distractor_words": [
+      "止める",
+      "頼む",
+      "重ねる"
     ]
   },
   {
@@ -2200,22 +2200,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for スープ（スープ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"soup\".",
     "options": [
-      "soup",
-      "floor",
-      "contact; communication",
-      "blade; sharp tool"
+      "スープ",
+      "ゴミ",
+      "鍵",
+      "売り切れ"
     ],
     "correctIndex": 0,
     "word_id": "c3efd63354",
     "source": "original",
     "explanation": "スープ — soup",
-    "distractor_ids": [
-      "1dd5b25768",
-      "5cfd73078e",
-      "ea8857cacf"
+    "distractor_words": [
+      "ゴミ",
+      "鍵",
+      "売り切れ"
     ]
   },
   {
@@ -2300,22 +2300,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 塗る（ぬる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to paint; to apply\".",
     "options": [
-      "to paint; to apply",
-      "to mix; to stir",
-      "to assemble",
-      "to cool; to chill"
+      "塗る",
+      "煮る",
+      "覚える",
+      "掘る"
     ],
     "correctIndex": 0,
     "word_id": "b5033db6b9",
     "source": "original",
     "explanation": "ぬる — to paint; to apply",
-    "distractor_ids": [
-      "b2cac23599",
-      "44336d41cd",
-      "c5a5b93885"
+    "distractor_words": [
+      "煮る",
+      "覚える",
+      "掘る"
     ]
   },
   {
@@ -2373,22 +2373,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 整理（せいり）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"tidying up; organizing\".",
     "options": [
-      "paint",
-      "fire (disaster)",
-      "tidying up; organizing",
-      "earthquake"
+      "体温",
+      "日勤",
+      "整理",
+      "会議"
     ],
     "correctIndex": 2,
     "word_id": "ff09347368",
     "source": "original",
     "explanation": "せいり — tidying up; organizing",
-    "distractor_ids": [
-      "9466fa8b99",
-      "7be020a7b0",
-      "39bc4feb97"
+    "distractor_words": [
+      "体温",
+      "日勤",
+      "会議"
     ]
   },
   {
@@ -2542,22 +2542,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 資材（しざい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"materials; supplies\".",
     "options": [
-      "cleaning",
-      "ambulance",
-      "company employee",
-      "materials; supplies"
+      "肉",
+      "勤務",
+      "患者",
+      "資材"
     ],
     "correctIndex": 3,
     "word_id": "e5918c7a8d",
     "source": "original",
     "explanation": "しざい — materials; supplies",
-    "distractor_ids": [
-      "d2d856b446",
-      "888dda3afd",
-      "189cb99075"
+    "distractor_words": [
+      "肉",
+      "勤務",
+      "患者"
     ]
   },
   {
@@ -2611,22 +2611,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for つまり（つまり）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"in other words\".",
     "options": [
-      "probably",
-      "together",
-      "in other words",
-      "absolutely; never (with negative)"
+      "トラブル",
+      "最後に",
+      "つまり",
+      "建築"
     ],
     "correctIndex": 2,
     "word_id": "e481416110",
     "source": "original",
     "explanation": "つまり — in other words",
-    "distractor_ids": [
-      "a273c25c9d",
-      "49bee152a3",
-      "e912796943"
+    "distractor_words": [
+      "トラブル",
+      "最後に",
+      "建築"
     ]
   },
   {
@@ -2711,22 +2711,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 材料（ざいりょう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"ingredients\".",
     "options": [
-      "tray",
-      "changing clothes",
-      "child",
-      "ingredients"
+      "溝",
+      "お茶",
+      "シフト",
+      "材料"
     ],
     "correctIndex": 3,
     "word_id": "e140c977bf",
     "source": "original",
     "explanation": "ざいりょう — ingredients",
-    "distractor_ids": [
-      "1cf505db3f",
-      "1e0fb7bad2",
-      "213816a413"
+    "distractor_words": [
+      "溝",
+      "お茶",
+      "シフト"
     ]
   },
   {
@@ -2803,22 +2803,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 味（あじ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"taste; flavour\".",
     "options": [
-      "reinforcing steel",
-      "sugar",
-      "taste; flavour",
-      "dessert"
+      "終業",
+      "赤ちゃん",
+      "味",
+      "ドライバー"
     ],
     "correctIndex": 2,
     "word_id": "50c0bf3e25",
     "source": "original",
     "explanation": "あじ — taste; flavour",
-    "distractor_ids": [
-      "3a0602b737",
-      "fb3cc4c83d",
-      "7536512e00"
+    "distractor_words": [
+      "終業",
+      "赤ちゃん",
+      "ドライバー"
     ]
   },
   {
@@ -2907,22 +2907,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 天井（てんじょう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"ceiling\".",
     "options": [
-      "ceiling",
-      "tray",
-      "instruction sheet",
-      "hand-washing"
+      "天井",
+      "次に",
+      "鼻水",
+      "休憩"
     ],
     "correctIndex": 0,
     "word_id": "ed18cc05c5",
     "source": "original",
     "explanation": "てんじょう — ceiling",
-    "distractor_ids": [
-      "213816a413",
-      "3fc462c9ca",
-      "1639e70de1"
+    "distractor_words": [
+      "次に",
+      "鼻水",
+      "休憩"
     ]
   },
   {
@@ -2957,22 +2957,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ベッド（ベッド）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"bed\".",
     "options": [
-      "complaint",
-      "hygiene",
-      "bed",
-      "door (formal)"
+      "賞味期限",
+      "調理",
+      "ベッド",
+      "ボタン"
     ],
     "correctIndex": 2,
     "word_id": "510c20b4dc",
     "source": "original",
     "explanation": "ベッド — bed",
-    "distractor_ids": [
-      "c1d31050b4",
-      "a36e30ca71",
-      "b2de419d32"
+    "distractor_words": [
+      "賞味期限",
+      "調理",
+      "ボタン"
     ]
   },
   {
@@ -3049,22 +3049,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 手伝ってください（てつだってください）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"Please help me.\".",
     "options": [
-      "Please help me.",
-      "Hello; good afternoon.",
-      "Take care.",
-      "Excuse me; I'm sorry."
+      "手伝ってください",
+      "軽い",
+      "遅い",
+      "眠い"
     ],
     "correctIndex": 0,
     "word_id": "6bfa2f2c77",
     "source": "original",
     "explanation": "てつだってください — Please help me.",
-    "distractor_ids": [
-      "547d3b09c2",
-      "125aeadf27",
-      "20c6441222"
+    "distractor_words": [
+      "軽い",
+      "遅い",
+      "眠い"
     ]
   },
   {
@@ -3095,22 +3095,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 着替え（きがえ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"changing clothes\".",
     "options": [
-      "saw",
-      "beam",
-      "changing clothes",
-      "blanket"
+      "問題",
+      "タオル",
+      "着替え",
+      "定規"
     ],
     "correctIndex": 2,
     "word_id": "1cf505db3f",
     "source": "original",
     "explanation": "きがえ — changing clothes",
-    "distractor_ids": [
-      "63facc0bd9",
-      "76e3bdc5c2",
-      "5f3c3f7ed5"
+    "distractor_words": [
+      "問題",
+      "タオル",
+      "定規"
     ]
   },
   {
@@ -3118,22 +3118,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for わかりました（わかりました）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"I understand.\".",
     "options": [
-      "Excuse me; I'm sorry.",
-      "Please be careful.",
-      "Please wait a moment.",
-      "I understand."
+      "鍋",
+      "客",
+      "退勤",
+      "わかりました"
     ],
     "correctIndex": 3,
     "word_id": "62a3e713f1",
     "source": "original",
     "explanation": "わかりました — I understand.",
-    "distractor_ids": [
-      "20c6441222",
-      "70f17e9281",
-      "6d3397312a"
+    "distractor_words": [
+      "鍋",
+      "客",
+      "退勤"
     ]
   },
   {
@@ -3291,22 +3291,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 作業服（さぎょうふく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"work uniform\".",
     "options": [
-      "beam",
-      "emergency exit",
-      "stove; burner",
-      "work uniform"
+      "受付",
+      "現金",
+      "火",
+      "作業服"
     ],
     "correctIndex": 3,
     "word_id": "c50ed4a775",
     "source": "original",
     "explanation": "さぎょうふく — work uniform",
-    "distractor_ids": [
-      "63facc0bd9",
-      "b0d8aa3d57",
-      "85409ad46c"
+    "distractor_words": [
+      "受付",
+      "現金",
+      "火"
     ]
   },
   {
@@ -3337,22 +3337,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 低い（ひくい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"low\".",
     "options": [
-      "low",
-      "enough",
-      "tall; high; expensive",
-      "old"
+      "低い",
+      "広い",
+      "暖かい",
+      "気をつけてください"
     ],
     "correctIndex": 0,
     "word_id": "362634d579",
     "source": "original",
     "explanation": "ひくい — low",
-    "distractor_ids": [
-      "c0f56aca3e",
-      "4f0311747e",
-      "6ad3a876dd"
+    "distractor_words": [
+      "広い",
+      "暖かい",
+      "気をつけてください"
     ]
   },
   {
@@ -3429,22 +3429,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 混ぜる（まぜる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to mix; to stir\".",
     "options": [
-      "to mix; to stir",
-      "to stack; to pile",
-      "to forget",
-      "to measure"
+      "混ぜる",
+      "切る",
+      "冷める",
+      "置く"
     ],
     "correctIndex": 0,
     "word_id": "44336d41cd",
     "source": "original",
     "explanation": "まぜる — to mix; to stir",
-    "distractor_ids": [
-      "2a438695d5",
-      "c99e892937",
-      "f3635c3e81"
+    "distractor_words": [
+      "切る",
+      "冷める",
+      "置く"
     ]
   },
   {
@@ -3452,22 +3452,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 重ねる（かさねる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to stack; to pile\".",
     "options": [
-      "to open",
-      "to learn",
-      "to measure",
-      "to stack; to pile"
+      "引く",
+      "測る",
+      "出す",
+      "重ねる"
     ],
     "correctIndex": 3,
     "word_id": "c99e892937",
     "source": "original",
     "explanation": "かさねる — to stack; to pile",
-    "distractor_ids": [
-      "ced972c22a",
-      "f3635c3e81",
-      "15af2eef02"
+    "distractor_words": [
+      "引く",
+      "測る",
+      "出す"
     ]
   },
   {
@@ -3475,22 +3475,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ジュース（ジュース）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"juice\".",
     "options": [
-      "overtime pay",
-      "care worker",
-      "juice",
-      "toileting assistance"
+      "蛇口",
+      "給料",
+      "ジュース",
+      "エレベーター"
     ],
     "correctIndex": 2,
     "word_id": "4d0b5449c8",
     "source": "original",
     "explanation": "ジュース — juice",
-    "distractor_ids": [
-      "7e59779173",
-      "c8cafed776",
-      "ea76e337b7"
+    "distractor_words": [
+      "蛇口",
+      "給料",
+      "エレベーター"
     ]
   },
   {
@@ -3498,22 +3498,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for アルバイト（アルバイト）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"part-time job\".",
     "options": [
-      "evacuation drill",
-      "facility; home",
-      "part-time job",
-      "change (money)"
+      "殺菌",
+      "急な",
+      "アルバイト",
+      "土"
     ],
     "correctIndex": 2,
     "word_id": "d6558bb2c4",
     "source": "original",
     "explanation": "アルバイト — part-time job",
-    "distractor_ids": [
-      "8c54cbb9d4",
-      "9e18b24236",
-      "89d505640b"
+    "distractor_words": [
+      "殺菌",
+      "急な",
+      "土"
     ]
   },
   {
@@ -3548,22 +3548,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 給料（きゅうりょう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"salary; pay\".",
     "options": [
-      "groove; ditch",
-      "service user; resident",
-      "first aid",
-      "salary; pay"
+      "枕",
+      "しっかり",
+      "安全靴",
+      "給料"
     ],
     "correctIndex": 3,
     "word_id": "e8de2a0b73",
     "source": "original",
     "explanation": "きゅうりょう — salary; pay",
-    "distractor_ids": [
-      "ebe816df55",
-      "8a02a791c6",
-      "8a31a5d95e"
+    "distractor_words": [
+      "枕",
+      "しっかり",
+      "安全靴"
     ]
   },
   {
@@ -3594,22 +3594,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 包丁（ほうちょう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"kitchen knife\".",
     "options": [
-      "inside the shop",
-      "kitchen knife",
-      "blood pressure",
-      "broom"
+      "それから",
+      "包丁",
+      "醤油",
+      "必ず"
     ],
     "correctIndex": 1,
     "word_id": "53f8af7098",
     "source": "original",
     "explanation": "ほうちょう — kitchen knife",
-    "distractor_ids": [
-      "07c1ffbc89",
-      "c70197100b",
-      "6318f8f663"
+    "distractor_words": [
+      "それから",
+      "醤油",
+      "必ず"
     ]
   },
   {
@@ -3794,22 +3794,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 頼む（たのむ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to ask (a favour)\".",
     "options": [
-      "to put away",
-      "to ask (a favour)",
-      "to wash",
-      "to pile up; to load"
+      "注ぐ",
+      "頼む",
+      "取り出す",
+      "気をつける"
     ],
     "correctIndex": 1,
     "word_id": "15960fa0ca",
     "source": "original",
     "explanation": "たのむ — to ask (a favour)",
-    "distractor_ids": [
-      "fab102aae8",
-      "bbe0499c0e",
-      "3f222ed08b"
+    "distractor_words": [
+      "注ぐ",
+      "取り出す",
+      "気をつける"
     ]
   },
   {
@@ -4017,22 +4017,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 清掃（せいそう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"cleaning\".",
     "options": [
-      "cleaning",
-      "warehouse; storage",
-      "cleanliness",
-      "first aid"
+      "清掃",
+      "メニュー",
+      "応急手当",
+      "注意"
     ],
     "correctIndex": 0,
     "word_id": "888dda3afd",
     "source": "original",
     "explanation": "せいそう — cleaning",
-    "distractor_ids": [
-      "468ae5d8d3",
-      "2113227fb3",
-      "8a02a791c6"
+    "distractor_words": [
+      "メニュー",
+      "応急手当",
+      "注意"
     ]
   },
   {
@@ -4182,22 +4182,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for どこ（どこ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"where\".",
     "options": [
-      "caution; attention",
-      "work clothes",
-      "where",
-      "gloves"
+      "鍵",
+      "ハンマー",
+      "どこ",
+      "何"
     ],
     "correctIndex": 2,
     "word_id": "90cd87d006",
     "source": "original",
     "explanation": "どこ — where",
-    "distractor_ids": [
-      "04bd9ac428",
-      "4ffef8f311",
-      "cdb9b6e0d7"
+    "distractor_words": [
+      "鍵",
+      "ハンマー",
+      "何"
     ]
   },
   {
@@ -4205,22 +4205,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 作業（さぎょう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"work task; operation\".",
     "options": [
-      "carpenter",
-      "work task; operation",
-      "mask",
-      "hammer"
+      "テーブル",
+      "作業",
+      "鍵",
+      "ペンキ"
     ],
     "correctIndex": 1,
     "word_id": "d87d049939",
     "source": "original",
     "explanation": "さぎょう — work task; operation",
-    "distractor_ids": [
-      "86b3c15819",
-      "aa26263e73",
-      "939627cad6"
+    "distractor_words": [
+      "テーブル",
+      "鍵",
+      "ペンキ"
     ]
   },
   {
@@ -4566,22 +4566,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 図面（ずめん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"drawing; blueprint\".",
     "options": [
-      "drawing; blueprint",
-      "monthly salary",
-      "machine",
-      "trouble"
+      "図面",
+      "ハンマー",
+      "ミス",
+      "安全靴"
     ],
     "correctIndex": 0,
     "word_id": "e879dffc6c",
     "source": "original",
     "explanation": "ずめん — drawing; blueprint",
-    "distractor_ids": [
-      "1f055c1c34",
-      "81c946eaa0",
-      "cb957dcc7a"
+    "distractor_words": [
+      "ハンマー",
+      "ミス",
+      "安全靴"
     ]
   },
   {
@@ -4589,22 +4589,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 建設（けんせつ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"construction\".",
     "options": [
-      "construction",
-      "breathing",
-      "plate; dish",
-      "who"
+      "建設",
+      "指示",
+      "電源",
+      "利用者"
     ],
     "correctIndex": 0,
     "word_id": "16c8314d75",
     "source": "original",
     "explanation": "けんせつ — construction",
-    "distractor_ids": [
-      "24f3a61ecd",
-      "280e12a8d2",
-      "47c9a42683"
+    "distractor_words": [
+      "指示",
+      "電源",
+      "利用者"
     ]
   },
   {
@@ -4635,22 +4635,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 客席（きゃくせき）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"seating area\".",
     "options": [
-      "shelf",
-      "seating area",
-      "electrical outlet",
-      "cash register"
+      "足場",
+      "客席",
+      "コンロ",
+      "排泄"
     ],
     "correctIndex": 1,
     "word_id": "8b28a049a3",
     "source": "original",
     "explanation": "きゃくせき — seating area",
-    "distractor_ids": [
-      "bb5d32d13e",
-      "e8eff0ec65",
-      "10ac27144e"
+    "distractor_words": [
+      "足場",
+      "コンロ",
+      "排泄"
     ]
   },
   {
@@ -4731,22 +4731,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 倒れる（たおれる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to fall down; to collapse\".",
     "options": [
-      "to meet",
-      "to fix; to correct",
-      "to taste; to enjoy",
-      "to fall down; to collapse"
+      "よろしくお願いします",
+      "伝える",
+      "混ぜる",
+      "倒れる"
     ],
     "correctIndex": 3,
     "word_id": "eed54c7394",
     "source": "original",
     "explanation": "たおれる — to fall down; to collapse",
-    "distractor_ids": [
-      "4bdca1a16b",
-      "edd3904078",
-      "6ed2a7901c"
+    "distractor_words": [
+      "よろしくお願いします",
+      "伝える",
+      "混ぜる"
     ]
   },
   {
@@ -4804,22 +4804,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 段ボール（ダンボール）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"cardboard box\".",
     "options": [
-      "start of work",
-      "cardboard box",
-      "safety helmet",
-      "counter"
+      "店",
+      "段ボール",
+      "着替え",
+      "客席"
     ],
     "correctIndex": 1,
     "word_id": "1491a826f3",
     "source": "original",
     "explanation": "ダンボール — cardboard box",
-    "distractor_ids": [
-      "8c1f2c638b",
-      "194068e030",
-      "fcbe7863fb"
+    "distractor_words": [
+      "店",
+      "着替え",
+      "客席"
     ]
   },
   {
@@ -4900,22 +4900,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 挟まる（はさまる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to get caught; to get stuck\".",
     "options": [
-      "to wipe",
-      "to line up",
-      "to get caught; to get stuck",
-      "to mix; to stir"
+      "頼む",
+      "始まる",
+      "挟まる",
+      "塗る"
     ],
     "correctIndex": 2,
     "word_id": "a6e157b86e",
     "source": "original",
     "explanation": "はさまる — to get caught; to get stuck",
-    "distractor_ids": [
-      "f5f9d1995d",
-      "7eef529842",
-      "44336d41cd"
+    "distractor_words": [
+      "頼む",
+      "始まる",
+      "塗る"
     ]
   },
   {
@@ -5234,22 +5234,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 洗い場（あらいば）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"sink area; dishwashing area\".",
     "options": [
-      "sink area; dishwashing area",
-      "transport; carrying",
-      "toileting assistance",
-      "breathing"
+      "洗い場",
+      "整理",
+      "見守り",
+      "安全帯"
     ],
     "correctIndex": 0,
     "word_id": "83114b5e8c",
     "source": "original",
     "explanation": "あらいば — sink area; dishwashing area",
-    "distractor_ids": [
-      "7b5911bc8b",
-      "280e12a8d2",
-      "c8cafed776"
+    "distractor_words": [
+      "整理",
+      "見守り",
+      "安全帯"
     ]
   },
   {
@@ -5280,22 +5280,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 助ける（たすける）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to help; to save\".",
     "options": [
-      "to taste; to enjoy",
-      "to go",
-      "to help; to save",
-      "to pull"
+      "休む",
+      "焼く",
+      "助ける",
+      "転ぶ"
     ],
     "correctIndex": 2,
     "word_id": "c6b4dc8de3",
     "source": "original",
     "explanation": "たすける — to help; to save",
-    "distractor_ids": [
-      "6ed2a7901c",
-      "d74a571ffa",
-      "5bcf58d71c"
+    "distractor_words": [
+      "休む",
+      "焼く",
+      "転ぶ"
     ]
   },
   {
@@ -5349,22 +5349,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 大丈夫（だいじょうぶ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"all right; OK\".",
     "options": [
-      "cool",
-      "cold (to touch)",
-      "bad-tasting",
-      "all right; OK"
+      "長さ",
+      "訪問",
+      "大工",
+      "大丈夫"
     ],
     "correctIndex": 3,
     "word_id": "569f2d21da",
     "source": "original",
     "explanation": "だいじょうぶ — all right; OK",
-    "distractor_ids": [
-      "8a6dad656b",
-      "391c95870c",
-      "5dce6d93a8"
+    "distractor_words": [
+      "長さ",
+      "訪問",
+      "大工"
     ]
   },
   {
@@ -5395,22 +5395,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 洗う（あらう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to wash\".",
     "options": [
-      "to get an electric shock",
-      "to wash",
-      "to pick up",
-      "to close"
+      "教える",
+      "洗う",
+      "伝える",
+      "塗る"
     ],
     "correctIndex": 1,
     "word_id": "bbe0499c0e",
     "source": "original",
     "explanation": "あらう — to wash",
-    "distractor_ids": [
-      "0430e73c15",
-      "97ca0663d6",
-      "d955146f61"
+    "distractor_words": [
+      "教える",
+      "伝える",
+      "塗る"
     ]
   },
   {
@@ -5537,22 +5537,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 脈拍（みゃくはく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"pulse\".",
     "options": [
-      "electricity",
-      "paid leave",
-      "excretion; toileting",
-      "pulse"
+      "こちらこそ",
+      "移乗",
+      "木材",
+      "脈拍"
     ],
     "correctIndex": 3,
     "word_id": "f03e82b9d1",
     "source": "original",
     "explanation": "みゃくはく — pulse",
-    "distractor_ids": [
-      "7b4e329af2",
-      "e4ed0cd387",
-      "44d9b2d76a"
+    "distractor_words": [
+      "こちらこそ",
+      "移乗",
+      "木材"
     ]
   },
   {
@@ -5637,22 +5637,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 石（いし）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"stone\".",
     "options": [
-      "what",
-      "blood pressure",
-      "stone",
-      "salary; pay"
+      "受付",
+      "みんな",
+      "石",
+      "残業代"
     ],
     "correctIndex": 2,
     "word_id": "e6df66d461",
     "source": "original",
     "explanation": "いし — stone",
-    "distractor_ids": [
-      "e8de2a0b73",
-      "3265cdd08a",
-      "6318f8f663"
+    "distractor_words": [
+      "受付",
+      "みんな",
+      "残業代"
     ]
   },
   {
@@ -5729,22 +5729,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 疲れる（つかれる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to get tired\".",
     "options": [
-      "to shave; to cut down",
-      "to assemble",
-      "to get tired",
-      "to learn"
+      "直す",
+      "滑る",
+      "疲れる",
+      "置く"
     ],
     "correctIndex": 2,
     "word_id": "4ef562580a",
     "source": "original",
     "explanation": "つかれる — to get tired",
-    "distractor_ids": [
-      "b2cac23599",
-      "cb5cf29391",
-      "15af2eef02"
+    "distractor_words": [
+      "直す",
+      "滑る",
+      "置く"
     ]
   },
   {
@@ -5875,22 +5875,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 間違える（まちがえる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to make a mistake\".",
     "options": [
-      "to dismantle",
-      "to move (something)",
-      "to make a mistake",
-      "to get caught; to get stuck"
+      "挟まる",
+      "習う",
+      "間違える",
+      "刻む"
     ],
     "correctIndex": 2,
     "word_id": "1e79a6e12d",
     "source": "original",
     "explanation": "まちがえる — to make a mistake",
-    "distractor_ids": [
-      "20d5b0c3e3",
-      "21407d1573",
-      "a6e157b86e"
+    "distractor_words": [
+      "挟まる",
+      "習う",
+      "刻む"
     ]
   },
   {
@@ -5948,22 +5948,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 解体する（かいたいする）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to dismantle\".",
     "options": [
-      "to slip",
-      "to move (something)",
-      "to cut",
-      "to dismantle"
+      "煮る",
+      "話す",
+      "滑る",
+      "解体する"
     ],
     "correctIndex": 3,
     "word_id": "21407d1573",
     "source": "original",
     "explanation": "かいたいする — to dismantle",
-    "distractor_ids": [
-      "94ee8922ed",
-      "1ec826088c",
-      "20d5b0c3e3"
+    "distractor_words": [
+      "煮る",
+      "話す",
+      "滑る"
     ]
   },
   {
@@ -6017,22 +6017,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 冷蔵庫（れいぞうこ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"refrigerator\".",
     "options": [
-      "report",
-      "instruction sheet",
-      "end of work",
-      "refrigerator"
+      "クレーム",
+      "電子レンジ",
+      "下膳",
+      "冷蔵庫"
     ],
     "correctIndex": 3,
     "word_id": "f24011c239",
     "source": "original",
     "explanation": "れいぞうこ — refrigerator",
-    "distractor_ids": [
-      "3fc462c9ca",
-      "d0158877fa",
-      "64442e2b72"
+    "distractor_words": [
+      "クレーム",
+      "電子レンジ",
+      "下膳"
     ]
   },
   {
@@ -6155,22 +6155,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 薬（くすり）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"medicine\".",
     "options": [
-      "window",
-      "cardboard box",
-      "frying pan",
-      "medicine"
+      "現場",
+      "ご注文",
+      "気をつけて",
+      "薬"
     ],
     "correctIndex": 3,
     "word_id": "bcff2c6f93",
     "source": "original",
     "explanation": "くすり — medicine",
-    "distractor_ids": [
-      "f035c560d7",
-      "1491a826f3",
-      "7690e434fa"
+    "distractor_words": [
+      "現場",
+      "ご注文",
+      "気をつけて"
     ]
   },
   {
@@ -6201,22 +6201,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 短い（みじかい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"short\".",
     "options": [
-      "light",
-      "bitter",
-      "necessary",
-      "short"
+      "新しい",
+      "暖かい",
+      "寒い",
+      "短い"
     ],
     "correctIndex": 3,
     "word_id": "5e2657eef6",
     "source": "original",
     "explanation": "みじかい — short",
-    "distractor_ids": [
-      "08cbe22167",
-      "02635d48cc",
-      "884e78e7d5"
+    "distractor_words": [
+      "新しい",
+      "暖かい",
+      "寒い"
     ]
   },
   {
@@ -6224,22 +6224,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 面接（めんせつ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"interview\".",
     "options": [
-      "cleanliness",
-      "interview",
-      "headache",
-      "work site; field"
+      "入浴",
+      "面接",
+      "袋",
+      "準備"
     ],
     "correctIndex": 1,
     "word_id": "cdbcca581b",
     "source": "original",
     "explanation": "めんせつ — interview",
-    "distractor_ids": [
-      "67bb4f0f1b",
-      "468ae5d8d3",
-      "c40838417e"
+    "distractor_words": [
+      "入浴",
+      "袋",
+      "準備"
     ]
   },
   {
@@ -6393,22 +6393,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 油（あぶら）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"oil\".",
     "options": [
-      "who",
-      "prohibition",
-      "card",
-      "oil"
+      "刃物",
+      "お待たせしました",
+      "脚立",
+      "油"
     ],
     "correctIndex": 3,
     "word_id": "d07cd4b0a2",
     "source": "original",
     "explanation": "あぶら — oil",
-    "distractor_ids": [
-      "a586e52ce9",
-      "b645c326ce",
-      "47c9a42683"
+    "distractor_words": [
+      "刃物",
+      "お待たせしました",
+      "脚立"
     ]
   },
   {
@@ -6439,22 +6439,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 絶対に（ぜったいに）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"absolutely; never (with negative)\".",
     "options": [
-      "immediately",
-      "absolutely; never (with negative)",
-      "firmly; properly",
-      "alone; by oneself"
+      "ビール",
+      "絶対に",
+      "ゴミ箱",
+      "出口"
     ],
     "correctIndex": 1,
     "word_id": "49bee152a3",
     "source": "original",
     "explanation": "ぜったいに — absolutely; never (with negative)",
-    "distractor_ids": [
-      "a07e8532a6",
-      "5a01db7dbd",
-      "3adac82bd9"
+    "distractor_words": [
+      "ビール",
+      "ゴミ箱",
+      "出口"
     ]
   },
   {
@@ -6627,22 +6627,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 弱い（よわい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"weak\".",
     "options": [
-      "fresh",
-      "fast; early",
-      "slow; late",
-      "weak"
+      "高い",
+      "おいしい",
+      "気をつけてください",
+      "弱い"
     ],
     "correctIndex": 3,
     "word_id": "8cea555772",
     "source": "original",
     "explanation": "よわい — weak",
-    "distractor_ids": [
-      "ea81ed0bd9",
-      "55d50f53ea",
-      "78fe8aac2a"
+    "distractor_words": [
+      "高い",
+      "おいしい",
+      "気をつけてください"
     ]
   },
   {
@@ -6723,22 +6723,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for お願いします（おねがいします）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"Please.\".",
     "options": [
-      "Please.",
-      "Are you OK?",
-      "I'm sorry.",
-      "Please tell me."
+      "お願いします",
+      "押す",
+      "設置する",
+      "測る"
     ],
     "correctIndex": 0,
     "word_id": "c5c3df248e",
     "source": "original",
     "explanation": "おねがいします — Please.",
-    "distractor_ids": [
-      "de8c57eb96",
-      "61b867287a",
-      "f56b90092d"
+    "distractor_words": [
+      "押す",
+      "設置する",
+      "測る"
     ]
   },
   {
@@ -6969,22 +6969,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 古い（ふるい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"old\".",
     "options": [
-      "long",
-      "busy",
-      "light",
-      "old"
+      "忙しい",
+      "手伝ってください",
+      "しょっぱい",
+      "古い"
     ],
     "correctIndex": 3,
     "word_id": "4f0311747e",
     "source": "original",
     "explanation": "ふるい — old",
-    "distractor_ids": [
-      "e0d1f089aa",
-      "20c0b1fea4",
-      "08cbe22167"
+    "distractor_words": [
+      "忙しい",
+      "手伝ってください",
+      "しょっぱい"
     ]
   },
   {
@@ -7303,22 +7303,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 救急車（きゅうきゅうしゃ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"ambulance\".",
     "options": [
-      "ambulance",
-      "work shift",
-      "headache",
-      "power source"
+      "救急車",
+      "テーブル",
+      "塗装",
+      "仕事"
     ],
     "correctIndex": 0,
     "word_id": "189cb99075",
     "source": "original",
     "explanation": "きゅうきゅうしゃ — ambulance",
-    "distractor_ids": [
-      "bb7e2bacfd",
-      "02f4a36734",
-      "67bb4f0f1b"
+    "distractor_words": [
+      "テーブル",
+      "塗装",
+      "仕事"
     ]
   },
   {
@@ -7376,22 +7376,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 機械（きかい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"machine\".",
     "options": [
-      "tape",
-      "power source",
-      "pot; pan",
-      "machine"
+      "残業代",
+      "箸",
+      "呼吸",
+      "機械"
     ],
     "correctIndex": 3,
     "word_id": "81c946eaa0",
     "source": "original",
     "explanation": "きかい — machine",
-    "distractor_ids": [
-      "d5de92f34a",
-      "ed6a2e4d3f",
-      "02f4a36734"
+    "distractor_words": [
+      "残業代",
+      "箸",
+      "呼吸"
     ]
   },
   {
@@ -7495,22 +7495,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ケーブル（ケーブル）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"cable\".",
     "options": [
-      "cable",
-      "break room",
-      "tidying up; putting away",
-      "sink"
+      "ケーブル",
+      "現場監督",
+      "肉",
+      "壁"
     ],
     "correctIndex": 0,
     "word_id": "3f177467d7",
     "source": "original",
     "explanation": "ケーブル — cable",
-    "distractor_ids": [
-      "7d5066721f",
-      "6ac33fe775",
-      "5a6aa2b428"
+    "distractor_words": [
+      "現場監督",
+      "肉",
+      "壁"
     ]
   },
   {
@@ -7591,22 +7591,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 電子レンジ（でんしレンジ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"microwave oven\".",
     "options": [
-      "broom",
-      "carpenter",
-      "hammer",
-      "microwave oven"
+      "床",
+      "ビール",
+      "制服",
+      "電子レンジ"
     ],
     "correctIndex": 3,
     "word_id": "bcfdcbc141",
     "source": "original",
     "explanation": "でんしレンジ — microwave oven",
-    "distractor_ids": [
-      "86b3c15819",
-      "07c1ffbc89",
-      "aa26263e73"
+    "distractor_words": [
+      "床",
+      "ビール",
+      "制服"
     ]
   },
   {
@@ -7637,22 +7637,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for お湯（おゆ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"hot water\".",
     "options": [
-      "pulse",
-      "taste; flavour",
-      "hot water",
-      "visit"
+      "相談",
+      "トラブル",
+      "お湯",
+      "研修"
     ],
     "correctIndex": 2,
     "word_id": "2fcf2c266d",
     "source": "original",
     "explanation": "おゆ — hot water",
-    "distractor_ids": [
-      "f03e82b9d1",
-      "2ea3e1133a",
-      "50c0bf3e25"
+    "distractor_words": [
+      "相談",
+      "トラブル",
+      "研修"
     ]
   },
   {
@@ -7706,22 +7706,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 塗装（とそう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"painting; coating\".",
     "options": [
-      "evacuation",
-      "door (formal)",
-      "painting; coating",
-      "frying pan"
+      "救急車",
+      "割引",
+      "塗装",
+      "はさみ"
     ],
     "correctIndex": 2,
     "word_id": "8bae99898a",
     "source": "original",
     "explanation": "とそう — painting; coating",
-    "distractor_ids": [
-      "7690e434fa",
-      "b2de419d32",
-      "b4dcba27da"
+    "distractor_words": [
+      "救急車",
+      "割引",
+      "はさみ"
     ]
   },
   {
@@ -7752,22 +7752,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for クレーム（クレーム）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"complaint\".",
     "options": [
-      "doctor",
-      "freezer",
-      "stairs",
-      "complaint"
+      "はさみ",
+      "スイッチ",
+      "まず",
+      "クレーム"
     ],
     "correctIndex": 3,
     "word_id": "a36e30ca71",
     "source": "original",
     "explanation": "クレーム — complaint",
-    "distractor_ids": [
-      "ac2c087a47",
-      "44ec5ddfce",
-      "0ea176c4f6"
+    "distractor_words": [
+      "はさみ",
+      "スイッチ",
+      "まず"
     ]
   },
   {
@@ -7802,22 +7802,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 職場（しょくば）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"workplace\".",
     "options": [
-      "water",
-      "illness; sickness",
-      "workplace",
-      "being late"
+      "大切",
+      "診療所",
+      "職場",
+      "安全"
     ],
     "correctIndex": 2,
     "word_id": "f6a8fc7b35",
     "source": "original",
     "explanation": "しょくば — workplace",
-    "distractor_ids": [
-      "6af23c0d80",
-      "327b54d04f",
-      "a67e196503"
+    "distractor_words": [
+      "大切",
+      "診療所",
+      "安全"
     ]
   },
   {
@@ -7825,22 +7825,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 続ける（つづける）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to continue\".",
     "options": [
-      "to provide; to serve",
-      "to continue",
-      "to install; to set up",
-      "to work"
+      "習う",
+      "続ける",
+      "剥く",
+      "急ぐ"
     ],
     "correctIndex": 1,
     "word_id": "f751bed206",
     "source": "original",
     "explanation": "つづける — to continue",
-    "distractor_ids": [
-      "a850a869cb",
-      "3fb88915d4",
-      "0bfffc6498"
+    "distractor_words": [
+      "習う",
+      "剥く",
+      "急ぐ"
     ]
   },
   {
@@ -7848,22 +7848,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 引く（ひく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to pull\".",
     "options": [
-      "to come",
-      "to stop",
-      "to push",
-      "to pull"
+      "行く",
+      "回す",
+      "混ぜる",
+      "引く"
     ],
     "correctIndex": 3,
     "word_id": "5bcf58d71c",
     "source": "original",
     "explanation": "ひく — to pull",
-    "distractor_ids": [
-      "6372f7e9b3",
-      "792ec616b4",
-      "8156a0974f"
+    "distractor_words": [
+      "行く",
+      "回す",
+      "混ぜる"
     ]
   },
   {
@@ -7894,22 +7894,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 炒める（いためる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to stir-fry\".",
     "options": [
-      "to ask (a favour)",
-      "to pull",
-      "to stir-fry",
-      "to take out; to serve"
+      "止める",
+      "謝る",
+      "炒める",
+      "配る"
     ],
     "correctIndex": 2,
     "word_id": "8d9afc5b83",
     "source": "original",
     "explanation": "いためる — to stir-fry",
-    "distractor_ids": [
-      "d593929bac",
-      "15960fa0ca",
-      "5bcf58d71c"
+    "distractor_words": [
+      "止める",
+      "謝る",
+      "配る"
     ]
   },
   {
@@ -8140,22 +8140,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 賞味期限（しょうみきげん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"best-before date\".",
     "options": [
-      "sold out",
-      "best-before date",
-      "painting; coating",
-      "table"
+      "厨房",
+      "賞味期限",
+      "しっかり",
+      "確認"
     ],
     "correctIndex": 1,
     "word_id": "df11dd94b7",
     "source": "original",
     "explanation": "しょうみきげん — best-before date",
-    "distractor_ids": [
-      "0fac3ba703",
-      "8bae99898a",
-      "7f2bc04e24"
+    "distractor_words": [
+      "厨房",
+      "しっかり",
+      "確認"
     ]
   },
   {
@@ -8263,22 +8263,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 教える（おしえる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to teach; to tell\".",
     "options": [
-      "to hold; to carry",
-      "to teach; to tell",
-      "to boil; to simmer",
-      "to end"
+      "しまう",
+      "教える",
+      "お願いします",
+      "磨く"
     ],
     "correctIndex": 1,
     "word_id": "b6a3c3ae07",
     "source": "original",
     "explanation": "おしえる — to teach; to tell",
-    "distractor_ids": [
-      "a26b95c327",
-      "eb6fe68a64",
-      "94099f00ce"
+    "distractor_words": [
+      "しまう",
+      "お願いします",
+      "磨く"
     ]
   },
   {
@@ -8432,22 +8432,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 手洗い（てあらい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"hand-washing\".",
     "options": [
-      "patient",
-      "bonus",
-      "hand-washing",
-      "where"
+      "教えてください",
+      "ゆっくり話してください",
+      "手洗い",
+      "低い"
     ],
     "correctIndex": 2,
     "word_id": "1639e70de1",
     "source": "original",
     "explanation": "てあらい — hand-washing",
-    "distractor_ids": [
-      "c45772aacc",
-      "90cd87d006",
-      "9db4a3b37e"
+    "distractor_words": [
+      "教えてください",
+      "ゆっくり話してください",
+      "低い"
     ]
   },
   {
@@ -8455,22 +8455,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 壁（かべ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"wall\".",
     "options": [
-      "wall",
-      "alcohol; sake",
-      "warehouse; storage",
-      "retirement; leaving a job"
+      "壁",
+      "盛り付け",
+      "入居者",
+      "釘"
     ],
     "correctIndex": 0,
     "word_id": "b5f0f70d8d",
     "source": "original",
     "explanation": "かべ — wall",
-    "distractor_ids": [
-      "24f532e95c",
-      "2b6dd14eca",
-      "2113227fb3"
+    "distractor_words": [
+      "盛り付け",
+      "入居者",
+      "釘"
     ]
   },
   {
@@ -8678,22 +8678,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for その後（そのご）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"after that\".",
     "options": [
-      "alone; by oneself",
-      "properly; neatly",
-      "for example",
-      "after that"
+      "テーブル",
+      "救急箱",
+      "服薬",
+      "その後"
     ],
     "correctIndex": 3,
     "word_id": "05dcd44d3b",
     "source": "original",
     "explanation": "そのご — after that",
-    "distractor_ids": [
-      "5800fa1cb2",
-      "1455934d05",
-      "a07e8532a6"
+    "distractor_words": [
+      "テーブル",
+      "救急箱",
+      "服薬"
     ]
   },
   {
@@ -8701,22 +8701,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 扉（とびら）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"door (formal)\".",
     "options": [
-      "worker",
-      "door (formal)",
-      "light bulb",
-      "fire extinguisher"
+      "お待たせしました",
+      "扉",
+      "清掃",
+      "ジュース"
     ],
     "correctIndex": 1,
     "word_id": "b2de419d32",
     "source": "original",
     "explanation": "とびら — door (formal)",
-    "distractor_ids": [
-      "d9930b3869",
-      "762692e1a9",
-      "92d47a9fe5"
+    "distractor_words": [
+      "お待たせしました",
+      "清掃",
+      "ジュース"
     ]
   },
   {
@@ -8770,22 +8770,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 建築（けんちく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"building; architecture\".",
     "options": [
-      "shelf",
-      "fire (disaster)",
-      "building; architecture",
-      "ceiling"
+      "調理",
+      "絶対に",
+      "建築",
+      "安全"
     ],
     "correctIndex": 2,
     "word_id": "beba8d9549",
     "source": "original",
     "explanation": "けんちく — building; architecture",
-    "distractor_ids": [
-      "ed18cc05c5",
-      "7be020a7b0",
-      "e8eff0ec65"
+    "distractor_words": [
+      "調理",
+      "絶対に",
+      "安全"
     ]
   },
   {
@@ -8885,22 +8885,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 歩行（ほこう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"walking\".",
     "options": [
-      "cooked rice; meal",
-      "tool; implement",
-      "blade; sharp tool",
-      "walking"
+      "機械",
+      "スプーン",
+      "オーブン",
+      "歩行"
     ],
     "correctIndex": 3,
     "word_id": "dc5020f96a",
     "source": "original",
     "explanation": "ほこう — walking",
-    "distractor_ids": [
-      "5ca6730d44",
-      "ea8857cacf",
-      "36e5865591"
+    "distractor_words": [
+      "機械",
+      "スプーン",
+      "オーブン"
     ]
   },
   {
@@ -8962,22 +8962,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 溝（みぞ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"groove; ditch\".",
     "options": [
-      "groove; ditch",
-      "oven",
-      "transport; carrying",
-      "evacuation"
+      "溝",
+      "砂",
+      "消費期限",
+      "咳"
     ],
     "correctIndex": 0,
     "word_id": "ebe816df55",
     "source": "original",
     "explanation": "みぞ — groove; ditch",
-    "distractor_ids": [
-      "2c61caee74",
-      "b4dcba27da",
-      "7b5911bc8b"
+    "distractor_words": [
+      "砂",
+      "消費期限",
+      "咳"
     ]
   },
   {
@@ -9469,22 +9469,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 介護（かいご）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"nursing care\".",
     "options": [
-      "instruction sheet",
-      "nursing care",
-      "taste; flavour",
-      "civil engineering"
+      "建設",
+      "介護",
+      "火傷",
+      "お酒"
     ],
     "correctIndex": 1,
     "word_id": "588ad45ba2",
     "source": "original",
     "explanation": "かいご — nursing care",
-    "distractor_ids": [
-      "50c0bf3e25",
-      "3fc462c9ca",
-      "dfb8639198"
+    "distractor_words": [
+      "建設",
+      "火傷",
+      "お酒"
     ]
   },
   {
@@ -9634,22 +9634,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 砂糖（さとう）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"sugar\".",
     "options": [
-      "apron",
-      "sugar",
-      "towel",
-      "instruction sheet"
+      "会議",
+      "砂糖",
+      "席",
+      "ドア"
     ],
     "correctIndex": 1,
     "word_id": "fb3cc4c83d",
     "source": "original",
     "explanation": "さとう — sugar",
-    "distractor_ids": [
-      "142901e3a0",
-      "3fc462c9ca",
-      "bb1f6eed11"
+    "distractor_words": [
+      "会議",
+      "席",
+      "ドア"
     ]
   },
   {
@@ -9684,22 +9684,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 清潔（せいけつ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"cleanliness\".",
     "options": [
-      "cleanliness",
-      "work gloves",
-      "meal",
-      "bathing"
+      "清潔",
+      "オーブン",
+      "同僚",
+      "清掃"
     ],
     "correctIndex": 0,
     "word_id": "468ae5d8d3",
     "source": "original",
     "explanation": "せいけつ — cleanliness",
-    "distractor_ids": [
-      "44b17a7ff2",
-      "7d3dd14f9e",
-      "0061e563a0"
+    "distractor_words": [
+      "オーブン",
+      "同僚",
+      "清掃"
     ]
   },
   {
@@ -9707,22 +9707,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 転ぶ（ころぶ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to fall over\".",
     "options": [
-      "to measure",
-      "to open",
-      "to fall over",
-      "to make a mistake"
+      "気をつける",
+      "覚える",
+      "転ぶ",
+      "押す"
     ],
     "correctIndex": 2,
     "word_id": "1216fb5ca1",
     "source": "original",
     "explanation": "ころぶ — to fall over",
-    "distractor_ids": [
-      "1e79a6e12d",
-      "f3635c3e81",
-      "ced972c22a"
+    "distractor_words": [
+      "気をつける",
+      "覚える",
+      "押す"
     ]
   },
   {
@@ -9811,22 +9811,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 長い（ながい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"long\".",
     "options": [
-      "slow; late",
-      "all right; OK",
-      "long",
-      "narrow"
+      "気をつけてください",
+      "教えてください",
+      "長い",
+      "暖かい"
     ],
     "correctIndex": 2,
     "word_id": "e0d1f089aa",
     "source": "original",
     "explanation": "ながい — long",
-    "distractor_ids": [
-      "ea81ed0bd9",
-      "ed4aaa5c0f",
-      "569f2d21da"
+    "distractor_words": [
+      "気をつけてください",
+      "教えてください",
+      "暖かい"
     ]
   },
   {
@@ -9857,22 +9857,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 飲み物（のみもの）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"drink\".",
     "options": [
-      "drink",
-      "coming to work",
-      "broken bone; fracture",
-      "change (money)"
+      "飲み物",
+      "すぐに",
+      "野菜",
+      "安全靴"
     ],
     "correctIndex": 0,
     "word_id": "61e625d010",
     "source": "original",
     "explanation": "のみもの — drink",
-    "distractor_ids": [
-      "44880f9a29",
-      "3cf171b6b8",
-      "9e18b24236"
+    "distractor_words": [
+      "すぐに",
+      "野菜",
+      "安全靴"
     ]
   },
   {
@@ -9957,22 +9957,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 問題（もんだい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"problem\".",
     "options": [
-      "oven",
-      "cut; wound",
-      "bag",
-      "problem"
+      "サラダ",
+      "昼休み",
+      "お待たせしました",
+      "問題"
     ],
     "correctIndex": 3,
     "word_id": "498fc96210",
     "source": "original",
     "explanation": "もんだい — problem",
-    "distractor_ids": [
-      "2c61caee74",
-      "41cbc616ee",
-      "58561cce9d"
+    "distractor_words": [
+      "サラダ",
+      "昼休み",
+      "お待たせしました"
     ]
   },
   {
@@ -10149,22 +10149,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for すすぐ（すすぐ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to rinse\".",
     "options": [
-      "to push",
-      "to learn",
-      "to turn; to rotate",
-      "to rinse"
+      "削る",
+      "使う",
+      "気をつける",
+      "すすぐ"
     ],
     "correctIndex": 3,
     "word_id": "69a11aa44e",
     "source": "original",
     "explanation": "すすぐ — to rinse",
-    "distractor_ids": [
-      "fba8500cbc",
-      "8156a0974f",
-      "15af2eef02"
+    "distractor_words": [
+      "削る",
+      "使う",
+      "気をつける"
     ]
   },
   {
@@ -10222,22 +10222,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 運ぶ（はこぶ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to carry\".",
     "options": [
-      "to mix; to stir",
-      "to carry",
-      "to steam",
-      "to fall down; to collapse"
+      "もう一度お願いします",
+      "運ぶ",
+      "お疲れ様です",
+      "行く"
     ],
     "correctIndex": 1,
     "word_id": "7e52f7e7bc",
     "source": "original",
     "explanation": "はこぶ — to carry",
-    "distractor_ids": [
-      "bd2a9064f5",
-      "44336d41cd",
-      "eed54c7394"
+    "distractor_words": [
+      "もう一度お願いします",
+      "お疲れ様です",
+      "行く"
     ]
   },
   {
@@ -10268,22 +10268,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 聞く（きく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to listen; to ask\".",
     "options": [
-      "to get an electric shock",
-      "to help; to save",
-      "to listen; to ask",
-      "to put in"
+      "動かす",
+      "塗る",
+      "聞く",
+      "辞める"
     ],
     "correctIndex": 2,
     "word_id": "d9291ccba4",
     "source": "original",
     "explanation": "きく — to listen; to ask",
-    "distractor_ids": [
-      "97ca0663d6",
-      "8f80377ddd",
-      "c6b4dc8de3"
+    "distractor_words": [
+      "動かす",
+      "塗る",
+      "辞める"
     ]
   },
   {
@@ -10441,22 +10441,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 穴（あな）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"hole\".",
     "options": [
-      "company employee",
-      "soil; earth",
-      "order (polite)",
-      "hole"
+      "殺菌",
+      "飲み物",
+      "鼻水",
+      "穴"
     ],
     "correctIndex": 3,
     "word_id": "904b02439f",
     "source": "original",
     "explanation": "あな — hole",
-    "distractor_ids": [
-      "f7734c0d3c",
-      "d2d856b446",
-      "7c18dba314"
+    "distractor_words": [
+      "殺菌",
+      "飲み物",
+      "鼻水"
     ]
   },
   {
@@ -10487,22 +10487,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 連絡（れんらく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"contact; communication\".",
     "options": [
-      "out of stock",
-      "apron",
-      "contact; communication",
-      "tray"
+      "病気",
+      "報告",
+      "連絡",
+      "割引"
     ],
     "correctIndex": 2,
     "word_id": "1dd5b25768",
     "source": "original",
     "explanation": "れんらく — contact; communication",
-    "distractor_ids": [
-      "af1fd77ac1",
-      "213816a413",
-      "bb1f6eed11"
+    "distractor_words": [
+      "病気",
+      "報告",
+      "割引"
     ]
   },
   {
@@ -10510,22 +10510,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for お酒（おさけ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"alcohol; sake\".",
     "options": [
-      "fish",
-      "tray",
-      "subordinate",
-      "alcohol; sake"
+      "清潔",
+      "確認",
+      "どうやって",
+      "お酒"
     ],
     "correctIndex": 3,
     "word_id": "2b6dd14eca",
     "source": "original",
     "explanation": "おさけ — alcohol; sake",
-    "distractor_ids": [
-      "b481cb1bcb",
-      "213816a413",
-      "8efe0021ef"
+    "distractor_words": [
+      "清潔",
+      "確認",
+      "どうやって"
     ]
   },
   {
@@ -10560,22 +10560,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 終わる（おわる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to end\".",
     "options": [
-      "to be careful",
-      "to take out; to serve",
-      "to end",
-      "to make a mistake"
+      "溶接する",
+      "焼く",
+      "終わる",
+      "行く"
     ],
     "correctIndex": 2,
     "word_id": "94099f00ce",
     "source": "original",
     "explanation": "おわる — to end",
-    "distractor_ids": [
-      "d593929bac",
-      "4271563fde",
-      "1e79a6e12d"
+    "distractor_words": [
+      "溶接する",
+      "焼く",
+      "行く"
     ]
   },
   {
@@ -10752,22 +10752,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 閉める（しめる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to close\".",
     "options": [
-      "to close",
-      "to bump into",
-      "to assemble",
-      "to get tired"
+      "閉める",
+      "混ぜる",
+      "もうすぐ",
+      "お願いします"
     ],
     "correctIndex": 0,
     "word_id": "d955146f61",
     "source": "original",
     "explanation": "しめる — to close",
-    "distractor_ids": [
-      "8c3fa746fc",
-      "b2cac23599",
-      "4ef562580a"
+    "distractor_words": [
+      "混ぜる",
+      "もうすぐ",
+      "お願いします"
     ]
   },
   {
@@ -10829,22 +10829,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ゴミ（ごみ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"trash; garbage\".",
     "options": [
-      "trash; garbage",
-      "business trip",
-      "salt",
-      "tape"
+      "ゴミ",
+      "車椅子",
+      "釘",
+      "米"
     ],
     "correctIndex": 0,
     "word_id": "ef1059e5ed",
     "source": "original",
     "explanation": "ごみ — trash; garbage",
-    "distractor_ids": [
-      "ba0fa030a7",
-      "4bcde772e5",
-      "d5de92f34a"
+    "distractor_words": [
+      "車椅子",
+      "釘",
+      "米"
     ]
   },
   {
@@ -10852,22 +10852,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 剥く（むく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to peel\".",
     "options": [
-      "to teach; to tell",
-      "to peel",
-      "to polish; to brush",
-      "to fix; to correct"
+      "引く",
+      "剥く",
+      "伝える",
+      "教える"
     ],
     "correctIndex": 1,
     "word_id": "060835d46d",
     "source": "original",
     "explanation": "むく — to peel",
-    "distractor_ids": [
-      "b6a3c3ae07",
-      "b55da9d3e7",
-      "4bdca1a16b"
+    "distractor_words": [
+      "引く",
+      "伝える",
+      "教える"
     ]
   },
   {
@@ -10998,22 +10998,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 組み立てる（くみたてる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to assemble\".",
     "options": [
-      "to provide; to serve",
-      "to remember; to learn",
-      "to assemble",
-      "to meet"
+      "注ぐ",
+      "壊す",
+      "組み立てる",
+      "止める"
     ],
     "correctIndex": 2,
     "word_id": "b2cac23599",
     "source": "original",
     "explanation": "くみたてる — to assemble",
-    "distractor_ids": [
-      "a850a869cb",
-      "edd3904078",
-      "cefca92814"
+    "distractor_words": [
+      "注ぐ",
+      "壊す",
+      "止める"
     ]
   },
   {
@@ -11067,22 +11067,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ゆっくり（ゆっくり）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"slowly\".",
     "options": [
-      "occasionally",
-      "immediately",
-      "next",
-      "slowly"
+      "病気",
+      "かしこまりました",
+      "テープ",
+      "ゆっくり"
     ],
     "correctIndex": 3,
     "word_id": "da12b4a6e0",
     "source": "original",
     "explanation": "ゆっくり — slowly",
-    "distractor_ids": [
-      "1a75c04b1c",
-      "1162f0c058",
-      "5a01db7dbd"
+    "distractor_words": [
+      "病気",
+      "かしこまりました",
+      "テープ"
     ]
   },
   {
@@ -11140,22 +11140,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 準備（じゅんび）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"preparation\".",
     "options": [
-      "payment; bill",
-      "cooking; dish",
-      "first-aid kit",
-      "preparation"
+      "野菜",
+      "ベッド",
+      "大丈夫ですか",
+      "準備"
     ],
     "correctIndex": 3,
     "word_id": "04f46f8ed7",
     "source": "original",
     "explanation": "じゅんび — preparation",
-    "distractor_ids": [
-      "d894d4292f",
-      "1822aa2f0b",
-      "16c25d039a"
+    "distractor_words": [
+      "野菜",
+      "ベッド",
+      "大丈夫ですか"
     ]
   },
   {
@@ -11255,22 +11255,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for メニュー（メニュー）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"menu\".",
     "options": [
-      "menu",
-      "order",
-      "towel",
-      "coffee"
+      "メニュー",
+      "柱",
+      "醤油",
+      "フライパン"
     ],
     "correctIndex": 0,
     "word_id": "6f3443ca32",
     "source": "original",
     "explanation": "メニュー — menu",
-    "distractor_ids": [
-      "bb782cf876",
-      "266125ddb9",
-      "142901e3a0"
+    "distractor_words": [
+      "柱",
+      "醤油",
+      "フライパン"
     ]
   },
   {
@@ -11301,22 +11301,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 席（せき）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"seat\".",
     "options": [
-      "reinforcing steel",
-      "resident",
-      "seat",
-      "takeout"
+      "夜勤",
+      "毛布",
+      "席",
+      "エプロン"
     ],
     "correctIndex": 2,
     "word_id": "81c69df6eb",
     "source": "original",
     "explanation": "せき — seat",
-    "distractor_ids": [
-      "dd9799c2fc",
-      "7536512e00",
-      "a90ff19f73"
+    "distractor_words": [
+      "夜勤",
+      "毛布",
+      "エプロン"
     ]
   },
   {
@@ -11351,22 +11351,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for まずい（まずい）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"bad-tasting\".",
     "options": [
-      "bad-tasting",
-      "all right; OK",
-      "narrow",
-      "big"
+      "まずい",
+      "正しい",
+      "教えてください",
+      "小さい"
     ],
     "correctIndex": 0,
     "word_id": "5dce6d93a8",
     "source": "original",
     "explanation": "まずい — bad-tasting",
-    "distractor_ids": [
-      "ed4aaa5c0f",
-      "f4d626e791",
-      "569f2d21da"
+    "distractor_words": [
+      "正しい",
+      "教えてください",
+      "小さい"
     ]
   },
   {
@@ -11374,22 +11374,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for もう一度お願いします（もういちどおねがいします）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"One more time, please.\".",
     "options": [
-      "Hello; good afternoon.",
-      "I'm sorry.",
-      "Welcome!",
-      "One more time, please."
+      "積む",
+      "煮る",
+      "溶接する",
+      "もう一度お願いします"
     ],
     "correctIndex": 3,
     "word_id": "640e37860b",
     "source": "original",
     "explanation": "もういちどおねがいします — One more time, please.",
-    "distractor_ids": [
-      "91427722fc",
-      "de8c57eb96",
-      "125aeadf27"
+    "distractor_words": [
+      "積む",
+      "煮る",
+      "溶接する"
     ]
   },
   {
@@ -11451,22 +11451,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 交通費（こうつうひ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"travel expenses\".",
     "options": [
-      "travel expenses",
-      "construction",
-      "seat",
-      "switch"
+      "交通費",
+      "品切れ",
+      "大工",
+      "早退"
     ],
     "correctIndex": 0,
     "word_id": "ace07fc462",
     "source": "original",
     "explanation": "こうつうひ — travel expenses",
-    "distractor_ids": [
-      "7bc16821a9",
-      "16c8314d75",
-      "81c69df6eb"
+    "distractor_words": [
+      "品切れ",
+      "大工",
+      "早退"
     ]
   },
   {
@@ -11501,22 +11501,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 退職（たいしょく）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"retirement; leaving a job\".",
     "options": [
-      "frying pan",
-      "cut; wound",
-      "sink",
-      "retirement; leaving a job"
+      "お会計",
+      "箸",
+      "指示書",
+      "退職"
     ],
     "correctIndex": 3,
     "word_id": "24f532e95c",
     "source": "original",
     "explanation": "たいしょく — retirement; leaving a job",
-    "distractor_ids": [
-      "41cbc616ee",
-      "7d5066721f",
-      "7690e434fa"
+    "distractor_words": [
+      "お会計",
+      "箸",
+      "指示書"
     ]
   },
   {
@@ -11689,22 +11689,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 相談（そうだん）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"consultation; asking advice\".",
     "options": [
-      "mop",
-      "tray",
-      "consultation; asking advice",
-      "soy sauce"
+      "壁",
+      "はしご",
+      "相談",
+      "スプーン"
     ],
     "correctIndex": 2,
     "word_id": "fb439e9f85",
     "source": "original",
     "explanation": "そうだん — consultation; asking advice",
-    "distractor_ids": [
-      "fb28e5a896",
-      "213816a413",
-      "6f1d5d2eb0"
+    "distractor_words": [
+      "壁",
+      "はしご",
+      "スプーン"
     ]
   },
   {
@@ -11862,22 +11862,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for いつ（いつ）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"when\".",
     "options": [
-      "civil engineering",
-      "tape",
-      "when",
-      "disinfection"
+      "お先に失礼します",
+      "もう一度お願いします",
+      "いつ",
+      "続ける"
     ],
     "correctIndex": 2,
     "word_id": "bb855b2edb",
     "source": "original",
     "explanation": "いつ — when",
-    "distractor_ids": [
-      "d5de92f34a",
-      "dfb8639198",
-      "c11af6e755"
+    "distractor_words": [
+      "お先に失礼します",
+      "もう一度お願いします",
+      "続ける"
     ]
   },
   {
@@ -11931,22 +11931,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for 足場（あしば）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"scaffolding\".",
     "options": [
-      "takeout",
-      "instruction; order",
-      "freezer",
-      "scaffolding"
+      "洗い場",
+      "メニュー",
+      "一緒に",
+      "足場"
     ],
     "correctIndex": 3,
     "word_id": "a1ca0fa423",
     "source": "original",
     "explanation": "あしば — scaffolding",
-    "distractor_ids": [
-      "0ea176c4f6",
-      "6cb128d359",
-      "fb3a4d745b"
+    "distractor_words": [
+      "洗い場",
+      "メニュー",
+      "一緒に"
     ]
   },
   {
@@ -11954,22 +11954,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "vocabulary",
-    "type": "word_to_meaning",
-    "prompt": "Choose an English meaning for ぶつかる（ぶつかる）.",
+    "type": "meaning_to_word",
+    "prompt": "Choose the Japanese word for \"to bump into\".",
     "options": [
-      "to weld",
-      "to forget",
-      "to hold; to carry",
-      "to bump into"
+      "拾う",
+      "お先に失礼します",
+      "剥く",
+      "ぶつかる"
     ],
     "correctIndex": 3,
     "word_id": "8c3fa746fc",
     "source": "original",
     "explanation": "ぶつかる — to bump into",
-    "distractor_ids": [
-      "eb6fe68a64",
-      "2a438695d5",
-      "2c26412029"
+    "distractor_words": [
+      "拾う",
+      "お先に失礼します",
+      "剥く"
     ]
   },
   {

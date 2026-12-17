@@ -269,14 +269,25 @@ String _choiceText(Object? value, BankSection section) {
         japanese.trim().isNotEmpty &&
         english is String &&
         english.trim().isNotEmpty) {
-      return '${japanese.trim()}\n${english.trim()}';
+      return _japaneseChoice(japanese);
     }
   } else if (section != BankSection.listening &&
       value is String &&
       value.trim().isNotEmpty) {
-    return value.trim();
+    return _japaneseChoice(value);
   }
   throw const FormatException('Invalid bundled question option.');
+}
+
+String _japaneseChoice(String value) {
+  final text = value.trim();
+  if (!RegExp(r'[\u3040-\u30ff\u3400-\u9fff]').hasMatch(text) ||
+      RegExp(r'[A-Za-zＡ-Ｚａ-ｚ]').hasMatch(text)) {
+    throw const FormatException(
+      'A bundled answer must contain Japanese text only.',
+    );
+  }
+  return text;
 }
 
 Map<String, String> _languageText(Object? value) {

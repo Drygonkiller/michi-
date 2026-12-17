@@ -2,3302 +2,3302 @@
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「釈」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"explanation\".",
     "options": [
-      "explanation",
-      "intelligence",
-      "vinegar",
-      "blade"
+      "釈",
+      "罰",
+      "基",
+      "蛮"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "釈",
     "explanation": "「釈」 can mean “explanation.”",
-    "distractor_ids": [
-      "刃",
-      "酢",
-      "叡"
-    ],
-    "id": "jlpt-n1-kanji-001"
+    "id": "jlpt-n1-kanji-001",
+    "distractor_words": [
+      "罰",
+      "基",
+      "蛮"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「某」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"so-and-so\".",
     "options": [
-      "so-and-so",
-      "delusion",
-      "immersed",
-      "mellow"
+      "某",
+      "玲",
+      "蜜",
+      "浜"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "某",
     "explanation": "「某」 can mean “so-and-so.”",
-    "distractor_ids": [
-      "妄",
-      "浸",
-      "熟"
-    ],
-    "id": "jlpt-n1-kanji-002"
+    "id": "jlpt-n1-kanji-002",
+    "distractor_words": [
+      "玲",
+      "蜜",
+      "浜"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「晋」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"advance\".",
     "options": [
-      "polish",
-      "auspicious",
-      "shine",
-      "advance"
+      "婆",
+      "魂",
+      "葬",
+      "晋"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "晋",
     "explanation": "「晋」 can mean “advance.”",
-    "distractor_ids": [
-      "祥",
-      "燿",
-      "瑳"
-    ],
-    "id": "jlpt-n1-kanji-003"
+    "id": "jlpt-n1-kanji-003",
+    "distractor_words": [
+      "婆",
+      "魂",
+      "葬"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「僧」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"Buddhist priest\".",
     "options": [
-      "Buddhist priest",
-      "value",
-      "lips",
-      "hole"
+      "僧",
+      "護",
+      "栓",
+      "澪"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "僧",
     "explanation": "「僧」 can mean “Buddhist priest.”",
-    "distractor_ids": [
-      "穴",
-      "唇",
-      "価"
-    ],
-    "id": "jlpt-n1-kanji-004"
+    "id": "jlpt-n1-kanji-004",
+    "distractor_words": [
+      "護",
+      "栓",
+      "澪"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「丑」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sign of the ox or cow\".",
     "options": [
-      "inferiority",
-      "sign of the ox or cow",
-      "proceed",
-      "den"
+      "槙",
+      "丑",
+      "紬",
+      "椰"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "丑",
     "explanation": "「丑」 can mean “sign of the ox or cow.”",
-    "distractor_ids": [
-      "劣",
-      "洞",
-      "赴"
-    ],
-    "id": "jlpt-n1-kanji-005"
+    "id": "jlpt-n1-kanji-005",
+    "distractor_words": [
+      "槙",
+      "紬",
+      "椰"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「冗」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"superfluous\".",
     "options": [
-      "hinge",
-      "journey",
-      "superfluous",
-      "intestines"
+      "椋",
+      "茨",
+      "冗",
+      "塀"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "冗",
     "explanation": "「冗」 can mean “superfluous.”",
-    "distractor_ids": [
-      "腸",
-      "枢",
-      "往"
-    ],
-    "id": "jlpt-n1-kanji-006"
+    "id": "jlpt-n1-kanji-006",
+    "distractor_words": [
+      "椋",
+      "茨",
+      "塀"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「叡」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"intelligence\".",
     "options": [
-      "silence",
-      "intelligence",
-      "shaku",
-      "constancy"
+      "嵩",
+      "叡",
+      "晏",
+      "俵"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "叡",
     "explanation": "「叡」 can mean “intelligence.”",
-    "distractor_ids": [
-      "黙",
-      "恒",
-      "尺"
-    ],
-    "id": "jlpt-n1-kanji-007"
+    "id": "jlpt-n1-kanji-007",
+    "distractor_words": [
+      "嵩",
+      "晏",
+      "俵"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「侑」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"urge to eat\".",
     "options": [
-      "starve",
-      "urge to eat",
-      "what?",
-      "widow"
+      "巌",
+      "侑",
+      "喪",
+      "垂"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "侑",
     "explanation": "「侑」 can mean “urge to eat.”",
-    "distractor_ids": [
-      "寡",
-      "餓",
-      "那"
-    ],
-    "id": "jlpt-n1-kanji-008"
+    "id": "jlpt-n1-kanji-008",
+    "distractor_words": [
+      "巌",
+      "喪",
+      "垂"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「岐」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"branch off\".",
     "options": [
-      "reparation",
-      "stockade",
-      "branch off",
-      "fare"
+      "購",
+      "玲",
+      "岐",
+      "謁"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "岐",
     "explanation": "「岐」 can mean “branch off.”",
-    "distractor_ids": [
-      "賃",
-      "柵",
-      "償"
-    ],
-    "id": "jlpt-n1-kanji-009"
+    "id": "jlpt-n1-kanji-009",
+    "distractor_words": [
+      "購",
+      "玲",
+      "謁"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「詔」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"imperial edict\".",
     "options": [
-      "correct",
-      "pursue",
-      "raise",
-      "imperial edict"
+      "椰",
+      "扱",
+      "徴",
+      "詔"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "詔",
     "explanation": "「詔」 can mean “imperial edict.”",
-    "distractor_ids": [
-      "逐",
-      "揚",
-      "匡"
-    ],
-    "id": "jlpt-n1-kanji-010"
+    "id": "jlpt-n1-kanji-010",
+    "distractor_words": [
+      "椰",
+      "扱",
+      "徴"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「嘉」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"applaud\".",
     "options": [
-      "applaud",
-      "regiment",
-      "dark",
-      "grant"
+      "嘉",
+      "邦",
+      "幕",
+      "誘"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "嘉",
     "explanation": "「嘉」 can mean “applaud.”",
-    "distractor_ids": [
-      "隊",
-      "賜",
-      "黎"
-    ],
-    "id": "jlpt-n1-kanji-011"
+    "id": "jlpt-n1-kanji-011",
+    "distractor_words": [
+      "邦",
+      "幕",
+      "誘"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「瞭」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"clear\".",
     "options": [
-      "clear",
-      "artisan",
-      "pursue",
-      "Zen"
+      "瞭",
+      "枢",
+      "宰",
+      "標"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "瞭",
     "explanation": "「瞭」 can mean “clear.”",
-    "distractor_ids": [
-      "匠",
-      "逐",
-      "禅"
-    ],
-    "id": "jlpt-n1-kanji-012"
+    "id": "jlpt-n1-kanji-012",
+    "distractor_words": [
+      "枢",
+      "宰",
+      "標"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「峠」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"mountain peak\".",
     "options": [
-      "endure",
-      "bribe",
-      "mountain peak",
-      "sew"
+      "弓",
+      "輝",
+      "峠",
+      "弊"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "峠",
     "explanation": "「峠」 can mean “mountain peak.”",
-    "distractor_ids": [
-      "縫",
-      "賄",
-      "忍"
-    ],
-    "id": "jlpt-n1-kanji-013"
+    "id": "jlpt-n1-kanji-013",
+    "distractor_words": [
+      "弓",
+      "輝",
+      "弊"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「畝」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"furrow\".",
     "options": [
-      "companion",
-      "ignore",
-      "furrow",
-      "cannon"
+      "致",
+      "択",
+      "畝",
+      "搾"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "畝",
     "explanation": "「畝」 can mean “furrow.”",
-    "distractor_ids": [
-      "砲",
-      "朋",
-      "蔑"
-    ],
-    "id": "jlpt-n1-kanji-016"
+    "id": "jlpt-n1-kanji-016",
+    "distractor_words": [
+      "致",
+      "択",
+      "搾"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「搭」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"board\".",
     "options": [
-      "board",
-      "to be (classical)",
-      "esteem",
-      "sincere"
+      "搭",
+      "趣",
+      "桑",
+      "修"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "搭",
     "explanation": "「搭」 can mean “board.”",
-    "distractor_ids": [
-      "也",
-      "惇",
-      "尚"
-    ],
-    "id": "jlpt-n1-kanji-017"
+    "id": "jlpt-n1-kanji-017",
+    "distractor_words": [
+      "趣",
+      "桑",
+      "修"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「恭」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"respect\".",
     "options": [
-      "two-mat area",
-      "respect",
-      "shaku",
-      "dragon"
+      "甚",
+      "恭",
+      "梓",
+      "佐"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "恭",
     "explanation": "「恭」 can mean “respect.”",
-    "distractor_ids": [
-      "坪",
-      "尺",
-      "竜"
-    ],
-    "id": "jlpt-n1-kanji-018"
+    "id": "jlpt-n1-kanji-018",
+    "distractor_words": [
+      "甚",
+      "梓",
+      "佐"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「稿」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"draft\".",
     "options": [
-      "Chinese parasol tree",
-      "equestrian",
-      "hinder",
-      "draft"
+      "慮",
+      "祥",
+      "標",
+      "稿"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "稿",
     "explanation": "「稿」 can mean “draft.”",
-    "distractor_ids": [
-      "騎",
-      "梧",
-      "障"
-    ],
-    "id": "jlpt-n1-kanji-019"
+    "id": "jlpt-n1-kanji-019",
+    "distractor_words": [
+      "慮",
+      "祥",
+      "標"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「瑞」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"congratulations\".",
     "options": [
-      "ignore",
-      "regiment",
-      "confront",
-      "congratulations"
+      "徳",
+      "飾",
+      "飼",
+      "瑞"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "瑞",
     "explanation": "「瑞」 can mean “congratulations.”",
-    "distractor_ids": [
-      "抗",
-      "隊",
-      "蔑"
-    ],
-    "id": "jlpt-n1-kanji-021"
+    "id": "jlpt-n1-kanji-021",
+    "distractor_words": [
+      "徳",
+      "飾",
+      "飼"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「雰」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"atmosphere\".",
     "options": [
-      "gift",
-      "comma-design",
-      "villa",
-      "atmosphere"
+      "密",
+      "梅",
+      "嶺",
+      "雰"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "雰",
     "explanation": "「雰」 can mean “atmosphere.”",
-    "distractor_ids": [
-      "荘",
-      "巴",
-      "摯"
-    ],
-    "id": "jlpt-n1-kanji-024"
+    "id": "jlpt-n1-kanji-024",
+    "distractor_words": [
+      "密",
+      "梅",
+      "嶺"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「梓」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"catalpa tree\".",
     "options": [
-      "pigeon",
-      "catalpa tree",
-      "transition",
-      "plantation"
+      "厘",
+      "梓",
+      "昌",
+      "豪"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "梓",
     "explanation": "「梓」 can mean “catalpa tree.”",
-    "distractor_ids": [
-      "栽",
-      "遷",
-      "鳩"
-    ],
-    "id": "jlpt-n1-kanji-026"
+    "id": "jlpt-n1-kanji-026",
+    "distractor_words": [
+      "厘",
+      "昌",
+      "豪"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「浦」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"bay\".",
     "options": [
-      "inherit",
-      "signpost",
-      "bay",
-      "for the most part"
+      "熙",
+      "項",
+      "浦",
+      "胤"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "浦",
     "explanation": "「浦」 can mean “bay.”",
-    "distractor_ids": [
-      "継",
-      "標",
-      "梗"
-    ],
-    "id": "jlpt-n1-kanji-027"
+    "id": "jlpt-n1-kanji-027",
+    "distractor_words": [
+      "熙",
+      "項",
+      "胤"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「瑛」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sparkle of jewelry\".",
     "options": [
-      "Asia",
-      "sparkle of jewelry",
-      "tempering",
-      "put up (a notice)"
+      "壮",
+      "瑛",
+      "殴",
+      "峠"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "瑛",
     "explanation": "「瑛」 can mean “sparkle of jewelry.”",
-    "distractor_ids": [
-      "掲",
-      "亜",
-      "錬"
-    ],
-    "id": "jlpt-n1-kanji-028"
+    "id": "jlpt-n1-kanji-028",
+    "distractor_words": [
+      "壮",
+      "殴",
+      "峠"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「慰」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"consolation\".",
     "options": [
-      "purple",
-      "consolation",
-      "yearn for",
-      "two-mat area"
+      "禍",
+      "慰",
+      "尚",
+      "祉"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "慰",
     "explanation": "「慰」 can mean “consolation.”",
-    "distractor_ids": [
-      "憬",
-      "坪",
-      "紫"
-    ],
-    "id": "jlpt-n1-kanji-030"
+    "id": "jlpt-n1-kanji-030",
+    "distractor_words": [
+      "禍",
+      "尚",
+      "祉"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「侃」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"strong\".",
     "options": [
-      "metaphor",
-      "captive",
-      "monkey",
-      "strong"
+      "俵",
+      "佐",
+      "称",
+      "侃"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "侃",
     "explanation": "「侃」 can mean “strong.”",
-    "distractor_ids": [
-      "猿",
-      "喩",
-      "虜"
-    ],
-    "id": "jlpt-n1-kanji-031"
+    "id": "jlpt-n1-kanji-031",
+    "distractor_words": [
+      "俵",
+      "佐",
+      "称"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「諧」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"harmony\".",
     "options": [
-      "inflammation",
-      "be aggravated",
-      "harmony",
-      "bungling"
+      "悟",
+      "巌",
+      "諧",
+      "振"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "諧",
     "explanation": "「諧」 can mean “harmony.”",
-    "distractor_ids": [
-      "炎",
-      "嵩",
-      "拙"
-    ],
-    "id": "jlpt-n1-kanji-032"
+    "id": "jlpt-n1-kanji-032",
+    "distractor_words": [
+      "悟",
+      "巌",
+      "振"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「朽」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"decay\".",
     "options": [
-      "decay",
-      "birch",
-      "counter for articles",
-      "withstand"
+      "朽",
+      "鷹",
+      "岐",
+      "潟"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "朽",
     "explanation": "「朽」 can mean “decay.”",
-    "distractor_ids": [
-      "堪",
-      "箇",
-      "樺"
-    ],
-    "id": "jlpt-n1-kanji-033"
+    "id": "jlpt-n1-kanji-033",
+    "distractor_words": [
+      "鷹",
+      "岐",
+      "潟"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「廃」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"abolish\".",
     "options": [
-      "abolish",
-      "Asia",
-      "melodious",
-      "measurement"
+      "廃",
+      "熙",
+      "綻",
+      "敦"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "廃",
     "explanation": "「廃」 can mean “abolish.”",
-    "distractor_ids": [
-      "朗",
-      "寸",
-      "亜"
-    ],
-    "id": "jlpt-n1-kanji-034"
+    "id": "jlpt-n1-kanji-034",
+    "distractor_words": [
+      "熙",
+      "綻",
+      "敦"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「茎」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"stalk\".",
     "options": [
-      "stalk",
-      "abet",
-      "divide",
-      "strand"
+      "茎",
+      "伴",
+      "侑",
+      "逸"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "茎",
     "explanation": "「茎」 can mean “stalk.”",
-    "distractor_ids": [
-      "渚",
-      "援",
-      "剖"
-    ],
-    "id": "jlpt-n1-kanji-036"
+    "id": "jlpt-n1-kanji-036",
+    "distractor_words": [
+      "伴",
+      "侑",
+      "逸"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「故」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"happenstance\".",
     "options": [
-      "criticism",
-      "face-up",
-      "pinch",
-      "happenstance"
+      "締",
+      "雰",
+      "腫",
+      "故"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "故",
     "explanation": "「故」 can mean “happenstance.”",
-    "distractor_ids": [
-      "仰",
-      "批",
-      "摘"
-    ],
-    "id": "jlpt-n1-kanji-038"
+    "id": "jlpt-n1-kanji-038",
+    "distractor_words": [
+      "締",
+      "雰",
+      "腫"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「殴」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"assault\".",
     "options": [
-      "animal",
-      "descendants",
-      "for the most part",
-      "assault"
+      "禎",
+      "胤",
+      "婆",
+      "殴"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "殴",
     "explanation": "「殴」 can mean “assault.”",
-    "distractor_ids": [
-      "昆",
-      "獣",
-      "梗"
-    ],
-    "id": "jlpt-n1-kanji-039"
+    "id": "jlpt-n1-kanji-039",
+    "distractor_words": [
+      "禎",
+      "胤",
+      "婆"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「昂」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rise\".",
     "options": [
-      "germ",
-      "state of suspension",
-      "rise",
-      "sated"
+      "鷹",
+      "顎",
+      "昂",
+      "蛍"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "昂",
     "explanation": "「昂」 can mean “rise.”",
-    "distractor_ids": [
-      "飽",
-      "菌",
-      "懸"
-    ],
-    "id": "jlpt-n1-kanji-040"
+    "id": "jlpt-n1-kanji-040",
+    "distractor_words": [
+      "鷹",
+      "顎",
+      "蛍"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「跳」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hop\".",
     "options": [
-      "hillock",
-      "citron",
-      "recess",
-      "hop"
+      "脩",
+      "煮",
+      "標",
+      "跳"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "跳",
     "explanation": "「跳」 can mean “hop.”",
-    "distractor_ids": [
-      "柚",
-      "塚",
-      "憩"
-    ],
-    "id": "jlpt-n1-kanji-041"
+    "id": "jlpt-n1-kanji-041",
+    "distractor_words": [
+      "脩",
+      "煮",
+      "標"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「仮」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sham\".",
     "options": [
-      "rice plant",
-      "valve",
-      "sham",
-      "apricot"
+      "旨",
+      "句",
+      "仮",
+      "懇"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "仮",
     "explanation": "「仮」 can mean “sham.”",
-    "distractor_ids": [
-      "弁",
-      "杏",
-      "稲"
-    ],
-    "id": "jlpt-n1-kanji-042"
+    "id": "jlpt-n1-kanji-042",
+    "distractor_words": [
+      "旨",
+      "句",
+      "懇"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「杏」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"apricot\".",
     "options": [
-      "apricot",
-      "spread",
-      "fasten",
-      "ri"
+      "杏",
+      "翠",
+      "蔽",
+      "挑"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "杏",
     "explanation": "「杏」 can mean “apricot.”",
-    "distractor_ids": [
-      "里",
-      "括",
-      "敷"
-    ],
-    "id": "jlpt-n1-kanji-043"
+    "id": "jlpt-n1-kanji-043",
+    "distractor_words": [
+      "翠",
+      "蔽",
+      "挑"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「熊」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"bear\".",
     "options": [
-      "foolish",
-      "bear",
-      "feelings",
-      "figured cloth"
+      "敷",
+      "熊",
+      "扇",
+      "功"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "熊",
     "explanation": "「熊」 can mean “bear.”",
-    "distractor_ids": [
-      "愚",
-      "綺",
-      "懐"
-    ],
-    "id": "jlpt-n1-kanji-044"
+    "id": "jlpt-n1-kanji-044",
+    "distractor_words": [
+      "敷",
+      "扇",
+      "功"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「洵」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"alike\".",
     "options": [
-      "bright",
-      "extract",
-      "alike",
-      "clod"
+      "据",
+      "閲",
+      "洵",
+      "臨"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "洵",
     "explanation": "「洵」 can mean “alike.”",
-    "distractor_ids": [
-      "熙",
-      "塊",
-      "抄"
-    ],
-    "id": "jlpt-n1-kanji-045"
+    "id": "jlpt-n1-kanji-045",
+    "distractor_words": [
+      "据",
+      "閲",
+      "臨"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「豪」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"overpowering\".",
     "options": [
-      "tusk",
-      "reef",
-      "overpowering",
-      "precious"
+      "徴",
+      "椎",
+      "豪",
+      "瞳"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "豪",
     "explanation": "「豪」 can mean “overpowering.”",
-    "distractor_ids": [
-      "貴",
-      "礁",
-      "牙"
-    ],
-    "id": "jlpt-n1-kanji-047"
+    "id": "jlpt-n1-kanji-047",
+    "distractor_words": [
+      "徴",
+      "椎",
+      "瞳"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「脩」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"dried meat\".",
     "options": [
-      "apologize",
-      "dried meat",
-      "musical score",
-      "give"
+      "朽",
+      "脩",
+      "虐",
+      "趣"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "脩",
     "explanation": "「脩」 can mean “dried meat.”",
-    "distractor_ids": [
-      "謝",
-      "譜",
-      "呉"
-    ],
-    "id": "jlpt-n1-kanji-048"
+    "id": "jlpt-n1-kanji-048",
+    "distractor_words": [
+      "朽",
+      "虐",
+      "趣"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「徳」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"benevolence\".",
     "options": [
-      "leaping up",
-      "stern",
-      "benevolence",
-      "bookmark"
+      "腎",
+      "尭",
+      "徳",
+      "敢"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "徳",
     "explanation": "「徳」 can mean “benevolence.”",
-    "distractor_ids": [
-      "厳",
-      "騰",
-      "栞"
-    ],
-    "id": "jlpt-n1-kanji-050"
+    "id": "jlpt-n1-kanji-050",
+    "distractor_words": [
+      "腎",
+      "尭",
+      "敢"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「於」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"at\".",
     "options": [
-      "at",
-      "defer",
-      "ardent",
-      "cold"
+      "於",
+      "祥",
+      "戯",
+      "洵"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "於",
     "explanation": "「於」 can mean “at.”",
-    "distractor_ids": [
-      "凜",
-      "烈",
-      "譲"
-    ],
-    "id": "jlpt-n1-kanji-051"
+    "id": "jlpt-n1-kanji-051",
+    "distractor_words": [
+      "祥",
+      "戯",
+      "洵"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「鼓」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"drum\".",
     "options": [
-      "drum",
-      "pork",
-      "rhyme",
-      "ought"
+      "鼓",
+      "盟",
+      "刀",
+      "唄"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "鼓",
     "explanation": "「鼓」 can mean “drum.”",
-    "distractor_ids": [
-      "須",
-      "豚",
-      "韻"
-    ],
-    "id": "jlpt-n1-kanji-053"
+    "id": "jlpt-n1-kanji-053",
+    "distractor_words": [
+      "盟",
+      "刀",
+      "唄"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「椋」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"type of deciduous tree\".",
     "options": [
-      "imperial order",
-      "type of deciduous tree",
-      "bowl",
-      "notebook"
+      "憾",
+      "椋",
+      "搭",
+      "鯨"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "椋",
     "explanation": "「椋」 can mean “type of deciduous tree.”",
-    "distractor_ids": [
-      "帳",
-      "鉢",
-      "勅"
-    ],
-    "id": "jlpt-n1-kanji-054"
+    "id": "jlpt-n1-kanji-054",
+    "distractor_words": [
+      "憾",
+      "搭",
+      "鯨"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「獲」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"seize\".",
     "options": [
-      "self-effacing",
-      "seize",
-      "regiment",
-      "same kind"
+      "功",
+      "獲",
+      "伴",
+      "架"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "獲",
     "explanation": "「獲」 can mean “seize.”",
-    "distractor_ids": [
-      "彙",
-      "隊",
-      "謙"
-    ],
-    "id": "jlpt-n1-kanji-055"
+    "id": "jlpt-n1-kanji-055",
+    "distractor_words": [
+      "功",
+      "伴",
+      "架"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「妃」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"queen\".",
     "options": [
-      "dark",
-      "evaluate",
-      "queen",
-      "fragrant"
+      "浪",
+      "伴",
+      "妃",
+      "渦"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "妃",
     "explanation": "「妃」 can mean “queen.”",
-    "distractor_ids": [
-      "曖",
-      "評",
-      "馨"
-    ],
-    "id": "jlpt-n1-kanji-056"
+    "id": "jlpt-n1-kanji-056",
+    "distractor_words": [
+      "浪",
+      "伴",
+      "渦"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「華」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"splendor\".",
     "options": [
-      "beat",
-      "safeguard",
-      "audience",
-      "splendor"
+      "厳",
+      "墳",
+      "磁",
+      "華"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "華",
     "explanation": "「華」 can mean “splendor.”",
-    "distractor_ids": [
-      "撃",
-      "謁",
-      "護"
-    ],
-    "id": "jlpt-n1-kanji-058"
+    "id": "jlpt-n1-kanji-058",
+    "distractor_words": [
+      "厳",
+      "墳",
+      "磁"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「執」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"tenacious\".",
     "options": [
-      "lucidity",
-      "victory song",
-      "rectify",
-      "tenacious"
+      "癒",
+      "顎",
+      "赦",
+      "執"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "執",
     "explanation": "「執」 can mean “tenacious.”",
-    "distractor_ids": [
-      "凱",
-      "澄",
-      "矯"
-    ],
-    "id": "jlpt-n1-kanji-059"
+    "id": "jlpt-n1-kanji-059",
+    "distractor_words": [
+      "癒",
+      "顎",
+      "赦"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「芙」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"lotus\".",
     "options": [
-      "lotus",
-      "Yamato",
-      "tree trunk",
-      "rapids"
+      "芙",
+      "虜",
+      "蔑",
+      "廃"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "芙",
     "explanation": "「芙」 can mean “lotus.”",
-    "distractor_ids": [
-      "倭",
-      "瀬",
-      "幹"
-    ],
-    "id": "jlpt-n1-kanji-060"
+    "id": "jlpt-n1-kanji-060",
+    "distractor_words": [
+      "虜",
+      "蔑",
+      "廃"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「欄」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"column\".",
     "options": [
-      "article",
-      "column",
-      "auspicious",
-      "rot"
+      "弥",
+      "欄",
+      "豆",
+      "徴"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "欄",
     "explanation": "「欄」 can mean “column.”",
-    "distractor_ids": [
-      "条",
-      "祥",
-      "腐"
-    ],
-    "id": "jlpt-n1-kanji-061"
+    "id": "jlpt-n1-kanji-061",
+    "distractor_words": [
+      "弥",
+      "豆",
+      "徴"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「丞」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"help\".",
     "options": [
-      "rin",
-      "help",
-      "coarse",
-      "street"
+      "藻",
+      "丞",
+      "街",
+      "裾"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "丞",
     "explanation": "「丞」 can mean “help.”",
-    "distractor_ids": [
-      "粗",
-      "丁",
-      "厘"
-    ],
-    "id": "jlpt-n1-kanji-062"
+    "id": "jlpt-n1-kanji-062",
+    "distractor_words": [
+      "藻",
+      "街",
+      "裾"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「柚」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"citron\".",
     "options": [
-      "covet",
-      "citron",
-      "fertilizer",
-      "yearn after"
+      "雄",
+      "柚",
+      "凹",
+      "猛"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "柚",
     "explanation": "「柚」 can mean “citron.”",
-    "distractor_ids": [
-      "貪",
-      "憧",
-      "肥"
-    ],
-    "id": "jlpt-n1-kanji-066"
+    "id": "jlpt-n1-kanji-066",
+    "distractor_words": [
+      "雄",
+      "凹",
+      "猛"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「弊」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"abuse\".",
     "options": [
-      "what?",
-      "shaku",
-      "abuse",
-      "haven"
+      "皇",
+      "遮",
+      "弊",
+      "煮"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "弊",
     "explanation": "「弊」 can mean “abuse.”",
-    "distractor_ids": [
-      "津",
-      "那",
-      "尺"
-    ],
-    "id": "jlpt-n1-kanji-067"
+    "id": "jlpt-n1-kanji-067",
+    "distractor_words": [
+      "皇",
+      "遮",
+      "煮"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「杉」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"cedar\".",
     "options": [
-      "shield",
-      "distract",
-      "abet",
-      "cedar"
+      "奈",
+      "潤",
+      "詣",
+      "杉"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "杉",
     "explanation": "「杉」 can mean “cedar.”",
-    "distractor_ids": [
-      "援",
-      "紛",
-      "盾"
-    ],
-    "id": "jlpt-n1-kanji-068"
+    "id": "jlpt-n1-kanji-068",
+    "distractor_words": [
+      "奈",
+      "潤",
+      "詣"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「垂」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"droop\".",
     "options": [
-      "jubilation",
-      "droop",
-      "truss",
-      "barracks"
+      "剖",
+      "垂",
+      "椿",
+      "晏"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "垂",
     "explanation": "「垂」 can mean “droop.”",
-    "distractor_ids": [
-      "縛",
-      "慶",
-      "屯"
-    ],
-    "id": "jlpt-n1-kanji-069"
+    "id": "jlpt-n1-kanji-069",
+    "distractor_words": [
+      "剖",
+      "椿",
+      "晏"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「鉢」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"bowl\".",
     "options": [
-      "bowl",
-      "evidence",
-      "son",
-      "villa"
+      "鉢",
+      "護",
+      "酵",
+      "搾"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "鉢",
     "explanation": "「鉢」 can mean “bowl.”",
-    "distractor_ids": [
-      "郎",
-      "荘",
-      "証"
-    ],
-    "id": "jlpt-n1-kanji-070"
+    "id": "jlpt-n1-kanji-070",
+    "distractor_words": [
+      "護",
+      "酵",
+      "搾"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「憲」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"constitution\".",
     "options": [
-      "constitution",
-      "dawn",
-      "sequential",
-      "sparkling water"
+      "憲",
+      "刀",
+      "沼",
+      "檀"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "憲",
     "explanation": "「憲」 can mean “constitution.”",
-    "distractor_ids": [
-      "曙",
-      "洸",
-      "循"
-    ],
-    "id": "jlpt-n1-kanji-071"
+    "id": "jlpt-n1-kanji-071",
+    "distractor_words": [
+      "刀",
+      "沼",
+      "檀"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「裾」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"cuff\".",
     "options": [
-      "excessive",
-      "cuff",
-      "protect",
-      "I"
+      "肝",
+      "裾",
+      "塑",
+      "岐"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "裾",
     "explanation": "「裾」 can mean “cuff.”",
-    "distractor_ids": [
-      "濫",
-      "保",
-      "俺"
-    ],
-    "id": "jlpt-n1-kanji-072"
+    "id": "jlpt-n1-kanji-072",
+    "distractor_words": [
+      "肝",
+      "塑",
+      "岐"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「栞」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"bookmark\".",
     "options": [
-      "spotted",
-      "yield",
-      "levy",
-      "bookmark"
+      "胡",
+      "斥",
+      "窯",
+      "栞"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "栞",
     "explanation": "「栞」 can mean “bookmark.”",
-    "distractor_ids": [
-      "屈",
-      "賦",
-      "彪"
-    ],
-    "id": "jlpt-n1-kanji-073"
+    "id": "jlpt-n1-kanji-073",
+    "distractor_words": [
+      "胡",
+      "斥",
+      "窯"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「災」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"disaster\".",
     "options": [
-      "ladle",
-      "tighten",
-      "fermentation",
-      "disaster"
+      "瑛",
+      "雅",
+      "玲",
+      "災"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "災",
     "explanation": "「災」 can mean “disaster.”",
-    "distractor_ids": [
-      "締",
-      "勺",
-      "酵"
-    ],
-    "id": "jlpt-n1-kanji-074"
+    "id": "jlpt-n1-kanji-074",
+    "distractor_words": [
+      "瑛",
+      "雅",
+      "玲"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「姫」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"princess\".",
     "options": [
-      "princess",
-      "sponsor",
-      "vein",
-      "goodwill"
+      "姫",
+      "豆",
+      "奮",
+      "僚"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "姫",
     "explanation": "「姫」 can mean “princess.”",
-    "distractor_ids": [
-      "款",
-      "脈",
-      "催"
-    ],
-    "id": "jlpt-n1-kanji-075"
+    "id": "jlpt-n1-kanji-075",
+    "distractor_words": [
+      "豆",
+      "奮",
+      "僚"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「厳」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"stern\".",
     "options": [
-      "ignore",
-      "stern",
-      "departed",
-      "distribute"
+      "梓",
+      "厳",
+      "旨",
+      "熙"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "厳",
     "explanation": "「厳」 can mean “stern.”",
-    "distractor_ids": [
-      "頒",
-      "蔑",
-      "逝"
-    ],
-    "id": "jlpt-n1-kanji-076"
+    "id": "jlpt-n1-kanji-076",
+    "distractor_words": [
+      "梓",
+      "旨",
+      "熙"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「俳」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"haiku\".",
     "options": [
-      "look to",
-      "purple",
-      "dike",
-      "haiku"
+      "稿",
+      "倫",
+      "僧",
+      "俳"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "俳",
     "explanation": "「俳」 can mean “haiku.”",
-    "distractor_ids": [
-      "堤",
-      "臨",
-      "紫"
-    ],
-    "id": "jlpt-n1-kanji-077"
+    "id": "jlpt-n1-kanji-077",
+    "distractor_words": [
+      "稿",
+      "倫",
+      "僧"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「堅」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"strict\".",
     "options": [
-      "selfish",
-      "indications",
-      "aid",
-      "strict"
+      "廉",
+      "鞠",
+      "惰",
+      "堅"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "堅",
     "explanation": "「堅」 can mean “strict.”",
-    "distractor_ids": [
-      "恣",
-      "徴",
-      "扶"
-    ],
-    "id": "jlpt-n1-kanji-078"
+    "id": "jlpt-n1-kanji-078",
+    "distractor_words": [
+      "廉",
+      "鞠",
+      "惰"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「惰」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"lazy\".",
     "options": [
-      "lazy",
-      "key",
-      "distribute",
-      "beautiful as a jewel"
+      "惰",
+      "椋",
+      "弥",
+      "胡"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "惰",
     "explanation": "「惰」 can mean “lazy.”",
-    "distractor_ids": [
-      "鍵",
-      "頒",
-      "瑶"
-    ],
-    "id": "jlpt-n1-kanji-079"
+    "id": "jlpt-n1-kanji-079",
+    "distractor_words": [
+      "椋",
+      "弥",
+      "胡"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「陛」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"highness\".",
     "options": [
-      "nurse",
-      "shoot",
-      "contrast",
-      "highness"
+      "旨",
+      "憂",
+      "亀",
+      "陛"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "陛",
     "explanation": "「陛」 can mean “highness.”",
-    "distractor_ids": [
-      "哺",
-      "射",
-      "較"
-    ],
-    "id": "jlpt-n1-kanji-081"
+    "id": "jlpt-n1-kanji-081",
+    "distractor_words": [
+      "旨",
+      "憂",
+      "亀"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「昴」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"the Pleiades\".",
     "options": [
-      "stupid",
-      "the Pleiades",
-      "eggplant",
-      "squad"
+      "朽",
+      "昴",
+      "嘉",
+      "巌"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "昴",
     "explanation": "「昴」 can mean “the Pleiades.”",
-    "distractor_ids": [
-      "班",
-      "茄",
-      "痴"
-    ],
-    "id": "jlpt-n1-kanji-082"
+    "id": "jlpt-n1-kanji-082",
+    "distractor_words": [
+      "朽",
+      "嘉",
+      "巌"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「惧」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"fear\".",
     "options": [
-      "ghost",
-      "assistant",
-      "fear",
-      "tombstone"
+      "妨",
+      "莞",
+      "惧",
+      "扉"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "惧",
     "explanation": "「惧」 can mean “fear.”",
-    "distractor_ids": [
-      "佐",
-      "碑",
-      "鬼"
-    ],
-    "id": "jlpt-n1-kanji-084"
+    "id": "jlpt-n1-kanji-084",
+    "distractor_words": [
+      "妨",
+      "莞",
+      "扉"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「勃」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"suddenness\".",
     "options": [
-      "cartoon",
-      "healing",
-      "suddenness",
-      "conjunction (astronomy)"
+      "癒",
+      "斥",
+      "勃",
+      "茨"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "勃",
     "explanation": "「勃」 can mean “suddenness.”",
-    "distractor_ids": [
-      "漫",
+    "id": "jlpt-n1-kanji-086",
+    "distractor_words": [
       "癒",
-      "朔"
-    ],
-    "id": "jlpt-n1-kanji-086"
+      "斥",
+      "茨"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「唄」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"song\".",
     "options": [
-      "song",
-      "legitimate wife",
-      "wise",
-      "be bent"
+      "唄",
+      "伶",
+      "尭",
+      "侍"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "唄",
     "explanation": "「唄」 can mean “song.”",
-    "distractor_ids": [
-      "勾",
-      "嫡",
-      "怜"
-    ],
-    "id": "jlpt-n1-kanji-088"
+    "id": "jlpt-n1-kanji-088",
+    "distractor_words": [
+      "伶",
+      "尭",
+      "侍"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「瀬」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rapids\".",
     "options": [
-      "discipline",
-      "sated",
-      "rapids",
-      "question mark"
+      "殴",
+      "塀",
+      "瀬",
+      "錠"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "瀬",
     "explanation": "「瀬」 can mean “rapids.”",
-    "distractor_ids": [
-      "耶",
-      "飽",
-      "修"
-    ],
-    "id": "jlpt-n1-kanji-090"
+    "id": "jlpt-n1-kanji-090",
+    "distractor_words": [
+      "殴",
+      "塀",
+      "錠"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「朋」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"companion\".",
     "options": [
-      "consign",
-      "thunder",
-      "shine",
-      "companion"
+      "響",
+      "懲",
+      "奈",
+      "朋"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "朋",
     "explanation": "「朋」 can mean “companion.”",
-    "distractor_ids": [
-      "託",
-      "雷",
-      "燿"
-    ],
-    "id": "jlpt-n1-kanji-091"
+    "id": "jlpt-n1-kanji-091",
+    "distractor_words": [
+      "響",
+      "懲",
+      "奈"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「嵐」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"storm\".",
     "options": [
-      "flip",
-      "storm",
-      "fermentation",
-      "previously"
+      "碩",
+      "嵐",
+      "汁",
+      "椿"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "嵐",
     "explanation": "「嵐」 can mean “storm.”",
-    "distractor_ids": [
-      "酵",
-      "既",
-      "翻"
-    ],
-    "id": "jlpt-n1-kanji-093"
+    "id": "jlpt-n1-kanji-093",
+    "distractor_words": [
+      "碩",
+      "汁",
+      "椿"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「涯」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"horizon\".",
     "options": [
-      "slave",
-      "horizon",
-      "ancestral offering receptacle",
-      "peaceful"
+      "素",
+      "涯",
+      "澪",
+      "浸"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "涯",
     "explanation": "「涯」 can mean “horizon.”",
-    "distractor_ids": [
-      "隷",
-      "泰",
-      "瑚"
-    ],
-    "id": "jlpt-n1-kanji-094"
+    "id": "jlpt-n1-kanji-094",
+    "distractor_words": [
+      "素",
+      "澪",
+      "浸"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「汰」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"washing\".",
     "options": [
-      "fragrant",
-      "relay",
-      "washing",
-      "reputation"
+      "陶",
+      "懇",
+      "汰",
+      "蔽"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "汰",
     "explanation": "「汰」 can mean “washing.”",
-    "distractor_ids": [
-      "誉",
-      "馨",
-      "逓"
-    ],
-    "id": "jlpt-n1-kanji-097"
+    "id": "jlpt-n1-kanji-097",
+    "distractor_words": [
+      "陶",
+      "懇",
+      "蔽"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「潜」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"submerge\".",
     "options": [
-      "uncle",
-      "submerge",
-      "virtuous",
-      "beautiful woman"
+      "剰",
+      "潜",
+      "廃",
+      "添"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "潜",
     "explanation": "「潜」 can mean “submerge.”",
-    "distractor_ids": [
-      "叔",
-      "媛",
-      "善"
-    ],
-    "id": "jlpt-n1-kanji-098"
+    "id": "jlpt-n1-kanji-098",
+    "distractor_words": [
+      "剰",
+      "廃",
+      "添"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「施」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"give\".",
     "options": [
-      "give",
-      "look back",
-      "gun",
-      "umbrella"
+      "施",
+      "迅",
+      "謡",
+      "孤"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "施",
     "explanation": "「施」 can mean “give.”",
-    "distractor_ids": [
-      "傘",
-      "顧",
-      "銃"
-    ],
-    "id": "jlpt-n1-kanji-099"
+    "id": "jlpt-n1-kanji-099",
+    "distractor_words": [
+      "迅",
+      "謡",
+      "孤"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「削」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"plane\".",
     "options": [
-      "plane",
-      "bullet",
-      "disconcerted",
-      "entertain"
+      "削",
+      "伶",
+      "顎",
+      "飾"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "削",
     "explanation": "「削」 can mean “plane.”",
-    "distractor_ids": [
-      "弾",
-      "興",
-      "慌"
-    ],
-    "id": "jlpt-n1-kanji-100"
+    "id": "jlpt-n1-kanji-100",
+    "distractor_words": [
+      "伶",
+      "顎",
+      "飾"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「髄」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"marrow\".",
     "options": [
-      "marrow",
-      "sign of the snake or serpent",
-      "spit",
-      "sponsor"
+      "髄",
+      "瞳",
+      "井",
+      "汽"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "髄",
     "explanation": "「髄」 can mean “marrow.”",
-    "distractor_ids": [
-      "巳",
-      "催",
-      "串"
-    ],
-    "id": "jlpt-n1-kanji-101"
+    "id": "jlpt-n1-kanji-101",
+    "distractor_words": [
+      "瞳",
+      "井",
+      "汽"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「豆」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"beans\".",
     "options": [
-      "demand",
-      "look to",
-      "beans",
-      "immature"
+      "鐘",
+      "瞳",
+      "豆",
+      "鎌"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "豆",
     "explanation": "「豆」 can mean “beans.”",
-    "distractor_ids": [
-      "臨",
-      "需",
-      "稚"
-    ],
-    "id": "jlpt-n1-kanji-103"
+    "id": "jlpt-n1-kanji-103",
+    "distractor_words": [
+      "鐘",
+      "瞳",
+      "鎌"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「琳」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"jewel\".",
     "options": [
-      "jewel",
-      "bond",
-      "sagacious",
-      "graceful"
+      "琳",
+      "椿",
+      "碁",
+      "槻"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "琳",
     "explanation": "「琳」 can mean “jewel.”",
-    "distractor_ids": [
-      "債",
-      "俊",
-      "淑"
-    ],
-    "id": "jlpt-n1-kanji-104"
+    "id": "jlpt-n1-kanji-104",
+    "distractor_words": [
+      "椿",
+      "碁",
+      "槻"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「鳩」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"pigeon\".",
     "options": [
-      "holy",
-      "pigeon",
-      "state of suspension",
-      "wide expanse"
+      "寅",
+      "鳩",
+      "鶏",
+      "慮"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "鳩",
     "explanation": "「鳩」 can mean “pigeon.”",
-    "distractor_ids": [
-      "浩",
-      "聖",
-      "懸"
-    ],
-    "id": "jlpt-n1-kanji-105"
+    "id": "jlpt-n1-kanji-105",
+    "distractor_words": [
+      "寅",
+      "鶏",
+      "慮"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「翼」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"wing\".",
     "options": [
-      "deep and broad (water)",
-      "undress",
-      "insert",
-      "wing"
+      "碁",
+      "鉢",
+      "貪",
+      "翼"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "翼",
     "explanation": "「翼」 can mean “wing.”",
-    "distractor_ids": [
-      "脱",
-      "挿",
-      "滉"
-    ],
-    "id": "jlpt-n1-kanji-107"
+    "id": "jlpt-n1-kanji-107",
+    "distractor_words": [
+      "碁",
+      "鉢",
+      "貪"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「蕉」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"banana\".",
     "options": [
-      "banana",
-      "praise",
-      "wandering",
-      "piled high"
+      "蕉",
+      "翁",
+      "虐",
+      "瞭"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "蕉",
     "explanation": "「蕉」 can mean “banana.”",
-    "distractor_ids": [
-      "堆",
-      "浪",
-      "褒"
-    ],
-    "id": "jlpt-n1-kanji-110"
+    "id": "jlpt-n1-kanji-110",
+    "distractor_words": [
+      "翁",
+      "虐",
+      "瞭"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「旬」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"decameron\".",
     "options": [
-      "weight",
-      "decameron",
-      "congeal",
-      "wise"
+      "芋",
+      "旬",
+      "緊",
+      "緩"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "旬",
     "explanation": "「旬」 can mean “decameron.”",
-    "distractor_ids": [
-      "怜",
-      "凝",
-      "錘"
-    ],
-    "id": "jlpt-n1-kanji-111"
+    "id": "jlpt-n1-kanji-111",
+    "distractor_words": [
+      "芋",
+      "緊",
+      "緩"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「廉」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"bargain\".",
     "options": [
-      "edge",
-      "upright",
-      "feel ashamed",
-      "bargain"
+      "僚",
+      "隔",
+      "壮",
+      "廉"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "廉",
     "explanation": "「廉」 can mean “bargain.”",
-    "distractor_ids": [
-      "羞",
-      "端",
-      "貞"
-    ],
-    "id": "jlpt-n1-kanji-112"
+    "id": "jlpt-n1-kanji-112",
+    "distractor_words": [
+      "僚",
+      "隔",
+      "壮"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「淫」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"lewdness\".",
     "options": [
-      "lewdness",
-      "imperial order",
-      "pledge",
-      "impart"
+      "淫",
+      "肝",
+      "擦",
+      "軌"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "淫",
     "explanation": "「淫」 can mean “lewdness.”",
-    "distractor_ids": [
-      "授",
-      "契",
-      "勅"
-    ],
-    "id": "jlpt-n1-kanji-115"
+    "id": "jlpt-n1-kanji-115",
+    "distractor_words": [
+      "肝",
+      "擦",
+      "軌"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「洲」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"continent\".",
     "options": [
-      "drunk",
-      "continent",
-      "sparkle",
-      "pupil (of eye)"
+      "叡",
+      "洲",
+      "奉",
+      "陶"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "洲",
     "explanation": "「洲」 can mean “continent.”",
-    "distractor_ids": [
-      "酔",
-      "晶",
-      "瞳"
-    ],
-    "id": "jlpt-n1-kanji-116"
+    "id": "jlpt-n1-kanji-116",
+    "distractor_words": [
+      "叡",
+      "奉",
+      "陶"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「朕」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"majestic plural\".",
     "options": [
-      "majestic plural",
-      "captive",
-      "yearn after",
-      "burn"
+      "朕",
+      "謁",
+      "敦",
+      "桑"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "朕",
     "explanation": "「朕」 can mean “majestic plural.”",
-    "distractor_ids": [
-      "虜",
-      "燎",
-      "憧"
-    ],
-    "id": "jlpt-n1-kanji-117"
+    "id": "jlpt-n1-kanji-117",
+    "distractor_words": [
+      "謁",
+      "敦",
+      "桑"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「峰」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"summit\".",
     "options": [
-      "tortoise",
-      "godown",
-      "vermilion",
-      "summit"
+      "跳",
+      "閲",
+      "獲",
+      "峰"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "峰",
     "explanation": "「峰」 can mean “summit.”",
-    "distractor_ids": [
-      "亀",
-      "倉",
-      "朱"
-    ],
-    "id": "jlpt-n1-kanji-118"
+    "id": "jlpt-n1-kanji-118",
+    "distractor_words": [
+      "跳",
+      "閲",
+      "獲"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「漬」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"pickling\".",
     "options": [
-      "pickling",
-      "axis",
-      "erect",
-      "contrast"
+      "漬",
+      "弊",
+      "勃",
+      "朱"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "漬",
     "explanation": "「漬」 can mean “pickling.”",
-    "distractor_ids": [
-      "較",
-      "軸",
-      "架"
-    ],
-    "id": "jlpt-n1-kanji-120"
+    "id": "jlpt-n1-kanji-120",
+    "distractor_words": [
+      "弊",
+      "勃",
+      "朱"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「誘」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"entice\".",
     "options": [
-      "steel",
-      "home country",
-      "chafe",
-      "entice"
+      "暢",
+      "綻",
+      "郎",
+      "誘"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "誘",
     "explanation": "「誘」 can mean “entice.”",
-    "distractor_ids": [
-      "摩",
-      "邦",
-      "鋼"
-    ],
-    "id": "jlpt-n1-kanji-121"
+    "id": "jlpt-n1-kanji-121",
+    "distractor_words": [
+      "暢",
+      "綻",
+      "郎"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「栓」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"plug\".",
     "options": [
-      "stupid",
-      "specimen",
-      "excuse",
-      "plug"
+      "貫",
+      "跳",
+      "仁",
+      "栓"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "栓",
     "explanation": "「栓」 can mean “plug.”",
-    "distractor_ids": [
-      "痴",
-      "鑑",
-      "恕"
-    ],
-    "id": "jlpt-n1-kanji-123"
+    "id": "jlpt-n1-kanji-123",
+    "distractor_words": [
+      "貫",
+      "跳",
+      "仁"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「舜」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"type of morning glory\".",
     "options": [
-      "Chinese parasol tree",
-      "reject",
-      "inferiority",
-      "type of morning glory"
+      "崚",
+      "蛍",
+      "即",
+      "舜"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "舜",
     "explanation": "「舜」 can mean “type of morning glory.”",
-    "distractor_ids": [
-      "斥",
-      "劣",
-      "梧"
-    ],
-    "id": "jlpt-n1-kanji-124"
+    "id": "jlpt-n1-kanji-124",
+    "distractor_words": [
+      "崚",
+      "蛍",
+      "即"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「劾」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"censure\".",
     "options": [
-      "bystander",
-      "censure",
-      "capsize",
-      "uncommon"
+      "厘",
+      "劾",
+      "魂",
+      "癒"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "劾",
     "explanation": "「劾」 can mean “censure.”",
-    "distractor_ids": [
-      "傍",
-      "異",
-      "覆"
-    ],
-    "id": "jlpt-n1-kanji-126"
+    "id": "jlpt-n1-kanji-126",
+    "distractor_words": [
+      "厘",
+      "魂",
+      "癒"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「派」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"faction\".",
     "options": [
-      "concurrently",
-      "county",
-      "faction",
-      "remorse"
+      "紗",
+      "是",
+      "派",
+      "薦"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "派",
     "explanation": "「派」 can mean “faction.”",
-    "distractor_ids": [
-      "郡",
-      "兼",
-      "憾"
-    ],
-    "id": "jlpt-n1-kanji-127"
+    "id": "jlpt-n1-kanji-127",
+    "distractor_words": [
+      "紗",
+      "是",
+      "薦"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「刀」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sword\".",
     "options": [
-      "wise",
-      "alliance",
-      "sword",
-      "straight grain"
+      "暢",
+      "淑",
+      "刀",
+      "扉"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "刀",
     "explanation": "「刀」 can mean “sword.”",
-    "distractor_ids": [
-      "柾",
-      "盟",
-      "聡"
-    ],
-    "id": "jlpt-n1-kanji-128"
+    "id": "jlpt-n1-kanji-128",
+    "distractor_words": [
+      "暢",
+      "淑",
+      "扉"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「鎌」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sickle\".",
     "options": [
-      "step",
-      "chronicle",
-      "sickle",
-      "prosperous"
+      "瑞",
+      "塀",
+      "鎌",
+      "栃"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "鎌",
     "explanation": "「鎌」 can mean “sickle.”",
-    "distractor_ids": [
-      "踏",
-      "昌",
-      "紀"
-    ],
-    "id": "jlpt-n1-kanji-129"
+    "id": "jlpt-n1-kanji-129",
+    "distractor_words": [
+      "瑞",
+      "塀",
+      "栃"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「貪」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"covet\".",
     "options": [
-      "nucleus",
-      "covet",
-      "holy",
-      "dragon"
+      "伴",
+      "貪",
+      "塀",
+      "玄"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "貪",
     "explanation": "「貪」 can mean “covet.”",
-    "distractor_ids": [
-      "核",
-      "竜",
-      "聖"
-    ],
-    "id": "jlpt-n1-kanji-130"
+    "id": "jlpt-n1-kanji-130",
+    "distractor_words": [
+      "伴",
+      "塀",
+      "玄"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「頰」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"cheeks\".",
     "options": [
-      "vague",
-      "thwart",
-      "collapse",
-      "cheeks"
+      "慮",
+      "閲",
+      "鎌",
+      "頰"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "頰",
     "explanation": "「頰」 can mean “cheeks.”",
-    "distractor_ids": [
-      "陥",
-      "漠",
-      "阻"
-    ],
-    "id": "jlpt-n1-kanji-131"
+    "id": "jlpt-n1-kanji-131",
+    "distractor_words": [
+      "慮",
+      "閲",
+      "鎌"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「燎」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"burn\".",
     "options": [
-      "concurrently",
-      "concave",
-      "burn",
-      "chopsticks"
+      "暢",
+      "奉",
+      "燎",
+      "岐"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "燎",
     "explanation": "「燎」 can mean “burn.”",
-    "distractor_ids": [
-      "箸",
-      "凹",
-      "兼"
-    ],
-    "id": "jlpt-n1-kanji-132"
+    "id": "jlpt-n1-kanji-132",
+    "distractor_words": [
+      "暢",
+      "奉",
+      "岐"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「碁」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"Go\".",
     "options": [
-      "Go",
-      "captive",
-      "foster",
-      "encourage"
+      "碁",
+      "淑",
+      "奮",
+      "緩"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "碁",
     "explanation": "「碁」 can mean “Go.”",
-    "distractor_ids": [
-      "虜",
-      "励",
-      "養"
-    ],
-    "id": "jlpt-n1-kanji-133"
+    "id": "jlpt-n1-kanji-133",
+    "distractor_words": [
+      "淑",
+      "奮",
+      "緩"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「扉」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"front door\".",
     "options": [
-      "oversee",
-      "animal",
-      "contrast",
-      "front door"
+      "漬",
+      "柚",
+      "翼",
+      "扉"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "扉",
     "explanation": "「扉」 can mean “front door.”",
-    "distractor_ids": [
-      "獣",
-      "監",
-      "較"
-    ],
-    "id": "jlpt-n1-kanji-135"
+    "id": "jlpt-n1-kanji-135",
+    "distractor_words": [
+      "漬",
+      "柚",
+      "翼"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「拳」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"fist\".",
     "options": [
-      "fist",
-      "handle",
-      "lock",
-      "temporarily"
+      "拳",
+      "懲",
+      "暫",
+      "条"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "拳",
     "explanation": "「拳」 can mean “fist.”",
-    "distractor_ids": [
-      "錠",
-      "扱",
-      "暫"
-    ],
-    "id": "jlpt-n1-kanji-136"
+    "id": "jlpt-n1-kanji-136",
+    "distractor_words": [
+      "懲",
+      "暫",
+      "条"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「墳」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"tomb\".",
     "options": [
-      "headland",
-      "review",
-      "tomb",
-      "county"
+      "疾",
+      "蛍",
+      "墳",
+      "蓄"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "墳",
     "explanation": "「墳」 can mean “tomb.”",
-    "distractor_ids": [
-      "閲",
-      "岬",
-      "郡"
-    ],
-    "id": "jlpt-n1-kanji-137"
+    "id": "jlpt-n1-kanji-137",
+    "distractor_words": [
+      "疾",
+      "蛍",
+      "蓄"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「隠」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"conceal\".",
     "options": [
-      "thunder",
-      "conceal",
-      "sketch",
-      "help"
+      "畿",
+      "隠",
+      "舶",
+      "仮"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "隠",
     "explanation": "「隠」 can mean “conceal.”",
-    "distractor_ids": [
-      "雷",
-      "輔",
-      "描"
-    ],
-    "id": "jlpt-n1-kanji-138"
+    "id": "jlpt-n1-kanji-138",
+    "distractor_words": [
+      "畿",
+      "舶",
+      "仮"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「剰」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"surplus\".",
     "options": [
-      "surplus",
-      "courts",
-      "same kind",
-      "salvation"
+      "剰",
+      "伴",
+      "粋",
+      "椋"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "剰",
     "explanation": "「剰」 can mean “surplus.”",
-    "distractor_ids": [
-      "廷",
-      "彙",
-      "救"
-    ],
-    "id": "jlpt-n1-kanji-139"
+    "id": "jlpt-n1-kanji-139",
+    "distractor_words": [
+      "伴",
+      "粋",
+      "椋"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「器」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"utensil\".",
     "options": [
-      "utensil",
-      "or again",
-      "tree trunk",
-      "yearn after"
+      "器",
+      "蔑",
+      "陛",
+      "執"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "器",
     "explanation": "「器」 can mean “utensil.”",
-    "distractor_ids": [
-      "憧",
-      "幹",
-      "又"
-    ],
-    "id": "jlpt-n1-kanji-140"
+    "id": "jlpt-n1-kanji-140",
+    "distractor_words": [
+      "蔑",
+      "陛",
+      "執"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「庸」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"commonplace\".",
     "options": [
-      "commonplace",
-      "boil",
-      "shine",
-      "meet"
+      "庸",
+      "抽",
+      "豪",
+      "晏"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "庸",
     "explanation": "「庸」 can mean “commonplace.”",
-    "distractor_ids": [
-      "耀",
-      "遇",
-      "湧"
-    ],
-    "id": "jlpt-n1-kanji-141"
+    "id": "jlpt-n1-kanji-141",
+    "distractor_words": [
+      "抽",
+      "豪",
+      "晏"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「穀」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"cereals\".",
     "options": [
-      "reap",
-      "cereals",
-      "squeeze",
-      "endure"
+      "梓",
+      "穀",
+      "跳",
+      "琳"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "穀",
     "explanation": "「穀」 can mean “cereals.”",
-    "distractor_ids": [
-      "搾",
-      "凌",
-      "刈"
-    ],
-    "id": "jlpt-n1-kanji-145"
+    "id": "jlpt-n1-kanji-145",
+    "distractor_words": [
+      "梓",
+      "跳",
+      "琳"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「琢」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"polish\".",
     "options": [
-      "barbarian",
-      "polish",
-      "violent",
-      "sue"
+      "亥",
+      "琢",
+      "跳",
+      "茎"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "琢",
     "explanation": "「琢」 can mean “polish.”",
-    "distractor_ids": [
-      "訟",
-      "激",
-      "蛮"
-    ],
-    "id": "jlpt-n1-kanji-146"
+    "id": "jlpt-n1-kanji-146",
+    "distractor_words": [
+      "亥",
+      "跳",
+      "茎"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「暫」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"temporarily\".",
     "options": [
-      "harvest",
-      "peach",
-      "blue",
-      "temporarily"
+      "奮",
+      "裾",
+      "窯",
+      "暫"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "暫",
     "explanation": "「暫」 can mean “temporarily.”",
-    "distractor_ids": [
-      "桃",
-      "稔",
-      "蒼"
-    ],
-    "id": "jlpt-n1-kanji-147"
+    "id": "jlpt-n1-kanji-147",
+    "distractor_words": [
+      "奮",
+      "裾",
+      "窯"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「賓」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"V.I.P.\".",
     "options": [
-      "V.I.P.",
-      "defer",
-      "hungry",
-      "curtain"
+      "賓",
+      "扇",
+      "幹",
+      "斥"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "賓",
     "explanation": "「賓」 can mean “V.I.P..”",
-    "distractor_ids": [
-      "幕",
-      "譲",
-      "飢"
-    ],
-    "id": "jlpt-n1-kanji-148"
+    "id": "jlpt-n1-kanji-148",
+    "distractor_words": [
+      "扇",
+      "幹",
+      "斥"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「析」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"chop\".",
     "options": [
-      "treetops",
-      "chop",
-      "solemn",
-      "wide expanse"
+      "肥",
+      "析",
+      "己",
+      "逸"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "析",
     "explanation": "「析」 can mean “chop.”",
-    "distractor_ids": [
-      "粛",
-      "梢",
-      "浩"
-    ],
-    "id": "jlpt-n1-kanji-149"
+    "id": "jlpt-n1-kanji-149",
+    "distractor_words": [
+      "肥",
+      "己",
+      "逸"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「楠」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"camphor tree\".",
     "options": [
-      "camphor tree",
-      "notebook",
-      "paddy ridge",
-      "figured cloth"
+      "楠",
+      "皇",
+      "珠",
+      "故"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "楠",
     "explanation": "「楠」 can mean “camphor tree.”",
-    "distractor_ids": [
-      "綺",
-      "畔",
-      "帳"
-    ],
-    "id": "jlpt-n1-kanji-150"
+    "id": "jlpt-n1-kanji-150",
+    "distractor_words": [
+      "皇",
+      "珠",
+      "故"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「挫」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"crush\".",
     "options": [
-      "crush",
-      "ooze",
-      "maple",
-      "chafe"
+      "挫",
+      "拠",
+      "睡",
+      "剰"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "挫",
     "explanation": "「挫」 can mean “crush.”",
-    "distractor_ids": [
-      "摩",
-      "泌",
-      "楓"
-    ],
-    "id": "jlpt-n1-kanji-151"
+    "id": "jlpt-n1-kanji-151",
+    "distractor_words": [
+      "拠",
+      "睡",
+      "剰"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「詢」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"consult with\".",
     "options": [
-      "raise",
-      "consult with",
-      "leaping up",
-      "game-hunting"
+      "義",
+      "詢",
+      "汁",
+      "奮"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "詢",
     "explanation": "「詢」 can mean “consult with.”",
-    "distractor_ids": [
-      "騰",
-      "揚",
-      "猟"
-    ],
-    "id": "jlpt-n1-kanji-155"
+    "id": "jlpt-n1-kanji-155",
+    "distractor_words": [
+      "義",
+      "汁",
+      "奮"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「阪」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"heights\".",
     "options": [
-      "sign of the hare or rabbit",
-      "entertain",
-      "coarse",
-      "heights"
+      "亨",
+      "援",
+      "証",
+      "阪"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "阪",
     "explanation": "「阪」 can mean “heights.”",
-    "distractor_ids": [
-      "卯",
-      "粗",
-      "興"
-    ],
-    "id": "jlpt-n1-kanji-156"
+    "id": "jlpt-n1-kanji-156",
+    "distractor_words": [
+      "亨",
+      "援",
+      "証"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「逸」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"deviate\".",
     "options": [
-      "axe",
-      "Italy",
-      "deviate",
-      "patrol"
+      "赴",
+      "飼",
+      "逸",
+      "銃"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "逸",
     "explanation": "「逸」 can mean “deviate.”",
-    "distractor_ids": [
-      "斤",
-      "巡",
-      "伊"
-    ],
-    "id": "jlpt-n1-kanji-157"
+    "id": "jlpt-n1-kanji-157",
+    "distractor_words": [
+      "赴",
+      "飼",
+      "銃"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「玲」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sound of jewels\".",
     "options": [
-      "sound of jewels",
-      "old woman",
-      "magnet",
-      "darning"
+      "玲",
+      "那",
+      "赴",
+      "旬"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "玲",
     "explanation": "「玲」 can mean “sound of jewels.”",
-    "distractor_ids": [
-      "婆",
-      "繕",
-      "磁"
-    ],
-    "id": "jlpt-n1-kanji-159"
+    "id": "jlpt-n1-kanji-159",
+    "distractor_words": [
+      "那",
+      "赴",
+      "旬"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「稔」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"harvest\".",
     "options": [
-      "criticism",
-      "enlightenment",
-      "question mark",
-      "harvest"
+      "喝",
+      "洲",
+      "審",
+      "稔"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "稔",
     "explanation": "「稔」 can mean “harvest.”",
-    "distractor_ids": [
-      "耶",
-      "批",
-      "悟"
-    ],
-    "id": "jlpt-n1-kanji-160"
+    "id": "jlpt-n1-kanji-160",
+    "distractor_words": [
+      "喝",
+      "洲",
+      "審"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「奨」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"exhort\".",
     "options": [
-      "penal",
-      "exhort",
-      "ancestral offering receptacle",
-      "daybreak"
+      "哀",
+      "奨",
+      "尚",
+      "陛"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "奨",
     "explanation": "「奨」 can mean “exhort.”",
-    "distractor_ids": [
-      "懲",
-      "暁",
-      "瑚"
-    ],
-    "id": "jlpt-n1-kanji-161"
+    "id": "jlpt-n1-kanji-161",
+    "distractor_words": [
+      "哀",
+      "尚",
+      "陛"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「瞳」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"pupil (of eye)\".",
     "options": [
-      "plantation",
-      "county",
-      "pupil (of eye)",
-      "with child"
+      "瑞",
+      "蜜",
+      "瞳",
+      "傑"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "瞳",
     "explanation": "「瞳」 can mean “pupil (of eye).”",
-    "distractor_ids": [
-      "娠",
-      "栽",
-      "郡"
-    ],
-    "id": "jlpt-n1-kanji-163"
+    "id": "jlpt-n1-kanji-163",
+    "distractor_words": [
+      "瑞",
+      "蜜",
+      "傑"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「句」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"phrase\".",
     "options": [
-      "boom",
-      "phrase",
-      "thread",
-      "palm of hand"
+      "尺",
+      "句",
+      "摯",
+      "履"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "句",
     "explanation": "「句」 can mean “phrase.”",
-    "distractor_ids": [
-      "盛",
-      "掌",
-      "綸"
-    ],
-    "id": "jlpt-n1-kanji-164"
+    "id": "jlpt-n1-kanji-164",
+    "distractor_words": [
+      "尺",
+      "摯",
+      "履"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「虐」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"tyrannize\".",
     "options": [
-      "tolerant",
-      "set aside",
-      "song",
-      "tyrannize"
+      "履",
+      "汰",
+      "朋",
+      "虐"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "虐",
     "explanation": "「虐」 can mean “tyrannize.”",
-    "distractor_ids": [
-      "謡",
-      "措",
-      "寛"
-    ],
-    "id": "jlpt-n1-kanji-165"
+    "id": "jlpt-n1-kanji-165",
+    "distractor_words": [
+      "履",
+      "汰",
+      "朋"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「益」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"benefit\".",
     "options": [
-      "tiger",
-      "fence",
-      "neck",
-      "benefit"
+      "瀬",
+      "嶺",
+      "倖",
+      "益"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "益",
     "explanation": "「益」 can mean “benefit.”",
-    "distractor_ids": [
-      "塀",
-      "虎",
-      "衿"
-    ],
-    "id": "jlpt-n1-kanji-166"
+    "id": "jlpt-n1-kanji-166",
+    "distractor_words": [
+      "瀬",
+      "嶺",
+      "倖"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「帆」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sail\".",
     "options": [
-      "barracks",
-      "sail",
-      "wink",
-      "coconut tree"
+      "朽",
+      "帆",
+      "哀",
+      "看"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "帆",
     "explanation": "「帆」 can mean “sail.”",
-    "distractor_ids": [
-      "瞬",
-      "椰",
-      "屯"
-    ],
-    "id": "jlpt-n1-kanji-167"
+    "id": "jlpt-n1-kanji-167",
+    "distractor_words": [
+      "朽",
+      "哀",
+      "看"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「圏」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sphere\".",
     "options": [
-      "villa",
-      "sphere",
-      "office",
-      "mausoleum"
+      "宰",
+      "圏",
+      "顎",
+      "氏"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "圏",
     "explanation": "「圏」 can mean “sphere.”",
-    "distractor_ids": [
-      "曹",
-      "荘",
-      "陵"
-    ],
-    "id": "jlpt-n1-kanji-169"
+    "id": "jlpt-n1-kanji-169",
+    "distractor_words": [
+      "宰",
+      "顎",
+      "氏"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「級」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"class\".",
     "options": [
-      "for the first time",
-      "distress",
-      "feel ashamed",
-      "class"
+      "寧",
+      "串",
+      "酌",
+      "級"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "級",
     "explanation": "「級」 can mean “class.”",
-    "distractor_ids": [
-      "甫",
-      "羞",
-      "愁"
-    ],
-    "id": "jlpt-n1-kanji-171"
+    "id": "jlpt-n1-kanji-171",
+    "distractor_words": [
+      "寧",
+      "串",
+      "酌"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「沼」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"marsh\".",
     "options": [
-      "marsh",
-      "sated",
-      "No.",
-      "beautiful woman"
+      "沼",
+      "幽",
+      "伴",
+      "墳"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "沼",
     "explanation": "「沼」 can mean “marsh.”",
-    "distractor_ids": [
-      "第",
-      "媛",
-      "飽"
-    ],
-    "id": "jlpt-n1-kanji-172"
+    "id": "jlpt-n1-kanji-172",
+    "distractor_words": [
+      "幽",
+      "伴",
+      "墳"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「糧」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"provisions\".",
     "options": [
-      "transfer",
-      "Latin",
-      "intestines",
-      "provisions"
+      "肺",
+      "泌",
+      "紬",
+      "糧"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "糧",
     "explanation": "「糧」 can mean “provisions.”",
-    "distractor_ids": [
-      "迭",
-      "腸",
-      "拉"
-    ],
-    "id": "jlpt-n1-kanji-173"
+    "id": "jlpt-n1-kanji-173",
+    "distractor_words": [
+      "肺",
+      "泌",
+      "紬"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「枢」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hinge\".",
     "options": [
-      "hinge",
-      "fervent",
-      "starve",
-      "dark"
+      "枢",
+      "丑",
+      "墜",
+      "庶"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "枢",
     "explanation": "「枢」 can mean “hinge.”",
-    "distractor_ids": [
-      "篤",
-      "冥",
-      "餓"
-    ],
-    "id": "jlpt-n1-kanji-174"
+    "id": "jlpt-n1-kanji-174",
+    "distractor_words": [
+      "丑",
+      "墜",
+      "庶"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「衆」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"masses\".",
     "options": [
-      "halberd",
-      "masses",
-      "evidence",
-      "hearing"
+      "琢",
+      "衆",
+      "汰",
+      "鷹"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "衆",
     "explanation": "「衆」 can mean “masses.”",
-    "distractor_ids": [
-      "矛",
-      "審",
-      "証"
-    ],
-    "id": "jlpt-n1-kanji-176"
+    "id": "jlpt-n1-kanji-176",
+    "distractor_words": [
+      "琢",
+      "汰",
+      "鷹"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「羞」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"feel ashamed\".",
     "options": [
-      "feel ashamed",
-      "seashore",
-      "discussion",
-      "throat"
+      "羞",
+      "叶",
+      "伍",
+      "弄"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "羞",
     "explanation": "「羞」 can mean “feel ashamed.”",
-    "distractor_ids": [
-      "磯",
-      "詮",
-      "喉"
-    ],
-    "id": "jlpt-n1-kanji-177"
+    "id": "jlpt-n1-kanji-177",
+    "distractor_words": [
+      "叶",
+      "伍",
+      "弄"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「肥」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"fertilizer\".",
     "options": [
-      "chief",
-      "Japanese Judas-tree",
-      "fertilizer",
-      "edify"
+      "審",
+      "祥",
+      "肥",
+      "臨"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "肥",
     "explanation": "「肥」 can mean “fertilizer.”",
-    "distractor_ids": [
-      "桂",
-      "伯",
-      "迪"
-    ],
-    "id": "jlpt-n1-kanji-178"
+    "id": "jlpt-n1-kanji-178",
+    "distractor_words": [
+      "審",
+      "祥",
+      "臨"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「鯉」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"carp\".",
     "options": [
-      "enclosure",
-      "hawk",
-      "black ink",
-      "carp"
+      "冗",
+      "肝",
+      "汰",
+      "鯉"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "鯉",
     "explanation": "「鯉」 can mean “carp.”",
-    "distractor_ids": [
-      "墨",
-      "郭",
-      "鷹"
-    ],
-    "id": "jlpt-n1-kanji-179"
+    "id": "jlpt-n1-kanji-179",
+    "distractor_words": [
+      "冗",
+      "肝",
+      "汰"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「睦」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"intimate\".",
     "options": [
-      "key",
-      "shine",
-      "large",
-      "intimate"
+      "臨",
+      "暢",
+      "鍛",
+      "睦"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "睦",
     "explanation": "「睦」 can mean “intimate.”",
-    "distractor_ids": [
-      "耀",
-      "碩",
-      "鍵"
-    ],
-    "id": "jlpt-n1-kanji-180"
+    "id": "jlpt-n1-kanji-180",
+    "distractor_words": [
+      "臨",
+      "暢",
+      "鍛"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「玄」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"mysterious\".",
     "options": [
-      "mysterious",
-      "mandarin orange",
-      "madder",
-      "commander"
+      "玄",
+      "梓",
+      "罰",
+      "閲"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "玄",
     "explanation": "「玄」 can mean “mysterious.”",
-    "distractor_ids": [
-      "帥",
-      "橘",
-      "茜"
-    ],
-    "id": "jlpt-n1-kanji-181"
+    "id": "jlpt-n1-kanji-181",
+    "distractor_words": [
+      "梓",
+      "罰",
+      "閲"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「疾」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rapidly\".",
     "options": [
-      "regularity",
-      "rapidly",
-      "carve",
-      "ladle"
+      "剖",
+      "疾",
+      "裾",
+      "藻"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "疾",
     "explanation": "「疾」 can mean “rapidly.”",
-    "distractor_ids": [
-      "秩",
-      "勺",
-      "彫"
-    ],
-    "id": "jlpt-n1-kanji-182"
+    "id": "jlpt-n1-kanji-182",
+    "distractor_words": [
+      "剖",
+      "裾",
+      "藻"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「弥」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"all the more\".",
     "options": [
-      "nursing",
-      "all the more",
-      "eulogy",
-      "cannon"
+      "諧",
+      "弥",
+      "覇",
+      "梅"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "弥",
     "explanation": "「弥」 can mean “all the more.”",
-    "distractor_ids": [
-      "砲",
-      "頌",
-      "伽"
-    ],
-    "id": "jlpt-n1-kanji-183"
+    "id": "jlpt-n1-kanji-183",
+    "distractor_words": [
+      "諧",
+      "覇",
+      "梅"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「酵」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"fermentation\".",
     "options": [
-      "fermentation",
-      "pass through",
-      "concerning",
-      "hearth"
+      "酵",
+      "蔽",
+      "詣",
+      "葛"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "酵",
     "explanation": "「酵」 can mean “fermentation.”",
-    "distractor_ids": [
-      "就",
-      "炉",
-      "亨"
-    ],
-    "id": "jlpt-n1-kanji-184"
+    "id": "jlpt-n1-kanji-184",
+    "distractor_words": [
+      "蔽",
+      "詣",
+      "葛"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「梢」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"treetops\".",
     "options": [
-      "pig iron",
-      "audience",
-      "treetops",
-      "beautiful"
+      "昴",
+      "唐",
+      "梢",
+      "執"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "梢",
     "explanation": "「梢」 can mean “treetops.”",
-    "distractor_ids": [
-      "謁",
-      "斐",
-      "銑"
-    ],
-    "id": "jlpt-n1-kanji-186"
+    "id": "jlpt-n1-kanji-186",
+    "distractor_words": [
+      "昴",
+      "唐",
+      "執"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「砕」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"smash\".",
     "options": [
-      "weave",
-      "aid",
-      "soup",
-      "smash"
+      "裾",
+      "叡",
+      "堪",
+      "砕"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "砕",
     "explanation": "「砕」 can mean “smash.”",
-    "distractor_ids": [
-      "扶",
-      "汁",
-      "織"
-    ],
-    "id": "jlpt-n1-kanji-187"
+    "id": "jlpt-n1-kanji-187",
+    "distractor_words": [
+      "裾",
+      "叡",
+      "堪"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「叙」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"confer\".",
     "options": [
-      "rin",
-      "sabre",
-      "confer",
-      "oversee"
+      "浸",
+      "侶",
+      "叙",
+      "玄"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "叙",
     "explanation": "「叙」 can mean “confer.”",
-    "distractor_ids": [
-      "監",
-      "厘",
-      "剣"
-    ],
-    "id": "jlpt-n1-kanji-188"
+    "id": "jlpt-n1-kanji-188",
+    "distractor_words": [
+      "浸",
+      "侶",
+      "玄"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「鬱」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"gloom\".",
     "options": [
-      "beautiful black jewel",
-      "patrol",
-      "fear",
-      "gloom"
+      "凹",
+      "壮",
+      "恭",
+      "鬱"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "鬱",
     "explanation": "「鬱」 can mean “gloom.”",
-    "distractor_ids": [
-      "巡",
-      "虞",
-      "玖"
-    ],
-    "id": "jlpt-n1-kanji-189"
+    "id": "jlpt-n1-kanji-189",
+    "distractor_words": [
+      "凹",
+      "壮",
+      "恭"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「渦」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"whirlpool\".",
     "options": [
-      "dislike",
-      "hump",
-      "perusal",
-      "whirlpool"
+      "義",
+      "瀬",
+      "鬱",
+      "渦"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "渦",
     "explanation": "「渦」 can mean “whirlpool.”",
-    "distractor_ids": [
-      "隆",
-      "覧",
-      "嫌"
-    ],
-    "id": "jlpt-n1-kanji-190"
+    "id": "jlpt-n1-kanji-190",
+    "distractor_words": [
+      "義",
+      "瀬",
+      "鬱"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「蛮」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"barbarian\".",
     "options": [
-      "barbarian",
-      "mortar",
-      "audience",
-      "breed"
+      "蛮",
+      "促",
+      "証",
+      "倫"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "蛮",
     "explanation": "「蛮」 can mean “barbarian.”",
-    "distractor_ids": [
-      "謁",
-      "牧",
-      "臼"
-    ],
-    "id": "jlpt-n1-kanji-193"
+    "id": "jlpt-n1-kanji-193",
+    "distractor_words": [
+      "促",
+      "証",
+      "倫"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「昌」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"prosperous\".",
     "options": [
-      "prosperous",
-      "warmth",
-      "sociable",
-      "perusal"
+      "昌",
+      "洲",
+      "僚",
+      "益"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "昌",
     "explanation": "「昌」 can mean “prosperous.”",
-    "distractor_ids": [
-      "暖",
-      "懇",
-      "覧"
-    ],
-    "id": "jlpt-n1-kanji-195"
+    "id": "jlpt-n1-kanji-195",
+    "distractor_words": [
+      "洲",
+      "僚",
+      "益"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「憾」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"remorse\".",
     "options": [
-      "anxiety",
-      "decrease",
-      "remorse",
-      "bamboo grass"
+      "栞",
+      "茨",
+      "憾",
+      "鯉"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "憾",
     "explanation": "「憾」 can mean “remorse.”",
-    "distractor_ids": [
-      "耗",
-      "煩",
-      "笹"
-    ],
-    "id": "jlpt-n1-kanji-196"
+    "id": "jlpt-n1-kanji-196",
+    "distractor_words": [
+      "栞",
+      "茨",
+      "鯉"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「喝」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hoarse\".",
     "options": [
-      "figured cloth",
-      "flag",
-      "hoarse",
-      "gun"
+      "芋",
+      "諧",
+      "喝",
+      "敷"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "喝",
     "explanation": "「喝」 can mean “hoarse.”",
-    "distractor_ids": [
-      "綺",
-      "旗",
-      "銃"
-    ],
-    "id": "jlpt-n1-kanji-198"
+    "id": "jlpt-n1-kanji-198",
+    "distractor_words": [
+      "芋",
+      "諧",
+      "敷"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「串」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"spit\".",
     "options": [
-      "rebuke",
-      "lovely",
-      "spit",
-      "silence"
+      "渋",
+      "淡",
+      "串",
+      "僧"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "串",
     "explanation": "「串」 can mean “spit.”",
-    "distractor_ids": [
-      "麗",
-      "諭",
-      "黙"
-    ],
-    "id": "jlpt-n1-kanji-199"
+    "id": "jlpt-n1-kanji-199",
+    "distractor_words": [
+      "渋",
+      "淡",
+      "僧"
+    ]
   },
   {
     "level": "N1",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「鵬」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"phoenix\".",
     "options": [
-      "decorate",
-      "consider",
-      "phoenix",
-      "gentle"
+      "基",
+      "藻",
+      "鵬",
+      "偏"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "鵬",
     "explanation": "「鵬」 can mean “phoenix.”",
-    "distractor_ids": [
-      "妥",
-      "飾",
-      "惟"
-    ],
-    "id": "jlpt-n1-kanji-200"
+    "id": "jlpt-n1-kanji-200",
+    "distractor_words": [
+      "基",
+      "藻",
+      "偏"
+    ]
   },
   {
     "level": "N1",

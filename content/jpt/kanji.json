@@ -4,21 +4,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「行」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"go\".",
     "options": [
-      "go",
-      "fire",
-      "moon",
-      "day"
+      "行",
+      "南",
+      "走",
+      "力"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「行」 can mean “go.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "南",
+      "走",
+      "力"
     ]
   },
   {
@@ -26,21 +26,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「車」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"car\".",
     "options": [
-      "fire",
-      "car",
-      "moon",
-      "day"
+      "父",
+      "車",
+      "多",
+      "電車"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「車」 can mean “car.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "父",
+      "多",
+      "電車"
     ]
   },
   {
@@ -48,21 +48,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「何」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"what\".",
     "options": [
-      "what",
-      "fire",
-      "moon",
-      "day"
+      "何",
+      "来",
+      "組",
+      "多"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「何」 can mean “what.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "来",
+      "組",
+      "多"
     ]
   },
   {
@@ -70,21 +70,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「黒」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"black\".",
     "options": [
-      "moon",
-      "day",
-      "fire",
-      "black"
+      "春",
+      "雪",
+      "鳴",
+      "黒"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「黒」 can mean “black.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "春",
+      "雪",
+      "鳴"
     ]
   },
   {
@@ -92,21 +92,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「出」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"go out\".",
     "options": [
-      "go out",
-      "fire",
-      "day",
-      "moon"
+      "出",
+      "太",
+      "岩",
+      "一万"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「出」 can mean “go out.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "太",
+      "岩",
+      "一万"
     ]
   },
   {
@@ -114,21 +114,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「土」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"earth\".",
     "options": [
-      "fire",
-      "moon",
-      "day",
-      "earth"
+      "天",
+      "光",
+      "森",
+      "土"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「土」 can mean “earth.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "天",
+      "光",
+      "森"
     ]
   },
   {
@@ -136,21 +136,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「北」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"north\".",
     "options": [
-      "day",
-      "moon",
-      "north",
-      "fire"
+      "曜",
+      "用",
+      "北",
+      "高"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「北」 can mean “north.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "曜",
+      "用",
+      "高"
     ]
   },
   {
@@ -158,21 +158,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「買」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"buy\".",
     "options": [
-      "moon",
-      "fire",
-      "day",
-      "buy"
+      "近",
+      "子ども",
+      "通",
+      "買"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「買」 can mean “buy.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "近",
+      "子ども",
+      "通"
     ]
   },
   {
@@ -180,21 +180,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「耳」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"ear\".",
     "options": [
-      "day",
-      "ear",
-      "fire",
-      "moon"
+      "算",
+      "耳",
+      "食",
+      "水"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「耳」 can mean “ear.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "算",
+      "食",
+      "水"
     ]
   },
   {
@@ -202,21 +202,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「山」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"mountain\".",
     "options": [
-      "mountain",
-      "moon",
-      "day",
-      "fire"
+      "山",
+      "才能",
+      "絵",
+      "台"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「山」 can mean “mountain.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "才能",
+      "絵",
+      "台"
     ]
   },
   {
@@ -224,21 +224,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「内」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"inside\".",
     "options": [
-      "fire",
-      "day",
-      "moon",
-      "inside"
+      "草",
+      "子",
+      "麦",
+      "内"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「内」 can mean “inside.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "草",
+      "子",
+      "麦"
     ]
   },
   {
@@ -246,21 +246,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「時」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"time\".",
     "options": [
-      "time",
-      "moon",
-      "day",
-      "fire"
+      "時",
+      "明",
+      "上",
+      "川"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「時」 can mean “time.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "明",
+      "上",
+      "川"
     ]
   },
   {
@@ -268,21 +268,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「南」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"south\".",
     "options": [
-      "fire",
-      "day",
-      "moon",
-      "south"
+      "数",
+      "弟",
+      "理",
+      "南"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「南」 can mean “south.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "数",
+      "弟",
+      "理"
     ]
   },
   {
@@ -290,21 +290,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「中」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"inside\".",
     "options": [
-      "day",
-      "moon",
-      "inside",
-      "fire"
+      "岩",
+      "午前",
+      "中",
+      "北"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「中」 can mean “inside.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "岩",
+      "午前",
+      "北"
     ]
   },
   {
@@ -312,21 +312,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「気」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"spirit\".",
     "options": [
-      "day",
-      "moon",
-      "spirit",
-      "fire"
+      "一万",
+      "姉",
+      "気",
+      "午"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「気」 can mean “spirit.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "一万",
+      "姉",
+      "午"
     ]
   },
   {
@@ -334,21 +334,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「読」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"read\".",
     "options": [
-      "moon",
-      "fire",
-      "day",
-      "read"
+      "自",
+      "近",
+      "戸",
+      "読"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「読」 can mean “read.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "自",
+      "近",
+      "戸"
     ]
   },
   {
@@ -356,21 +356,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「火」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"fire\".",
     "options": [
-      "moon",
-      "water",
-      "day",
-      "fire"
+      "日",
+      "船",
+      "自",
+      "火"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「火」 can mean “fire.”",
-    "distractor_ids": [
+    "distractor_words": [
       "日",
-      "月",
-      "水"
+      "船",
+      "自"
     ]
   },
   {
@@ -378,21 +378,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「銀」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"silver\".",
     "options": [
-      "silver",
-      "moon",
-      "fire",
-      "day"
+      "銀",
+      "質",
+      "細",
+      "京"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「銀」 can mean “silver.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "質",
+      "細",
+      "京"
     ]
   },
   {
@@ -400,21 +400,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「白」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"white\".",
     "options": [
-      "fire",
-      "day",
-      "moon",
-      "white"
+      "走",
+      "新",
+      "雨",
+      "白"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「白」 can mean “white.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "走",
+      "新",
+      "雨"
     ]
   },
   {
@@ -422,21 +422,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「林」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"woods\".",
     "options": [
-      "moon",
-      "fire",
-      "woods",
-      "day"
+      "子ども",
+      "昼",
+      "林",
+      "前"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「林」 can mean “woods.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "子ども",
+      "昼",
+      "前"
     ]
   },
   {
@@ -444,21 +444,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「千」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"thousand\".",
     "options": [
-      "day",
-      "moon",
-      "thousand",
-      "fire"
+      "耳",
+      "日本語",
+      "千",
+      "先"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「千」 can mean “thousand.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "耳",
+      "日本語",
+      "先"
     ]
   },
   {
@@ -466,21 +466,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「雪」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"snow\".",
     "options": [
-      "day",
-      "moon",
-      "fire",
-      "snow"
+      "立",
+      "東",
+      "野",
+      "雪"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「雪」 can mean “snow.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "立",
+      "東",
+      "野"
     ]
   },
   {
@@ -488,21 +488,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「聞」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hear\".",
     "options": [
-      "fire",
-      "day",
-      "moon",
-      "hear"
+      "才能",
+      "女",
+      "教",
+      "聞"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「聞」 can mean “hear.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "才能",
+      "女",
+      "教"
     ]
   },
   {
@@ -510,21 +510,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「右」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"right\".",
     "options": [
-      "day",
-      "right",
-      "moon",
-      "fire"
+      "夜",
+      "右",
+      "同",
+      "牛"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「右」 can mean “right.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "夜",
+      "同",
+      "牛"
     ]
   },
   {
@@ -532,21 +532,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「食」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"eat\".",
     "options": [
-      "eat",
-      "day",
-      "fire",
-      "moon"
+      "食",
+      "学校",
+      "体",
+      "売"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「食」 can mean “eat.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "学校",
+      "体",
+      "売"
     ]
   },
   {
@@ -554,21 +554,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「西」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"west\".",
     "options": [
-      "fire",
-      "west",
-      "moon",
-      "day"
+      "才",
+      "西",
+      "午前",
+      "広"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「西」 can mean “west.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "才",
+      "午前",
+      "広"
     ]
   },
   {
@@ -576,21 +576,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「日」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"day\".",
     "options": [
-      "day",
-      "moon",
-      "fire",
-      "water"
+      "日",
+      "後ろ",
+      "方",
+      "用"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「日」 can mean “day.”",
-    "distractor_ids": [
-      "月",
-      "火",
-      "水"
+    "distractor_words": [
+      "後ろ",
+      "方",
+      "用"
     ]
   },
   {
@@ -598,21 +598,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「休」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rest\".",
     "options": [
-      "rest",
-      "day",
-      "fire",
-      "moon"
+      "休",
+      "下",
+      "曜",
+      "肉"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「休」 can mean “rest.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "下",
+      "曜",
+      "肉"
     ]
   },
   {
@@ -620,21 +620,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「花」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"flower\".",
     "options": [
-      "moon",
-      "day",
-      "flower",
-      "fire"
+      "子ども",
+      "春",
+      "花",
+      "百"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「花」 can mean “flower.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "子ども",
+      "春",
+      "百"
     ]
   },
   {
@@ -642,21 +642,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「売」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sell\".",
     "options": [
-      "fire",
-      "sell",
-      "day",
-      "moon"
+      "図",
+      "売",
+      "前",
+      "外"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「売」 can mean “sell.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "図",
+      "前",
+      "外"
     ]
   },
   {
@@ -664,21 +664,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「心」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"heart\".",
     "options": [
-      "heart",
-      "day",
-      "fire",
-      "moon"
+      "心",
+      "母",
+      "場",
+      "社"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「心」 can mean “heart.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "母",
+      "場",
+      "社"
     ]
   },
   {
@@ -686,21 +686,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「小」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"small\".",
     "options": [
-      "small",
-      "day",
-      "fire",
-      "moon"
+      "小",
+      "学校",
+      "楽",
+      "行"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「小」 can mean “small.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "学校",
+      "楽",
+      "行"
     ]
   },
   {
@@ -708,21 +708,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「前」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"front\".",
     "options": [
-      "day",
-      "front",
-      "fire",
-      "moon"
+      "火",
+      "前",
+      "交",
+      "番"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「前」 can mean “front.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "火",
+      "交",
+      "番"
     ]
   },
   {
@@ -730,21 +730,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「木」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"tree\".",
     "options": [
-      "fire",
-      "moon",
-      "day",
-      "tree"
+      "里",
+      "工",
+      "頭",
+      "木"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「木」 can mean “tree.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "里",
+      "工",
+      "頭"
     ]
   },
   {
@@ -752,21 +752,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「上」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"above\".",
     "options": [
-      "above",
-      "fire",
-      "day",
-      "moon"
+      "上",
+      "同",
+      "文",
+      "画"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「上」 can mean “above.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "同",
+      "文",
+      "画"
     ]
   },
   {
@@ -774,21 +774,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「金」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"gold\".",
     "options": [
-      "gold",
-      "day",
-      "moon",
-      "fire"
+      "金",
+      "飲",
+      "林",
+      "茶"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「金」 can mean “gold.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "飲",
+      "林",
+      "茶"
     ]
   },
   {
@@ -796,21 +796,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「円」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"yen\".",
     "options": [
-      "moon",
-      "fire",
-      "yen",
-      "day"
+      "本",
+      "姉",
+      "円",
+      "名"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「円」 can mean “yen.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "本",
+      "姉",
+      "名"
     ]
   },
   {
@@ -818,21 +818,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「話」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"speak\".",
     "options": [
-      "speak",
-      "moon",
-      "day",
-      "fire"
+      "話",
+      "言葉",
+      "同",
+      "気"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「話」 can mean “speak.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "言葉",
+      "同",
+      "気"
     ]
   },
   {
@@ -840,21 +840,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「目」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"eye\".",
     "options": [
-      "fire",
-      "moon",
-      "day",
-      "eye"
+      "門",
+      "矢",
+      "交",
+      "目"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「目」 can mean “eye.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "門",
+      "矢",
+      "交"
     ]
   },
   {
@@ -862,21 +862,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「来」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"come\".",
     "options": [
-      "come",
-      "fire",
-      "day",
-      "moon"
+      "来",
+      "上",
+      "一万",
+      "西"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「来」 can mean “come.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "上",
+      "一万",
+      "西"
     ]
   },
   {
@@ -884,21 +884,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「百」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hundred\".",
     "options": [
-      "hundred",
-      "day",
-      "moon",
-      "fire"
+      "百",
+      "木",
+      "弟",
+      "太"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「百」 can mean “hundred.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "木",
+      "弟",
+      "太"
     ]
   },
   {
@@ -906,21 +906,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「草」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"grass\".",
     "options": [
-      "fire",
-      "grass",
-      "day",
-      "moon"
+      "休",
+      "草",
+      "毎日",
+      "図"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「草」 can mean “grass.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "休",
+      "毎日",
+      "図"
     ]
   },
   {
@@ -928,21 +928,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「天」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sky\".",
     "options": [
-      "day",
-      "fire",
-      "moon",
-      "sky"
+      "原",
+      "黄",
+      "活",
+      "天"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「天」 can mean “sky.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "原",
+      "黄",
+      "活"
     ]
   },
   {
@@ -950,21 +950,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「毎」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"every\".",
     "options": [
-      "fire",
-      "day",
-      "every",
-      "moon"
+      "声",
+      "太",
+      "毎",
+      "思"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「毎」 can mean “every.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "声",
+      "太",
+      "思"
     ]
   },
   {
@@ -972,21 +972,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「東」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"east\".",
     "options": [
-      "day",
-      "fire",
-      "moon",
-      "east"
+      "先生",
+      "文",
+      "春",
+      "東"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「東」 can mean “east.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "先生",
+      "文",
+      "春"
     ]
   },
   {
@@ -994,21 +994,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「男」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"man\".",
     "options": [
-      "moon",
-      "fire",
-      "man",
-      "day"
+      "右",
+      "木",
+      "男",
+      "水曜日"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「男」 can mean “man.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "右",
+      "木",
+      "水曜日"
     ]
   },
   {
@@ -1016,21 +1016,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「言」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"say\".",
     "options": [
-      "moon",
-      "fire",
-      "say",
-      "day"
+      "黄",
+      "曜",
+      "言",
+      "方"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「言」 can mean “say.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "黄",
+      "曜",
+      "方"
     ]
   },
   {
@@ -1038,21 +1038,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「校」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"school\".",
     "options": [
-      "fire",
-      "school",
-      "day",
-      "moon"
+      "里",
+      "校",
+      "顔",
+      "新"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「校」 can mean “school.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "里",
+      "顔",
+      "新"
     ]
   },
   {
@@ -1060,21 +1060,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「風」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"wind\".",
     "options": [
-      "fire",
-      "moon",
-      "day",
-      "wind"
+      "絵",
+      "何",
+      "直",
+      "風"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「風」 can mean “wind.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "絵",
+      "何",
+      "直"
     ]
   },
   {
@@ -1082,21 +1082,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「後」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"after\".",
     "options": [
-      "day",
-      "moon",
-      "after",
-      "fire"
+      "田",
+      "日本語",
+      "後",
+      "番"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「後」 can mean “after.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "田",
+      "日本語",
+      "番"
     ]
   },
   {
@@ -1104,21 +1104,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「電」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"electricity\".",
     "options": [
-      "electricity",
-      "day",
-      "moon",
-      "fire"
+      "電",
+      "先生",
+      "何",
+      "少"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「電」 can mean “electricity.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "先生",
+      "何",
+      "少"
     ]
   },
   {
@@ -1126,21 +1126,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「水」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"water\".",
     "options": [
-      "day",
-      "water",
-      "fire",
-      "moon"
+      "午前",
+      "水",
+      "女",
+      "言"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「水」 can mean “water.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "午前",
+      "女",
+      "言"
     ]
   },
   {
@@ -1148,21 +1148,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「午」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"noon\".",
     "options": [
-      "fire",
-      "noon",
-      "day",
-      "moon"
+      "言葉",
+      "午",
+      "晴",
+      "広"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「午」 can mean “noon.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "言葉",
+      "晴",
+      "広"
     ]
   },
   {
@@ -1170,21 +1170,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「書」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"write\".",
     "options": [
-      "moon",
-      "write",
-      "day",
-      "fire"
+      "後",
+      "書",
+      "時間",
+      "活"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「書」 can mean “write.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "後",
+      "時間",
+      "活"
     ]
   },
   {
@@ -1192,21 +1192,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「子」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"child\".",
     "options": [
-      "moon",
-      "day",
-      "fire",
-      "child"
+      "麦",
+      "体",
+      "才能",
+      "子"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「子」 can mean “child.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "麦",
+      "体",
+      "才能"
     ]
   },
   {
@@ -1214,21 +1214,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「見」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"see\".",
     "options": [
-      "fire",
-      "moon",
-      "see",
-      "day"
+      "古",
+      "会",
+      "見",
+      "水"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「見」 can mean “see.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "古",
+      "会",
+      "水"
     ]
   },
   {
@@ -1236,21 +1236,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「人」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"person\".",
     "options": [
-      "fire",
-      "moon",
-      "day",
-      "person"
+      "会",
+      "兄",
+      "上",
+      "人"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「人」 can mean “person.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "会",
+      "兄",
+      "上"
     ]
   },
   {
@@ -1258,21 +1258,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「間」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"between\".",
     "options": [
-      "moon",
-      "day",
-      "between",
-      "fire"
+      "学校",
+      "毛",
+      "間",
+      "金曜日"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「間」 can mean “between.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "学校",
+      "毛",
+      "金曜日"
     ]
   },
   {
@@ -1280,21 +1280,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「本」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"book\".",
     "options": [
-      "day",
-      "fire",
-      "book",
-      "moon"
+      "画",
+      "才",
+      "本",
+      "週"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「本」 can mean “book.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "画",
+      "才",
+      "週"
     ]
   },
   {
@@ -1302,21 +1302,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「左」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"left\".",
     "options": [
-      "left",
-      "day",
-      "moon",
-      "fire"
+      "左",
+      "外",
+      "理",
+      "池"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「左」 can mean “left.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "外",
+      "理",
+      "池"
     ]
   },
   {
@@ -1324,21 +1324,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「口」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"mouth\".",
     "options": [
-      "fire",
-      "moon",
-      "day",
-      "mouth"
+      "会",
+      "声",
+      "中",
+      "口"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「口」 can mean “mouth.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "会",
+      "声",
+      "中"
     ]
   },
   {
@@ -1346,21 +1346,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「田」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rice field\".",
     "options": [
-      "fire",
-      "rice field",
-      "day",
-      "moon"
+      "室",
+      "田",
+      "気",
+      "週"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「田」 can mean “rice field.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "室",
+      "気",
+      "週"
     ]
   },
   {
@@ -1368,21 +1368,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「分」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"minute\".",
     "options": [
-      "moon",
-      "minute",
-      "day",
-      "fire"
+      "足",
+      "分",
+      "大",
+      "北"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「分」 can mean “minute.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "足",
+      "大",
+      "北"
     ]
   },
   {
@@ -1390,21 +1390,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「森」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"forest\".",
     "options": [
-      "forest",
-      "fire",
-      "moon",
-      "day"
+      "森",
+      "友",
+      "年",
+      "牛"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「森」 can mean “forest.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "友",
+      "年",
+      "牛"
     ]
   },
   {
@@ -1412,21 +1412,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「生」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"life\".",
     "options": [
-      "life",
-      "moon",
-      "day",
-      "fire"
+      "生",
+      "赤",
+      "母",
+      "場"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「生」 can mean “life.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "赤",
+      "母",
+      "場"
     ]
   },
   {
@@ -1434,21 +1434,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「語」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"language\".",
     "options": [
-      "day",
-      "moon",
-      "fire",
-      "language"
+      "右",
+      "点",
+      "近",
+      "語"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「語」 can mean “language.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "右",
+      "点",
+      "近"
     ]
   },
   {
@@ -1456,21 +1456,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「立」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"stand\".",
     "options": [
-      "moon",
-      "fire",
-      "day",
-      "stand"
+      "人",
+      "東京",
+      "入",
+      "立"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「立」 can mean “stand.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "人",
+      "東京",
+      "入"
     ]
   },
   {
@@ -1478,21 +1478,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「先」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"before\".",
     "options": [
-      "moon",
-      "before",
-      "fire",
-      "day"
+      "校",
+      "先",
+      "麦",
+      "風"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「先」 can mean “before.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "校",
+      "麦",
+      "風"
     ]
   },
   {
@@ -1500,21 +1500,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「足」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"foot\".",
     "options": [
-      "foot",
-      "moon",
-      "fire",
-      "day"
+      "足",
+      "京",
+      "東京",
+      "石"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「足」 can mean “foot.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "京",
+      "東京",
+      "石"
     ]
   },
   {
@@ -1522,21 +1522,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「女」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"woman\".",
     "options": [
-      "woman",
-      "fire",
-      "moon",
-      "day"
+      "女",
+      "青",
+      "今年",
+      "鳴"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「女」 can mean “woman.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "青",
+      "今年",
+      "鳴"
     ]
   },
   {
@@ -1544,21 +1544,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「今」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"now\".",
     "options": [
-      "fire",
-      "day",
-      "now",
-      "moon"
+      "友",
+      "少",
+      "今",
+      "青"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「今」 can mean “now.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "友",
+      "少",
+      "青"
     ]
   },
   {
@@ -1566,21 +1566,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「入」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"enter\".",
     "options": [
-      "enter",
-      "day",
-      "moon",
-      "fire"
+      "入",
+      "上",
+      "貝",
+      "内"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「入」 can mean “enter.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "上",
+      "貝",
+      "内"
     ]
   },
   {
@@ -1588,21 +1588,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「年」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"year\".",
     "options": [
-      "year",
-      "fire",
-      "day",
-      "moon"
+      "年",
+      "風",
+      "公",
+      "内"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「年」 can mean “year.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "風",
+      "公",
+      "内"
     ]
   },
   {
@@ -1610,21 +1610,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「月」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"moon\".",
     "options": [
-      "water",
-      "day",
-      "fire",
-      "moon"
+      "夜",
+      "昼",
+      "池",
+      "月"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「月」 can mean “moon.”",
-    "distractor_ids": [
-      "日",
-      "火",
-      "水"
+    "distractor_words": [
+      "夜",
+      "昼",
+      "池"
     ]
   },
   {
@@ -1632,21 +1632,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「大」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"big\".",
     "options": [
-      "fire",
-      "big",
-      "day",
-      "moon"
+      "現",
+      "大",
+      "風",
+      "秋"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「大」 can mean “big.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "現",
+      "風",
+      "秋"
     ]
   },
   {
@@ -1654,21 +1654,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「石」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"stone\".",
     "options": [
-      "day",
-      "fire",
-      "moon",
-      "stone"
+      "前",
+      "時間",
+      "男",
+      "石"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「石」 can mean “stone.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "前",
+      "時間",
+      "男"
     ]
   },
   {
@@ -1676,21 +1676,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「雨」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rain\".",
     "options": [
-      "moon",
-      "rain",
-      "day",
-      "fire"
+      "月",
+      "雨",
+      "質",
+      "矢"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「雨」 can mean “rain.”",
-    "distractor_ids": [
-      "日",
+    "distractor_words": [
       "月",
-      "火"
+      "質",
+      "矢"
     ]
   },
   {
@@ -1698,21 +1698,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「下」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"below\".",
     "options": [
-      "day",
-      "below",
-      "moon",
-      "fire"
+      "口",
+      "下",
+      "合",
+      "先"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「下」 can mean “below.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "口",
+      "合",
+      "先"
     ]
   },
   {
@@ -1720,21 +1720,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「赤」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"red\".",
     "options": [
-      "red",
-      "moon",
-      "fire",
-      "day"
+      "赤",
+      "牛",
+      "買",
+      "妹"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「赤」 can mean “red.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "牛",
+      "買",
+      "妹"
     ]
   },
   {
@@ -1742,21 +1742,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「川」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"river\".",
     "options": [
-      "day",
-      "river",
-      "moon",
-      "fire"
+      "休",
+      "川",
+      "頭",
+      "東京"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「川」 can mean “river.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "休",
+      "頭",
+      "東京"
     ]
   },
   {
@@ -1764,21 +1764,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「手」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hand\".",
     "options": [
-      "moon",
-      "hand",
-      "day",
-      "fire"
+      "入",
+      "手",
+      "用",
+      "才"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「手」 can mean “hand.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "入",
+      "用",
+      "才"
     ]
   },
   {
@@ -1786,21 +1786,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「飲」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"drink\".",
     "options": [
-      "day",
-      "moon",
-      "drink",
-      "fire"
+      "水",
+      "買",
+      "飲",
+      "弟"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「飲」 can mean “drink.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "水",
+      "買",
+      "弟"
     ]
   },
   {
@@ -1808,21 +1808,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「名」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"name\".",
     "options": [
-      "moon",
-      "name",
-      "day",
-      "fire"
+      "日",
+      "名",
+      "楽",
+      "細"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「名」 can mean “name.”",
-    "distractor_ids": [
+    "distractor_words": [
       "日",
-      "月",
-      "火"
+      "楽",
+      "細"
     ]
   },
   {
@@ -1830,21 +1830,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「力」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"power\".",
     "options": [
-      "power",
-      "moon",
-      "day",
-      "fire"
+      "力",
+      "分",
+      "声",
+      "年"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「力」 can mean “power.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "分",
+      "声",
+      "年"
     ]
   },
   {
@@ -1852,21 +1852,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「外」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"outside\".",
     "options": [
-      "moon",
-      "outside",
-      "fire",
-      "day"
+      "右",
+      "外",
+      "火",
+      "林"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「外」 can mean “outside.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "右",
+      "火",
+      "林"
     ]
   },
   {
@@ -1874,21 +1874,21 @@
     "exam": "JPT",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「青」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"blue\".",
     "options": [
-      "moon",
-      "blue",
-      "fire",
-      "day"
+      "親",
+      "青",
+      "分",
+      "図"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「青」 can mean “blue.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "親",
+      "分",
+      "図"
     ]
   },
   {
@@ -1896,21 +1896,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「親」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"parent\".",
     "options": [
-      "day",
-      "parent",
-      "fire",
-      "moon"
+      "風",
+      "親",
+      "野",
+      "天"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「親」 can mean “parent.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "風",
+      "野",
+      "天"
     ]
   },
   {
@@ -1918,21 +1918,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「近」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"near\".",
     "options": [
-      "near",
-      "fire",
-      "day",
-      "moon"
+      "近",
+      "現",
+      "千",
+      "電車"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「近」 can mean “near.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "現",
+      "千",
+      "電車"
     ]
   },
   {
@@ -1940,21 +1940,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「形」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"shape\".",
     "options": [
-      "shape",
-      "fire",
-      "day",
-      "moon"
+      "形",
+      "買",
+      "野",
+      "山"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「形」 can mean “shape.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "買",
+      "野",
+      "山"
     ]
   },
   {
@@ -1962,21 +1962,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「直」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"fix\".",
     "options": [
-      "fix",
-      "fire",
-      "day",
-      "moon"
+      "直",
+      "土",
+      "通",
+      "木"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「直」 can mean “fix.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "土",
+      "通",
+      "木"
     ]
   },
   {
@@ -1984,21 +1984,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「楽」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"fun\".",
     "options": [
-      "fire",
-      "fun",
-      "moon",
-      "day"
+      "帰",
+      "楽",
+      "晴",
+      "朝"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「楽」 can mean “fun.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "帰",
+      "晴",
+      "朝"
     ]
   },
   {
@@ -2006,21 +2006,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「止」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"stop\".",
     "options": [
-      "moon",
-      "stop",
-      "day",
-      "fire"
+      "赤",
+      "止",
+      "出",
+      "店"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「止」 can mean “stop.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "赤",
+      "出",
+      "店"
     ]
   },
   {
@@ -2028,21 +2028,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「野」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"field\".",
     "options": [
-      "day",
-      "field",
-      "moon",
-      "fire"
+      "百",
+      "野",
+      "毛",
+      "赤"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「野」 can mean “field.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "百",
+      "毛",
+      "赤"
     ]
   },
   {
@@ -2050,21 +2050,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「同」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"same\".",
     "options": [
-      "fire",
-      "day",
-      "moon",
-      "same"
+      "内",
+      "分",
+      "太",
+      "同"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「同」 can mean “same.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "内",
+      "分",
+      "太"
     ]
   },
   {
@@ -2072,21 +2072,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「帰」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"return\".",
     "options": [
-      "moon",
-      "fire",
-      "day",
-      "return"
+      "麦",
+      "風",
+      "電",
+      "帰"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「帰」 can mean “return.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "麦",
+      "風",
+      "電"
     ]
   },
   {
@@ -2094,21 +2094,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「茶」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"tea\".",
     "options": [
-      "fire",
-      "moon",
-      "tea",
-      "day"
+      "紙",
+      "黒",
+      "茶",
+      "赤"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「茶」 can mean “tea.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "紙",
+      "黒",
+      "赤"
     ]
   },
   {
@@ -2116,21 +2116,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「色」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"colour\".",
     "options": [
-      "day",
-      "moon",
-      "colour",
-      "fire"
+      "強",
+      "通",
+      "色",
+      "刀"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「色」 can mean “colour.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "強",
+      "通",
+      "刀"
     ]
   },
   {
@@ -2138,21 +2138,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「頭」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"head\".",
     "options": [
-      "fire",
-      "day",
-      "moon",
-      "head"
+      "形",
+      "組",
+      "月",
+      "頭"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「頭」 can mean “head.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "形",
+      "組",
+      "月"
     ]
   },
   {
@@ -2160,21 +2160,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「思」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"think\".",
     "options": [
-      "fire",
-      "think",
-      "moon",
-      "day"
+      "石",
+      "思",
+      "雪",
+      "少"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「思」 can mean “think.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "石",
+      "雪",
+      "少"
     ]
   },
   {
@@ -2182,21 +2182,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「門」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"gate\".",
     "options": [
-      "fire",
-      "moon",
-      "day",
-      "gate"
+      "声",
+      "牛",
+      "車",
+      "門"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「門」 can mean “gate.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "声",
+      "牛",
+      "車"
     ]
   },
   {
@@ -2204,21 +2204,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「自」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"oneself\".",
     "options": [
-      "oneself",
-      "fire",
-      "day",
-      "moon"
+      "自",
+      "画",
+      "今",
+      "強"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「自」 can mean “oneself.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "画",
+      "今",
+      "強"
     ]
   },
   {
@@ -2226,21 +2226,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「図」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"diagram\".",
     "options": [
-      "day",
-      "moon",
-      "fire",
-      "diagram"
+      "当",
+      "青",
+      "花",
+      "図"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「図」 can mean “diagram.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "当",
+      "青",
+      "花"
     ]
   },
   {
@@ -2248,21 +2248,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「顔」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"face\".",
     "options": [
-      "moon",
-      "face",
-      "fire",
-      "day"
+      "北",
+      "顔",
+      "文",
+      "今"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「顔」 can mean “face.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "北",
+      "文",
+      "今"
     ]
   },
   {
@@ -2270,21 +2270,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「父」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"father\".",
     "options": [
-      "fire",
-      "father",
-      "moon",
-      "day"
+      "今",
+      "父",
+      "事",
+      "現"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「父」 can mean “father.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "今",
+      "事",
+      "現"
     ]
   },
   {
@@ -2292,21 +2292,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「道」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"road\".",
     "options": [
-      "day",
-      "moon",
-      "fire",
-      "road"
+      "質",
+      "本",
+      "長",
+      "道"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「道」 can mean “road.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "質",
+      "本",
+      "長"
     ]
   },
   {
@@ -2314,21 +2314,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「活」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"lively\".",
     "options": [
-      "lively",
-      "fire",
-      "day",
-      "moon"
+      "活",
+      "算",
+      "貝",
+      "林"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「活」 can mean “lively.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "算",
+      "貝",
+      "林"
     ]
   },
   {
@@ -2336,21 +2336,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「馬」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"horse\".",
     "options": [
-      "day",
-      "moon",
-      "fire",
-      "horse"
+      "時",
+      "書",
+      "南",
+      "馬"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「馬」 can mean “horse.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "時",
+      "書",
+      "南"
     ]
   },
   {
@@ -2358,21 +2358,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「才」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"talent\".",
     "options": [
-      "moon",
-      "day",
-      "fire",
-      "talent"
+      "道",
+      "青",
+      "毎",
+      "才"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「才」 can mean “talent.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "道",
+      "青",
+      "毎"
     ]
   },
   {
@@ -2380,21 +2380,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「春」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"spring\".",
     "options": [
-      "moon",
-      "day",
-      "spring",
-      "fire"
+      "子ども",
+      "汽",
+      "春",
+      "明"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「春」 can mean “spring.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "子ども",
+      "汽",
+      "明"
     ]
   },
   {
@@ -2402,21 +2402,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「通」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"pass through\".",
     "options": [
-      "pass through",
-      "moon",
-      "fire",
-      "day"
+      "通",
+      "東京",
+      "冬",
+      "長"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「通」 can mean “pass through.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "東京",
+      "冬",
+      "長"
     ]
   },
   {
@@ -2424,21 +2424,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「秋」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"autumn\".",
     "options": [
-      "moon",
-      "fire",
-      "autumn",
-      "day"
+      "水曜日",
+      "道",
+      "秋",
+      "毎日"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「秋」 can mean “autumn.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "水曜日",
+      "道",
+      "毎日"
     ]
   },
   {
@@ -2446,21 +2446,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「万」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"ten thousand\".",
     "options": [
-      "moon",
-      "ten thousand",
-      "day",
-      "fire"
+      "顔",
+      "万",
+      "活",
+      "外"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「万」 can mean “ten thousand.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "顔",
+      "活",
+      "外"
     ]
   },
   {
@@ -2468,21 +2468,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「米」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rice\".",
     "options": [
-      "fire",
-      "rice",
-      "moon",
-      "day"
+      "船",
+      "米",
+      "妹",
+      "本"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「米」 can mean “rice.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "船",
+      "妹",
+      "本"
     ]
   },
   {
@@ -2490,21 +2490,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「朝」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"morning\".",
     "options": [
-      "day",
-      "fire",
-      "morning",
-      "moon"
+      "冬",
+      "夜",
+      "朝",
+      "帰"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「朝」 can mean “morning.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "冬",
+      "夜",
+      "帰"
     ]
   },
   {
@@ -2512,21 +2512,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「者」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"person\".",
     "options": [
-      "fire",
-      "person",
-      "moon",
-      "day"
+      "車",
+      "者",
+      "行",
+      "聞"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「者」 can mean “person.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "車",
+      "行",
+      "聞"
     ]
   },
   {
@@ -2534,21 +2534,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「曜」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"day of week\".",
     "options": [
-      "moon",
-      "day of week",
-      "day",
-      "fire"
+      "船",
+      "曜",
+      "週",
+      "今"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「曜」 can mean “day of week.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "船",
+      "週",
+      "今"
     ]
   },
   {
@@ -2556,21 +2556,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「交」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"mix\".",
     "options": [
-      "fire",
-      "moon",
-      "mix",
-      "day"
+      "場",
+      "東京",
+      "交",
+      "門"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「交」 can mean “mix.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "場",
+      "東京",
+      "門"
     ]
   },
   {
@@ -2578,21 +2578,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「古」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"old\".",
     "options": [
-      "day",
-      "old",
-      "moon",
-      "fire"
+      "下",
+      "古",
+      "広",
+      "計"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「古」 can mean “old.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "下",
+      "広",
+      "計"
     ]
   },
   {
@@ -2600,21 +2600,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「社」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"company\".",
     "options": [
-      "company",
-      "moon",
-      "day",
-      "fire"
+      "社",
+      "画",
+      "赤",
+      "知"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「社」 can mean “company.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "画",
+      "赤",
+      "知"
     ]
   },
   {
@@ -2622,21 +2622,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「寺」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"temple\".",
     "options": [
-      "moon",
-      "temple",
-      "fire",
-      "day"
+      "発",
+      "寺",
+      "姉",
+      "語"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「寺」 can mean “temple.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "発",
+      "姉",
+      "語"
     ]
   },
   {
@@ -2644,21 +2644,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「少」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"few\".",
     "options": [
-      "fire",
-      "moon",
-      "day",
-      "few"
+      "知",
+      "十分",
+      "京",
+      "少"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「少」 can mean “few.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "知",
+      "十分",
+      "京"
     ]
   },
   {
@@ -2666,21 +2666,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「体」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"body\".",
     "options": [
-      "body",
-      "fire",
-      "moon",
-      "day"
+      "体",
+      "火",
+      "名",
+      "校"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「体」 can mean “body.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "火",
+      "名",
+      "校"
     ]
   },
   {
@@ -2688,21 +2688,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「里」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"village\".",
     "options": [
-      "day",
-      "fire",
-      "moon",
-      "village"
+      "校",
+      "時間",
+      "教",
+      "里"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「里」 can mean “village.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "校",
+      "時間",
+      "教"
     ]
   },
   {
@@ -2710,21 +2710,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「計」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"measure\".",
     "options": [
-      "day",
-      "measure",
-      "fire",
-      "moon"
+      "半",
+      "計",
+      "冬",
+      "東"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「計」 can mean “measure.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "半",
+      "冬",
+      "東"
     ]
   },
   {
@@ -2732,21 +2732,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「原」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"field\".",
     "options": [
-      "fire",
-      "field",
-      "moon",
-      "day"
+      "銀",
+      "原",
+      "方",
+      "直"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「原」 can mean “field.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "銀",
+      "方",
+      "直"
     ]
   },
   {
@@ -2754,21 +2754,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「貝」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"shell\".",
     "options": [
-      "day",
-      "shell",
-      "fire",
-      "moon"
+      "今",
+      "貝",
+      "角",
+      "者"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「貝」 can mean “shell.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "今",
+      "角",
+      "者"
     ]
   },
   {
@@ -2776,21 +2776,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「弱」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"weak\".",
     "options": [
-      "day",
-      "moon",
-      "weak",
-      "fire"
+      "一万",
+      "風",
+      "弱",
+      "理"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「弱」 can mean “weak.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "一万",
+      "風",
+      "理"
     ]
   },
   {
@@ -2798,21 +2798,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「光」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"light\".",
     "options": [
-      "light",
-      "fire",
-      "day",
-      "moon"
+      "光",
+      "高",
+      "人",
+      "大"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「光」 can mean “light.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "高",
+      "人",
+      "大"
     ]
   },
   {
@@ -2820,21 +2820,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「昼」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"daytime\".",
     "options": [
-      "daytime",
-      "day",
-      "fire",
-      "moon"
+      "昼",
+      "生活",
+      "後ろ",
+      "草"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「昼」 can mean “daytime.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "生活",
+      "後ろ",
+      "草"
     ]
   },
   {
@@ -2842,21 +2842,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「絵」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"picture\".",
     "options": [
-      "fire",
-      "picture",
-      "moon",
-      "day"
+      "汽",
+      "絵",
+      "外",
+      "中"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「絵」 can mean “picture.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "汽",
+      "外",
+      "中"
     ]
   },
   {
@@ -2864,21 +2864,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「長」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"long\".",
     "options": [
-      "day",
-      "long",
-      "moon",
-      "fire"
+      "形",
+      "長",
+      "日",
+      "牛"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「長」 can mean “long.”",
-    "distractor_ids": [
+    "distractor_words": [
+      "形",
       "日",
-      "月",
-      "火"
+      "牛"
     ]
   },
   {
@@ -2886,21 +2886,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「明」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"bright\".",
     "options": [
-      "moon",
-      "fire",
-      "day",
-      "bright"
+      "点",
+      "紙",
+      "原",
+      "明"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「明」 can mean “bright.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "点",
+      "紙",
+      "原"
     ]
   },
   {
@@ -2908,21 +2908,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「姉」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"older sister\".",
     "options": [
-      "moon",
-      "older sister",
-      "day",
-      "fire"
+      "小",
+      "姉",
+      "質",
+      "友"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「姉」 can mean “older sister.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "小",
+      "質",
+      "友"
     ]
   },
   {
@@ -2930,21 +2930,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「答」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"answer\".",
     "options": [
-      "day",
-      "answer",
-      "fire",
-      "moon"
+      "金曜日",
+      "答",
+      "日本語",
+      "金"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「答」 can mean “answer.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "金曜日",
+      "日本語",
+      "金"
     ]
   },
   {
@@ -2952,21 +2952,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「紙」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"paper\".",
     "options": [
-      "paper",
-      "fire",
-      "moon",
-      "day"
+      "紙",
+      "西",
+      "光",
+      "馬"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「紙」 can mean “paper.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "西",
+      "光",
+      "馬"
     ]
   },
   {
@@ -2974,21 +2974,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「広」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"wide\".",
     "options": [
-      "fire",
-      "moon",
-      "wide",
-      "day"
+      "里",
+      "公",
+      "広",
+      "近"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「広」 can mean “wide.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "里",
+      "公",
+      "近"
     ]
   },
   {
@@ -2996,21 +2996,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「工」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"craft\".",
     "options": [
-      "craft",
-      "day",
-      "moon",
-      "fire"
+      "工",
+      "赤",
+      "質",
+      "合"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「工」 can mean “craft.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "赤",
+      "質",
+      "合"
     ]
   },
   {
@@ -3018,21 +3018,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「弟」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"younger brother\".",
     "options": [
-      "day",
-      "younger brother",
-      "fire",
-      "moon"
+      "画",
+      "弟",
+      "線",
+      "本"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「弟」 can mean “younger brother.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "画",
+      "線",
+      "本"
     ]
   },
   {
@@ -3040,21 +3040,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「考」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"think\".",
     "options": [
-      "fire",
-      "think",
-      "moon",
-      "day"
+      "知",
+      "考",
+      "後",
+      "大"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「考」 can mean “think.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "知",
+      "後",
+      "大"
     ]
   },
   {
@@ -3062,21 +3062,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「麦」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"wheat\".",
     "options": [
-      "fire",
-      "wheat",
-      "day",
-      "moon"
+      "歩",
+      "麦",
+      "曜",
+      "一万"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「麦」 can mean “wheat.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "歩",
+      "曜",
+      "一万"
     ]
   },
   {
@@ -3084,21 +3084,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「黄」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"yellow\".",
     "options": [
-      "yellow",
-      "moon",
-      "day",
-      "fire"
+      "黄",
+      "力",
+      "学校",
+      "電"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「黄」 can mean “yellow.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "力",
+      "学校",
+      "電"
     ]
   },
   {
@@ -3106,21 +3106,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「記」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"record\".",
     "options": [
-      "record",
-      "fire",
-      "day",
-      "moon"
+      "記",
+      "一万",
+      "父",
+      "図書館"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「記」 can mean “record.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "一万",
+      "父",
+      "図書館"
     ]
   },
   {
@@ -3128,21 +3128,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「妹」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"younger sister\".",
     "options": [
-      "moon",
-      "fire",
-      "younger sister",
-      "day"
+      "線",
+      "天気",
+      "妹",
+      "父"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「妹」 can mean “younger sister.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "線",
+      "天気",
+      "父"
     ]
   },
   {
@@ -3150,21 +3150,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「理」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"reason\".",
     "options": [
-      "day",
-      "fire",
-      "reason",
-      "moon"
+      "親",
+      "万",
+      "理",
+      "前"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「理」 can mean “reason.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "親",
+      "万",
+      "前"
     ]
   },
   {
@@ -3172,21 +3172,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「算」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"calculate\".",
     "options": [
-      "calculate",
-      "moon",
-      "day",
-      "fire"
+      "算",
+      "日本語",
+      "線",
+      "今年"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「算」 can mean “calculate.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "日本語",
+      "線",
+      "今年"
     ]
   },
   {
@@ -3194,21 +3194,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「店」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"shop\".",
     "options": [
-      "day",
-      "fire",
-      "moon",
-      "shop"
+      "里",
+      "東",
+      "見",
+      "店"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「店」 can mean “shop.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "里",
+      "東",
+      "見"
     ]
   },
   {
@@ -3216,21 +3216,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「戸」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"door\".",
     "options": [
-      "day",
-      "moon",
-      "fire",
-      "door"
+      "日",
+      "出",
+      "西",
+      "戸"
     ],
     "correctIndex": 3,
     "source": "original",
     "explanation": "「戸」 can mean “door.”",
-    "distractor_ids": [
+    "distractor_words": [
       "日",
-      "月",
-      "火"
+      "出",
+      "西"
     ]
   },
   {
@@ -3238,21 +3238,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「用」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"use\".",
     "options": [
-      "fire",
-      "moon",
-      "use",
-      "day"
+      "草",
+      "千",
+      "用",
+      "強"
     ],
     "correctIndex": 2,
     "source": "original",
     "explanation": "「用」 can mean “use.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "草",
+      "千",
+      "強"
     ]
   },
   {
@@ -3260,21 +3260,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「教」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"teach\".",
     "options": [
-      "teach",
-      "moon",
-      "day",
-      "fire"
+      "教",
+      "活",
+      "言葉",
+      "角"
     ],
     "correctIndex": 0,
     "source": "original",
     "explanation": "「教」 can mean “teach.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "活",
+      "言葉",
+      "角"
     ]
   },
   {
@@ -3282,21 +3282,21 @@
     "exam": "JPT",
     "level": "N4",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「数」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"number\".",
     "options": [
-      "fire",
-      "number",
-      "day",
-      "moon"
+      "当",
+      "数",
+      "白",
+      "牛"
     ],
     "correctIndex": 1,
     "source": "original",
     "explanation": "「数」 can mean “number.”",
-    "distractor_ids": [
-      "日",
-      "月",
-      "火"
+    "distractor_words": [
+      "当",
+      "白",
+      "牛"
     ]
   },
   {

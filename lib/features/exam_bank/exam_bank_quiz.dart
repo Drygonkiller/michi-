@@ -437,7 +437,10 @@ class _ExamBankQuizState extends ConsumerState<ExamBankQuizScreen>
               ],
               if (explanation.isNotEmpty) ...[
                 const SizedBox(height: 6),
-                SurfaceCard(child: Text(explanation)),
+                Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 12),
+                  child: Text(explanation),
+                ),
               ],
             ],
           ),
@@ -557,16 +560,6 @@ class _BankChoice extends StatelessWidget {
         ? scheme.error
         : scheme.onSurfaceVariant;
     final texts = bankOption(question, option);
-    final japaneseAnswer = answered ? bankJapaneseAnswer(question, option) : '';
-    final japanese = !answered
-        ? texts.japanese
-        : japaneseAnswer.isNotEmpty
-        ? japaneseAnswer
-        : correct
-        ? '正解の選択肢'
-        : wrong
-        ? '選んだ選択肢'
-        : 'その他の選択肢';
     return SurfaceCard(
       onTap: onTap,
       color: correct || wrong
@@ -587,8 +580,8 @@ class _BankChoice extends StatelessWidget {
           const SizedBox(width: 12),
           Expanded(
             child: _QuestionLines(
-              japanese: japanese,
-              english: answered ? '' : texts.english,
+              japanese: texts.japanese,
+              english: '',
               japaneseStyle: theme.textTheme.bodyLarge,
             ),
           ),

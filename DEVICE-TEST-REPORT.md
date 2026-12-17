@@ -1,47 +1,60 @@
-# Michi device test report
+# Michi Japanese answer-option fix
 
-Verified December 16, 2026 (Asia/Tokyo). Version 1.0.7+12 → 1.0.8+13.
+Verified December 17, 2026 (Asia/Tokyo). Version 1.0.8+13 → 1.0.9+14.
 
-The question screen displays Japanese normally and English at 65% size in muted gray. After answering, question text, options, explanation, feedback marks, controls and accessibility labels display Japanese only. Results retain their existing labels.
+## Changes and source locations
 
-| Bank | Meaning before → after | Onyomi | Kunyomi | Word use | Word reading | Kanji coverage |
-| --- | --- | --- | --- | --- | --- | --- |
-| N1 | 200 → 150 | 150 → 150 | 100 → 100 | 25 → 50 | 25 → 50 | 500 → 500 |
-| N2 | 398 → 300 | 50 → 50 | 30 → 50 | 11 → 50 | 11 → 50 | 398 → 398 |
-| N3 | 387 → 290 | 60 → 60 | 30 → 50 | 12 → 50 | 11 → 50 | 387 → 387 |
-| N4 | 169 → 131 | 169 → 169 | 100 → 100 | 31 → 50 | 31 → 50 | 169 → 169 |
-| JFT-Basic | 170 → 130 | 170 → 170 | 100 → 100 | 30 → 50 | 30 → 50 | 200 → 200 |
+The previous option rendering replaced English-only choices with the question word or Japanese placeholder labels after grading. That behavior has been removed.
 
-All five banks contain 500 questions, four distinct choices each, distinct questions, and 125 correct answers in each option position. Retained questions preserve their IDs and contents. New JFT questions use OpenJLPT with updated attribution alongside retained original Michi questions.
+- lib/features/exam_bank/bank_question_text.dart, line 79, validates and returns the real Japanese option. Invalid or empty options raise a format error.
+- lib/features/exam_bank/exam_bank_quiz.dart, lines 533 and 583, renders the same real option before and after grading. Placeholder fallback text and substitution of the question word were removed.
+- lib/features/exam_bank/exam_bank_quiz.dart, line 441, renders the Japanese explanation as plain text instead of another option-like card.
+- lib/features/exam_bank/bank_question_text.dart, line 28, adds the meaning-to-kanji prompt with a small English hint.
+- lib/core/content_bank.dart reads only the Japanese sentence from a listening pair. The source listening JSON and all MP3 files are unchanged.
 
-Part A was pushed as a89f3734b864d68944ef59837e9f116b5b624938.
+## Data verification
 
-## Galaxy A25 checks
+Every course has 500 vocabulary questions, consisting of 250 meaning_to_word, 125 reading and 125 example_sentence. There are zero word_to_meaning questions.
 
-The connected Samsung SM-A253C runs Android 16 (API 36). The isolated Michi Preview was launched using flutter run.
+| Course | meaning_to_kanji | onyomi | kunyomi | word_using_kanji | reading_in_word | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| N5 | 84 | 84 | 82 | 83 | 167 | 500 |
+| N4 | 131 | 169 | 100 | 50 | 50 | 500 |
+| N3 | 290 | 60 | 50 | 50 | 50 | 500 |
+| N2 | 300 | 50 | 50 | 50 | 50 | 500 |
+| N1 | 150 | 150 | 100 | 50 | 50 | 500 |
+| JFT-Basic | 130 | 170 | 100 | 50 | 50 | 500 |
+| SSW | 100 | 100 | 100 | 100 | 100 | 500 |
+| JPT | 150 | 150 | 100 | 50 | 50 | 500 |
 
-| Check | Result |
+All 8,000 vocabulary and kanji question IDs, correct-answer positions and source explanations were preserved. The flipped questions use the original English correct answer as the new stem hint and the original Japanese word or kanji as the correct option. Distractors come from that course's existing Japanese vocabulary or kanji set. Available same-level OpenJLPT parts of speech are used to prioritize vocabulary distractors, with a word-ending heuristic for original content.
+
+All questions have four distinct nonempty Japanese options and answer positions distributed across 0–3. No repeated stem plus option set was found within a bank. All other vocabulary and kanji formats were unchanged. Each course still has 250 listening questions, and the collection retains 10,000 questions and 2,000 recordings.
+
+## Automated checks
+
+Flutter analysis is clean. All 290 tests passed. Coverage includes all banks' format counts and Japanese choices, rejection of invalid options, the reported JPT jpt-vocab-057 regression, listening choices during loading/errors/retry, answer locking and scoring, Japanese-only feedback and unchanged result behavior. Earlier tests expecting English options and placeholders were updated for the explicitly replaced option-language rule.
+
+## Galaxy A25 touch checks
+
+The test phone was Samsung Galaxy A25 (SM-A253C), Android 16/API 36. The existing isolated Michi Preview was launched with flutter run and verified as version 1.0.9+14. Its checked source matched the production Dart source and content.
+
+| Phone check | Result |
 | --- | --- |
-| Launch | Passed |
-| Vocabulary small English options | Passed, screenshot captured |
-| Listening normal Japanese with small English below | Passed, screenshot captured |
-| Wrong answer and correct answer feedback with Japanese only | Passed, including accessibility labels |
-| Result screen | Passed, existing labels retained |
-| N2 kunyomi, word use and word reading | All observed, screenshots captured |
-| N3 kunyomi, word use and word reading | All observed, screenshots captured |
+| Launch | Pass |
+| JPT jpt-vocab-057, 遠い | Pass. Exactly four real Japanese choices before answering and after a wrong selection. No placeholders or fifth option card. |
+| Wrong-answer feedback | Pass. Selected option red, correct option green, real Japanese texts retained, no English in the answer screen. |
+| N3 jlpt-n3-vocab-089, 暗記 | Pass. Choices are Japanese words. |
+| Listening | Pass. Four Japanese sentences with no English option meanings. |
+| Kanji meaning_to_kanji | Pass. English meaning hint with four kanji choices. |
+| English stem hints | Small and muted. Japanese text retains the normal size. |
+| Results | Existing result labels and scoring retained. |
 
-Screenshots are retained locally in the sibling michi-bilingual-2026-12-16 folder. Only practice content and the phone status bar are present in those images.
+The exact reported question IDs were selected from the real bundled quizzes through the local Dart debugger, then displayed and answered through phone touch. Random question ordering means the reported JPT item appeared as question 1 during this targeted check, rather than the previous screenshot's question 6.
 
-Flutter analysis passed. The first corrected suite passed 287 tests. A later full rerun encountered a 30-second SQLite reopening timeout under concurrent Android compilation; the final reduced-concurrency rerun is recorded below.
+Screenshots are retained locally in the sibling michi-options-2026-12-17 folder:
+jpt-057-before.png, jpt-057-wrong.png, n3-anki-vocabulary.png, n3-listening-japanese.png and n3-meaning-to-kanji.png.
 
-During testing the progress accessibility value assertion and a Back icon English accessibility label were corrected. Android reported existing Kotlin plugin compatibility warnings. Testing used the guest Preview profile.
+A bookmark-save warning appeared while using bookmark touches to repaint debugger-selected questions. This phone symptom was recorded; it was outside the requested answer-option checks. Automated bookmark and persistence tests passed. Initial debugger attachment was redirected through an existing Flutter debugging service; the final targeted checks used that service directly.
 
-No release APK or app bundle was built. Flutter run uses temporary debug installation files internally.
-Final rerun passed all 287 tests with concurrency set to two. Final Flutter analysis was clean.
-
-## Follow-up bug fixes
-
-The quiz now pauses its timers when the application becomes inactive, hidden or paused, and while a study note is open. Result duration uses active study time. Next and Finish also wait for the answer-saving operation to complete. English-only distractors display Japanese status labels after grading instead of empty option cards. The one-day Profile label uses “1 day.”
-
-Flutter analysis was clean for these changes. The updated Preview was launched using flutter run on the Galaxy A25. The vocabulary small-English display, bilingual listening, Japanese-only wrong-answer feedback and result labels were verified again through touch. The background timer has an additional regression test.
-Final follow-up verification passed all 288 tests, including the background timer regression.
+No release APK or app bundle was built or exported. Flutter run used temporary debug installers internally; those temporary installer files were removed after the phone test.

@@ -28,22 +28,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「今」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"now\".",
     "options": [
-      "now",
-      "big",
-      "to work",
-      "car; vehicle"
+      "今",
+      "花",
+      "耳",
+      "川"
     ],
     "correctIndex": 0,
     "kanji_id": "今",
     "source": "original",
     "explanation": "「今」 can mean “now.”",
-    "distractor_ids": [
-      "大",
-      "車",
-      "働"
+    "distractor_words": [
+      "花",
+      "耳",
+      "川"
     ]
   },
   {
@@ -171,22 +171,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「川」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"river\".",
     "options": [
-      "to talk; story",
-      "river",
-      "behind; after",
-      "front; before"
+      "古",
+      "川",
+      "作",
+      "白"
     ],
     "correctIndex": 1,
     "kanji_id": "川",
     "source": "original",
     "explanation": "「川」 can mean “river.”",
-    "distractor_ids": [
-      "前",
-      "後",
-      "話"
+    "distractor_words": [
+      "古",
+      "作",
+      "白"
     ]
   },
   {
@@ -242,22 +242,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「多」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"many\".",
     "options": [
-      "blue",
-      "many",
-      "language; word",
-      "meeting"
+      "花",
+      "多",
+      "力",
+      "風"
     ],
     "correctIndex": 1,
     "kanji_id": "多",
     "source": "original",
     "explanation": "「多」 can mean “many.”",
-    "distractor_ids": [
-      "青",
-      "会",
-      "語"
+    "distractor_words": [
+      "花",
+      "力",
+      "風"
     ]
   },
   {
@@ -313,21 +313,21 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「白」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"white\".",
     "options": [
-      "new",
-      "tree; wood",
-      "body",
-      "white"
+      "護",
+      "仕",
+      "木",
+      "白"
     ],
     "correctIndex": 3,
     "kanji_id": "白",
     "source": "original",
     "explanation": "「白」 can mean “white.”",
-    "distractor_ids": [
-      "体",
-      "新",
+    "distractor_words": [
+      "護",
+      "仕",
       "木"
     ]
   },
@@ -336,22 +336,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「目」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"eye\".",
     "options": [
-      "illness",
-      "now",
-      "language; word",
-      "eye"
+      "読",
+      "使",
+      "高",
+      "目"
     ],
     "correctIndex": 3,
     "kanji_id": "目",
     "source": "original",
     "explanation": "「目」 can mean “eye.”",
-    "distractor_ids": [
-      "病",
-      "語",
-      "今"
+    "distractor_words": [
+      "読",
+      "使",
+      "高"
     ]
   },
   {
@@ -407,22 +407,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「短」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"short\".",
     "options": [
-      "short",
-      "to eat; food",
-      "late; slow",
-      "language; word"
+      "短",
+      "少",
+      "話",
+      "今"
     ],
     "correctIndex": 0,
     "kanji_id": "短",
     "source": "original",
     "explanation": "「短」 can mean “short.”",
-    "distractor_ids": [
-      "食",
-      "遅",
-      "語"
+    "distractor_words": [
+      "少",
+      "話",
+      "今"
     ]
   },
   {
@@ -478,22 +478,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「来」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to come\".",
     "options": [
-      "snow",
-      "to go out",
-      "to come",
-      "to protect"
+      "語",
+      "長",
+      "来",
+      "手"
     ],
     "correctIndex": 2,
     "kanji_id": "来",
     "source": "original",
     "explanation": "「来」 can mean “to come.”",
-    "distractor_ids": [
-      "雪",
-      "護",
-      "出"
+    "distractor_words": [
+      "語",
+      "長",
+      "手"
     ]
   },
   {
@@ -501,22 +501,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「土」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"earth; soil\".",
     "options": [
-      "behind; after",
-      "body; oneself",
-      "earth; soil",
-      "inside"
+      "働",
+      "山",
+      "土",
+      "注"
     ],
     "correctIndex": 2,
     "kanji_id": "土",
     "source": "original",
     "explanation": "「土」 can mean “earth; soil.”",
-    "distractor_ids": [
-      "後",
-      "身",
-      "内"
+    "distractor_words": [
+      "働",
+      "山",
+      "注"
     ]
   },
   {
@@ -524,22 +524,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「歩」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to walk\".",
     "options": [
-      "to walk",
-      "behind; after",
-      "fire",
-      "flower"
+      "歩",
+      "水",
+      "地",
+      "帰"
     ],
     "correctIndex": 0,
     "kanji_id": "歩",
     "source": "original",
     "explanation": "「歩」 can mean “to walk.”",
-    "distractor_ids": [
-      "後",
-      "火",
-      "花"
+    "distractor_words": [
+      "水",
+      "地",
+      "帰"
     ]
   },
   {
@@ -883,22 +883,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「売」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to sell\".",
     "options": [
-      "to go",
-      "behind; after",
-      "big",
-      "to sell"
+      "風",
+      "帰",
+      "注",
+      "売"
     ],
     "correctIndex": 3,
     "kanji_id": "売",
     "source": "original",
     "explanation": "「売」 can mean “to sell.”",
-    "distractor_ids": [
-      "行",
-      "後",
-      "大"
+    "distractor_words": [
+      "風",
+      "帰",
+      "注"
     ]
   },
   {
@@ -1050,22 +1050,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「雪」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"snow\".",
     "options": [
-      "foot; leg",
-      "snow",
-      "to work",
-      "tree; wood"
+      "店",
+      "雪",
+      "護",
+      "病"
     ],
     "correctIndex": 1,
     "kanji_id": "雪",
     "source": "original",
     "explanation": "「雪」 can mean “snow.”",
-    "distractor_ids": [
-      "木",
-      "足",
-      "働"
+    "distractor_words": [
+      "店",
+      "護",
+      "病"
     ]
   },
   {
@@ -1337,22 +1337,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「木」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"tree; wood\".",
     "options": [
-      "to go",
-      "black",
-      "heart; mind",
-      "tree; wood"
+      "暗",
+      "護",
+      "森",
+      "木"
     ],
     "correctIndex": 3,
     "kanji_id": "木",
     "source": "original",
     "explanation": "「木」 can mean “tree; wood.”",
-    "distractor_ids": [
-      "行",
-      "心",
-      "黒"
+    "distractor_words": [
+      "暗",
+      "護",
+      "森"
     ]
   },
   {
@@ -1384,22 +1384,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「火」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"fire\".",
     "options": [
-      "to run",
-      "illness",
-      "body",
-      "fire"
+      "売",
+      "風",
+      "仕",
+      "火"
     ],
     "correctIndex": 3,
     "kanji_id": "火",
     "source": "original",
     "explanation": "「火」 can mean “fire.”",
-    "distractor_ids": [
-      "体",
-      "走",
-      "病"
+    "distractor_words": [
+      "売",
+      "風",
+      "仕"
     ]
   },
   {
@@ -1599,22 +1599,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「働」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to work\".",
     "options": [
-      "right",
-      "late; slow",
-      "eye",
-      "to work"
+      "前",
+      "店",
+      "月",
+      "働"
     ],
     "correctIndex": 3,
     "kanji_id": "働",
     "source": "original",
     "explanation": "「働」 can mean “to work.”",
-    "distractor_ids": [
-      "右",
-      "目",
-      "遅"
+    "distractor_words": [
+      "前",
+      "店",
+      "月"
     ]
   },
   {
@@ -1862,22 +1862,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「耳」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"ear\".",
     "options": [
-      "up; above",
-      "to pour; to note",
-      "ear",
-      "hand"
+      "来",
+      "山",
+      "耳",
+      "小"
     ],
     "correctIndex": 2,
     "kanji_id": "耳",
     "source": "original",
     "explanation": "「耳」 can mean “ear.”",
-    "distractor_ids": [
-      "手",
-      "注",
-      "上"
+    "distractor_words": [
+      "来",
+      "山",
+      "小"
     ]
   },
   {
@@ -1957,22 +1957,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「左」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"left\".",
     "options": [
-      "behind; after",
-      "to enter",
-      "left",
-      "to stand"
+      "車",
+      "少",
+      "左",
+      "白"
     ],
     "correctIndex": 2,
     "kanji_id": "左",
     "source": "original",
     "explanation": "「左」 can mean “left.”",
-    "distractor_ids": [
-      "入",
-      "後",
-      "立"
+    "distractor_words": [
+      "車",
+      "少",
+      "白"
     ]
   },
   {
@@ -2052,22 +2052,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「草」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"grass\".",
     "options": [
-      "to go",
-      "to hear; listen",
-      "black",
-      "grass"
+      "黒",
+      "護",
+      "森",
+      "草"
     ],
     "correctIndex": 3,
     "kanji_id": "草",
     "source": "original",
     "explanation": "「草」 can mean “grass.”",
-    "distractor_ids": [
-      "聞",
+    "distractor_words": [
       "黒",
-      "行"
+      "護",
+      "森"
     ]
   },
   {
@@ -2147,22 +2147,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「帰」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to return\".",
     "options": [
-      "to return",
-      "to sit",
-      "left",
-      "ground; land"
+      "帰",
+      "口",
+      "草",
+      "古"
     ],
     "correctIndex": 0,
     "kanji_id": "帰",
     "source": "original",
     "explanation": "「帰」 can mean “to return.”",
-    "distractor_ids": [
-      "座",
-      "地",
-      "左"
+    "distractor_words": [
+      "口",
+      "草",
+      "古"
     ]
   },
   {
@@ -2194,22 +2194,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「座」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to sit\".",
     "options": [
-      "place",
-      "to sit",
-      "left",
-      "all; whole"
+      "長",
+      "座",
+      "人",
+      "薬"
     ],
     "correctIndex": 1,
     "kanji_id": "座",
     "source": "original",
     "explanation": "「座」 can mean “to sit.”",
-    "distractor_ids": [
-      "左",
-      "場",
-      "全"
+    "distractor_words": [
+      "長",
+      "人",
+      "薬"
     ]
   },
   {
@@ -2385,22 +2385,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「山」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"mountain\".",
     "options": [
-      "mountain",
-      "snow",
-      "inside",
-      "to move"
+      "山",
+      "白",
+      "全",
+      "座"
     ],
     "correctIndex": 0,
     "kanji_id": "山",
     "source": "original",
     "explanation": "「山」 can mean “mountain.”",
-    "distractor_ids": [
-      "内",
-      "動",
-      "雪"
+    "distractor_words": [
+      "白",
+      "全",
+      "座"
     ]
   },
   {
@@ -2408,22 +2408,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「長」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"long\".",
     "options": [
-      "long",
-      "front; before",
-      "mouth",
-      "hand"
+      "長",
+      "事",
+      "会",
+      "行"
     ],
     "correctIndex": 0,
     "kanji_id": "長",
     "source": "original",
     "explanation": "「長」 can mean “long.”",
-    "distractor_ids": [
-      "口",
-      "手",
-      "前"
+    "distractor_words": [
+      "事",
+      "会",
+      "行"
     ]
   },
   {
@@ -2431,22 +2431,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「風」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"wind\".",
     "options": [
-      "wind",
-      "forest",
-      "early; fast",
-      "to go out"
+      "風",
+      "全",
+      "死",
+      "作"
     ],
     "correctIndex": 0,
     "kanji_id": "風",
     "source": "original",
     "explanation": "「風」 can mean “wind.”",
-    "distractor_ids": [
-      "出",
-      "早",
-      "森"
+    "distractor_words": [
+      "全",
+      "死",
+      "作"
     ]
   },
   {
@@ -2454,22 +2454,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「新」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"new\".",
     "options": [
-      "new",
-      "to protect",
-      "tree; wood",
-      "to eat; food"
+      "新",
+      "風",
+      "外",
+      "山"
     ],
     "correctIndex": 0,
     "kanji_id": "新",
     "source": "original",
     "explanation": "「新」 can mean “new.”",
-    "distractor_ids": [
-      "食",
-      "木",
-      "護"
+    "distractor_words": [
+      "風",
+      "外",
+      "山"
     ]
   },
   {
@@ -2741,22 +2741,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「林」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"woods\".",
     "options": [
-      "to see",
-      "body; oneself",
-      "person",
-      "woods"
+      "死",
+      "目",
+      "休",
+      "林"
     ],
     "correctIndex": 3,
     "kanji_id": "林",
     "source": "original",
     "explanation": "「林」 can mean “woods.”",
-    "distractor_ids": [
-      "見",
-      "人",
-      "身"
+    "distractor_words": [
+      "死",
+      "目",
+      "休"
     ]
   },
   {
@@ -2884,22 +2884,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「仕」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to serve; work\".",
     "options": [
-      "to hear; listen",
-      "to serve; work",
-      "to write",
-      "to go"
+      "病",
+      "仕",
+      "車",
+      "使"
     ],
     "correctIndex": 1,
     "kanji_id": "仕",
     "source": "original",
     "explanation": "「仕」 can mean “to serve; work.”",
-    "distractor_ids": [
-      "書",
-      "行",
-      "聞"
+    "distractor_words": [
+      "病",
+      "車",
+      "使"
     ]
   },
   {
@@ -2931,22 +2931,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「所」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"place\".",
     "options": [
-      "early; fast",
-      "to serve; work",
-      "place",
-      "to read"
+      "看",
+      "薬",
+      "所",
+      "黒"
     ],
     "correctIndex": 2,
     "kanji_id": "所",
     "source": "original",
     "explanation": "「所」 can mean “place.”",
-    "distractor_ids": [
-      "読",
-      "仕",
-      "早"
+    "distractor_words": [
+      "看",
+      "薬",
+      "黒"
     ]
   },
   {
@@ -3218,22 +3218,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「花」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"flower\".",
     "options": [
-      "flower",
-      "to work",
-      "to write",
-      "to drink"
+      "花",
+      "金",
+      "後",
+      "土"
     ],
     "correctIndex": 0,
     "kanji_id": "花",
     "source": "original",
     "explanation": "「花」 can mean “flower.”",
-    "distractor_ids": [
-      "働",
-      "飲",
-      "書"
+    "distractor_words": [
+      "金",
+      "後",
+      "土"
     ]
   },
   {
@@ -3289,22 +3289,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「地」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"ground; land\".",
     "options": [
-      "to use",
-      "money; gold",
-      "ear",
-      "ground; land"
+      "日",
+      "少",
+      "雨",
+      "地"
     ],
     "correctIndex": 3,
     "kanji_id": "地",
     "source": "original",
     "explanation": "「地」 can mean “ground; land.”",
-    "distractor_ids": [
-      "金",
-      "使",
-      "耳"
+    "distractor_words": [
+      "日",
+      "少",
+      "雨"
     ]
   },
   {
@@ -3552,22 +3552,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「上」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"up; above\".",
     "options": [
-      "up; above",
-      "to go out",
-      "to see",
-      "money; gold"
+      "上",
+      "外",
+      "草",
+      "聞"
     ],
     "correctIndex": 0,
     "kanji_id": "上",
     "source": "original",
     "explanation": "「上」 can mean “up; above.”",
-    "distractor_ids": [
-      "出",
-      "金",
-      "見"
+    "distractor_words": [
+      "外",
+      "草",
+      "聞"
     ]
   },
   {
@@ -3575,22 +3575,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「雨」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rain\".",
     "options": [
-      "rain",
-      "to watch over",
-      "ground; land",
-      "to sell"
+      "雨",
+      "歩",
+      "赤",
+      "方"
     ],
     "correctIndex": 0,
     "kanji_id": "雨",
     "source": "original",
     "explanation": "「雨」 can mean “rain.”",
-    "distractor_ids": [
-      "売",
-      "看",
-      "地"
+    "distractor_words": [
+      "歩",
+      "赤",
+      "方"
     ]
   },
   {
@@ -3982,22 +3982,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「黒」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"black\".",
     "options": [
-      "body",
-      "to return",
-      "black",
-      "to rest"
+      "新",
+      "日",
+      "黒",
+      "人"
     ],
     "correctIndex": 2,
     "kanji_id": "黒",
     "source": "original",
     "explanation": "「黒」 can mean “black.”",
-    "distractor_ids": [
-      "休",
-      "帰",
-      "体"
+    "distractor_words": [
+      "新",
+      "日",
+      "人"
     ]
   },
   {
@@ -4005,22 +4005,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「小」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"small\".",
     "options": [
-      "small",
-      "flower",
-      "person",
-      "now"
+      "小",
+      "目",
+      "黒",
+      "月"
     ],
     "correctIndex": 0,
     "kanji_id": "小",
     "source": "original",
     "explanation": "「小」 can mean “small.”",
-    "distractor_ids": [
-      "今",
-      "花",
-      "人"
+    "distractor_words": [
+      "目",
+      "黒",
+      "月"
     ]
   },
   {
@@ -4052,22 +4052,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「青」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"blue\".",
     "options": [
-      "to sell",
-      "to buy",
-      "blue",
-      "water"
+      "場",
+      "身",
+      "青",
+      "死"
     ],
     "correctIndex": 2,
     "kanji_id": "青",
     "source": "original",
     "explanation": "「青」 can mean “blue.”",
-    "distractor_ids": [
-      "買",
-      "売",
-      "水"
+    "distractor_words": [
+      "場",
+      "身",
+      "死"
     ]
   },
   {
@@ -4075,22 +4075,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「見」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to see\".",
     "options": [
-      "to see",
-      "thing; matter",
-      "inside",
-      "woods"
+      "見",
+      "身",
+      "少",
+      "口"
     ],
     "correctIndex": 0,
     "kanji_id": "見",
     "source": "original",
     "explanation": "「見」 can mean “to see.”",
-    "distractor_ids": [
-      "事",
-      "内",
-      "林"
+    "distractor_words": [
+      "身",
+      "少",
+      "口"
     ]
   },
   {
@@ -4338,22 +4338,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「看」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to watch over\".",
     "options": [
-      "late; slow",
-      "to watch over",
-      "car; vehicle",
-      "left"
+      "入",
+      "看",
+      "風",
+      "今"
     ],
     "correctIndex": 1,
     "kanji_id": "看",
     "source": "original",
     "explanation": "「看」 can mean “to watch over.”",
-    "distractor_ids": [
-      "遅",
-      "車",
-      "左"
+    "distractor_words": [
+      "入",
+      "風",
+      "今"
     ]
   },
   {
@@ -4409,22 +4409,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「車」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"car; vehicle\".",
     "options": [
-      "few",
-      "eye",
-      "car; vehicle",
-      "old"
+      "看",
+      "買",
+      "車",
+      "聞"
     ],
     "correctIndex": 2,
     "kanji_id": "車",
     "source": "original",
     "explanation": "「車」 can mean “car; vehicle.”",
-    "distractor_ids": [
-      "目",
-      "少",
-      "古"
+    "distractor_words": [
+      "看",
+      "買",
+      "聞"
     ]
   },
   {
@@ -4672,22 +4672,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「暗」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"dark\".",
     "options": [
-      "to sit",
-      "dark",
-      "to pour; to note",
-      "few"
+      "風",
+      "暗",
+      "行",
+      "立"
     ],
     "correctIndex": 1,
     "kanji_id": "暗",
     "source": "original",
     "explanation": "「暗」 can mean “dark.”",
-    "distractor_ids": [
-      "座",
-      "注",
-      "少"
+    "distractor_words": [
+      "風",
+      "行",
+      "立"
     ]
   },
   {
@@ -4791,22 +4791,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「待」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to wait\".",
     "options": [
-      "wind",
-      "water",
-      "body",
-      "to wait"
+      "上",
+      "買",
+      "死",
+      "待"
     ],
     "correctIndex": 3,
     "kanji_id": "待",
     "source": "original",
     "explanation": "「待」 can mean “to wait.”",
-    "distractor_ids": [
-      "水",
-      "風",
-      "体"
+    "distractor_words": [
+      "上",
+      "買",
+      "死"
     ]
   },
   {
@@ -4814,22 +4814,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「内」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"inside\".",
     "options": [
-      "down; below",
-      "inside",
-      "white",
-      "early; fast"
+      "注",
+      "内",
+      "待",
+      "行"
     ],
     "correctIndex": 1,
     "kanji_id": "内",
     "source": "original",
     "explanation": "「内」 can mean “inside.”",
-    "distractor_ids": [
-      "下",
-      "白",
-      "早"
+    "distractor_words": [
+      "注",
+      "待",
+      "行"
     ]
   },
   {
@@ -4861,22 +4861,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「語」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"language; word\".",
     "options": [
-      "taste",
-      "earth; soil",
-      "many",
-      "language; word"
+      "赤",
+      "火",
+      "身",
+      "語"
     ],
     "correctIndex": 3,
     "kanji_id": "語",
     "source": "original",
     "explanation": "「語」 can mean “language; word.”",
-    "distractor_ids": [
-      "多",
-      "土",
-      "味"
+    "distractor_words": [
+      "赤",
+      "火",
+      "身"
     ]
   },
   {
@@ -4908,22 +4908,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「走」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to run\".",
     "options": [
-      "death; to die",
-      "medicine",
-      "to run",
-      "body"
+      "林",
+      "草",
+      "走",
+      "入"
     ],
     "correctIndex": 2,
     "kanji_id": "走",
     "source": "original",
     "explanation": "「走」 can mean “to run.”",
-    "distractor_ids": [
-      "死",
-      "体",
-      "薬"
+    "distractor_words": [
+      "林",
+      "草",
+      "入"
     ]
   },
   {
@@ -4979,22 +4979,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「場」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"place\".",
     "options": [
-      "place",
-      "tree; wood",
-      "forest",
-      "short"
+      "場",
+      "食",
+      "風",
+      "月"
     ],
     "correctIndex": 0,
     "kanji_id": "場",
     "source": "original",
     "explanation": "「場」 can mean “place.”",
-    "distractor_ids": [
-      "森",
-      "木",
-      "短"
+    "distractor_words": [
+      "食",
+      "風",
+      "月"
     ]
   },
   {
@@ -5026,22 +5026,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「作」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to make\".",
     "options": [
-      "body; oneself",
-      "to make",
-      "to read",
-      "body"
+      "林",
+      "作",
+      "新",
+      "今"
     ],
     "correctIndex": 1,
     "kanji_id": "作",
     "source": "original",
     "explanation": "「作」 can mean “to make.”",
-    "distractor_ids": [
-      "読",
-      "体",
-      "身"
+    "distractor_words": [
+      "林",
+      "新",
+      "今"
     ]
   },
   {
@@ -5313,22 +5313,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「少」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"few\".",
     "options": [
-      "tall; expensive",
-      "to come",
-      "few",
-      "now"
+      "薬",
+      "木",
+      "少",
+      "小"
     ],
     "correctIndex": 2,
     "kanji_id": "少",
     "source": "original",
     "explanation": "「少」 can mean “few.”",
-    "distractor_ids": [
-      "今",
-      "来",
-      "高"
+    "distractor_words": [
+      "薬",
+      "木",
+      "小"
     ]
   },
   {
@@ -5504,22 +5504,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「遅」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"late; slow\".",
     "options": [
-      "to read",
-      "to drink",
-      "late; slow",
-      "to use"
+      "飲",
+      "内",
+      "遅",
+      "歩"
     ],
     "correctIndex": 2,
     "kanji_id": "遅",
     "source": "original",
     "explanation": "「遅」 can mean “late; slow.”",
-    "distractor_ids": [
+    "distractor_words": [
       "飲",
-      "読",
-      "使"
+      "内",
+      "歩"
     ]
   },
   {
@@ -5527,22 +5527,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「外」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"outside\".",
     "options": [
-      "outside",
-      "white",
-      "up; above",
-      "rice field"
+      "外",
+      "生",
+      "護",
+      "内"
     ],
     "correctIndex": 0,
     "kanji_id": "外",
     "source": "original",
     "explanation": "「外」 can mean “outside.”",
-    "distractor_ids": [
-      "白",
-      "田",
-      "上"
+    "distractor_words": [
+      "生",
+      "護",
+      "内"
     ]
   },
   {
@@ -5550,22 +5550,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「前」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"front; before\".",
     "options": [
-      "to see",
-      "to move",
-      "front; before",
-      "to pour; to note"
+      "森",
+      "行",
+      "前",
+      "体"
     ],
     "correctIndex": 2,
     "kanji_id": "前",
     "source": "original",
     "explanation": "「前」 can mean “front; before.”",
-    "distractor_ids": [
-      "注",
-      "動",
-      "見"
+    "distractor_words": [
+      "森",
+      "行",
+      "体"
     ]
   },
   {
@@ -5573,22 +5573,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「注」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to pour; to note\".",
     "options": [
-      "month; moon",
-      "late; slow",
-      "direction; person",
-      "to pour; to note"
+      "食",
+      "使",
+      "花",
+      "注"
     ],
     "correctIndex": 3,
     "kanji_id": "注",
     "source": "original",
     "explanation": "「注」 can mean “to pour; to note.”",
-    "distractor_ids": [
-      "遅",
-      "方",
-      "月"
+    "distractor_words": [
+      "食",
+      "使",
+      "花"
     ]
   },
   {
@@ -5644,22 +5644,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「赤」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"red\".",
     "options": [
-      "red",
-      "now",
-      "early; fast",
-      "long"
+      "赤",
+      "身",
+      "花",
+      "外"
     ],
     "correctIndex": 0,
     "kanji_id": "赤",
     "source": "original",
     "explanation": "「赤」 can mean “red.”",
-    "distractor_ids": [
-      "今",
-      "長",
-      "早"
+    "distractor_words": [
+      "身",
+      "花",
+      "外"
     ]
   },
   {
@@ -5667,22 +5667,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「日」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"day; sun\".",
     "options": [
-      "to read",
-      "water",
-      "day; sun",
-      "black"
+      "人",
+      "金",
+      "日",
+      "見"
     ],
     "correctIndex": 2,
     "kanji_id": "日",
     "source": "original",
     "explanation": "「日」 can mean “day; sun.”",
-    "distractor_ids": [
-      "読",
-      "水",
-      "黒"
+    "distractor_words": [
+      "人",
+      "金",
+      "見"
     ]
   },
   {
@@ -5762,22 +5762,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「病」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"illness\".",
     "options": [
-      "to wait",
-      "illness",
-      "to work",
-      "life; to live"
+      "暗",
+      "病",
+      "立",
+      "花"
     ],
     "correctIndex": 1,
     "kanji_id": "病",
     "source": "original",
     "explanation": "「病」 can mean “illness.”",
-    "distractor_ids": [
-      "働",
-      "生",
-      "待"
+    "distractor_words": [
+      "暗",
+      "立",
+      "花"
     ]
   },
   {
@@ -5785,22 +5785,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「金」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"money; gold\".",
     "options": [
-      "rain",
-      "right",
-      "money; gold",
-      "to stand"
+      "地",
+      "遅",
+      "金",
+      "危"
     ],
     "correctIndex": 2,
     "kanji_id": "金",
     "source": "original",
     "explanation": "「金」 can mean “money; gold.”",
-    "distractor_ids": [
-      "立",
-      "雨",
-      "右"
+    "distractor_words": [
+      "地",
+      "遅",
+      "危"
     ]
   },
   {
@@ -5832,22 +5832,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「立」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to stand\".",
     "options": [
-      "to talk; story",
-      "earth; soil",
-      "to go out",
-      "to stand"
+      "歩",
+      "左",
+      "暗",
+      "立"
     ],
     "correctIndex": 3,
     "kanji_id": "立",
     "source": "original",
     "explanation": "「立」 can mean “to stand.”",
-    "distractor_ids": [
-      "出",
-      "話",
-      "土"
+    "distractor_words": [
+      "歩",
+      "左",
+      "暗"
     ]
   },
   {
@@ -6047,22 +6047,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「力」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"power; strength\".",
     "options": [
-      "power; strength",
-      "to talk; story",
-      "death; to die",
-      "down; below"
+      "力",
+      "前",
+      "古",
+      "耳"
     ],
     "correctIndex": 0,
     "kanji_id": "力",
     "source": "original",
     "explanation": "「力」 can mean “power; strength.”",
-    "distractor_ids": [
-      "死",
-      "下",
-      "話"
+    "distractor_words": [
+      "前",
+      "古",
+      "耳"
     ]
   },
   {
@@ -6142,22 +6142,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「動」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to move\".",
     "options": [
-      "to move",
-      "power; strength",
-      "language; word",
-      "outside"
+      "動",
+      "暗",
+      "仕",
+      "食"
     ],
     "correctIndex": 0,
     "kanji_id": "動",
     "source": "original",
     "explanation": "「動」 can mean “to move.”",
-    "distractor_ids": [
-      "外",
-      "語",
-      "力"
+    "distractor_words": [
+      "暗",
+      "仕",
+      "食"
     ]
   },
   {
@@ -6429,22 +6429,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「書」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to write\".",
     "options": [
-      "to write",
-      "illness",
-      "sky",
-      "medicine"
+      "書",
+      "見",
+      "人",
+      "出"
     ],
     "correctIndex": 0,
     "kanji_id": "書",
     "source": "original",
     "explanation": "「書」 can mean “to write.”",
-    "distractor_ids": [
-      "病",
-      "薬",
-      "空"
+    "distractor_words": [
+      "見",
+      "人",
+      "出"
     ]
   },
   {
@@ -6452,22 +6452,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「人」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"person\".",
     "options": [
-      "cheap; safe",
-      "person",
-      "medicine",
-      "to sell"
+      "看",
+      "人",
+      "古",
+      "安"
     ],
     "correctIndex": 1,
     "kanji_id": "人",
     "source": "original",
     "explanation": "「人」 can mean “person.”",
-    "distractor_ids": [
-      "薬",
-      "安",
-      "売"
+    "distractor_words": [
+      "看",
+      "古",
+      "安"
     ]
   },
   {
@@ -6499,22 +6499,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「明」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"bright\".",
     "options": [
-      "sky",
-      "bright",
-      "thing; matter",
-      "to come"
+      "出",
+      "明",
+      "車",
+      "注"
     ],
     "correctIndex": 1,
     "kanji_id": "明",
     "source": "original",
     "explanation": "「明」 can mean “bright.”",
-    "distractor_ids": [
-      "事",
-      "来",
-      "空"
+    "distractor_words": [
+      "出",
+      "車",
+      "注"
     ]
   },
   {
@@ -6618,22 +6618,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「月」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"month; moon\".",
     "options": [
-      "tall; expensive",
-      "blue",
-      "month; moon",
-      "hand"
+      "雪",
+      "森",
+      "月",
+      "来"
     ],
     "correctIndex": 2,
     "kanji_id": "月",
     "source": "original",
     "explanation": "「月」 can mean “month; moon.”",
-    "distractor_ids": [
-      "手",
-      "青",
-      "高"
+    "distractor_words": [
+      "雪",
+      "森",
+      "来"
     ]
   },
   {
@@ -6641,22 +6641,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「空」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sky\".",
     "options": [
-      "sky",
-      "ground; land",
-      "to go",
-      "money; gold"
+      "空",
+      "持",
+      "火",
+      "会"
     ],
     "correctIndex": 0,
     "kanji_id": "空",
     "source": "original",
     "explanation": "「空」 can mean “sky.”",
-    "distractor_ids": [
-      "地",
-      "金",
-      "行"
+    "distractor_words": [
+      "持",
+      "火",
+      "会"
     ]
   },
   {
@@ -6736,22 +6736,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「古」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"old\".",
     "options": [
-      "shop",
-      "to stand",
-      "old",
-      "blue"
+      "雪",
+      "青",
+      "古",
+      "多"
     ],
     "correctIndex": 2,
     "kanji_id": "古",
     "source": "original",
     "explanation": "「古」 can mean “old.”",
-    "distractor_ids": [
-      "店",
+    "distractor_words": [
+      "雪",
       "青",
-      "立"
+      "多"
     ]
   },
   {
@@ -6831,22 +6831,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「後」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"behind; after\".",
     "options": [
-      "to watch over",
-      "behind; after",
-      "to go",
-      "grass"
+      "長",
+      "後",
+      "話",
+      "日"
     ],
     "correctIndex": 1,
     "kanji_id": "後",
     "source": "original",
     "explanation": "「後」 can mean “behind; after.”",
-    "distractor_ids": [
-      "草",
-      "行",
-      "看"
+    "distractor_words": [
+      "長",
+      "話",
+      "日"
     ]
   },
   {
@@ -7070,22 +7070,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「出」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to go out\".",
     "options": [
-      "to go out",
-      "body",
-      "forest",
-      "person"
+      "出",
+      "護",
+      "下",
+      "働"
     ],
     "correctIndex": 0,
     "kanji_id": "出",
     "source": "original",
     "explanation": "「出」 can mean “to go out.”",
-    "distractor_ids": [
-      "人",
-      "森",
-      "体"
+    "distractor_words": [
+      "護",
+      "下",
+      "働"
     ]
   },
   {
@@ -7405,22 +7405,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「安」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"cheap; safe\".",
     "options": [
-      "to come",
-      "flower",
-      "cheap; safe",
-      "river"
+      "多",
+      "内",
+      "安",
+      "飲"
     ],
     "correctIndex": 2,
     "kanji_id": "安",
     "source": "original",
     "explanation": "「安」 can mean “cheap; safe.”",
-    "distractor_ids": [
-      "花",
-      "川",
-      "来"
+    "distractor_words": [
+      "多",
+      "内",
+      "飲"
     ]
   },
   {
@@ -7428,22 +7428,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「話」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to talk; story\".",
     "options": [
-      "to read",
-      "to hold",
-      "to enter",
-      "to talk; story"
+      "暗",
+      "多",
+      "事",
+      "話"
     ],
     "correctIndex": 3,
     "kanji_id": "話",
     "source": "original",
     "explanation": "「話」 can mean “to talk; story.”",
-    "distractor_ids": [
-      "持",
-      "入",
-      "読"
+    "distractor_words": [
+      "暗",
+      "多",
+      "事"
     ]
   },
   {
@@ -7691,22 +7691,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「死」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"death; to die\".",
     "options": [
-      "illness",
-      "many",
-      "rice field",
-      "death; to die"
+      "火",
+      "薬",
+      "所",
+      "死"
     ],
     "correctIndex": 3,
     "kanji_id": "死",
     "source": "original",
     "explanation": "「死」 can mean “death; to die.”",
-    "distractor_ids": [
-      "多",
-      "病",
-      "田"
+    "distractor_words": [
+      "火",
+      "薬",
+      "所"
     ]
   },
   {
@@ -7714,22 +7714,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「口」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"mouth\".",
     "options": [
-      "fire",
-      "mouth",
-      "money; gold",
-      "black"
+      "行",
+      "口",
+      "作",
+      "出"
     ],
     "correctIndex": 1,
     "kanji_id": "口",
     "source": "original",
     "explanation": "「口」 can mean “mouth.”",
-    "distractor_ids": [
-      "黒",
-      "金",
-      "火"
+    "distractor_words": [
+      "行",
+      "作",
+      "出"
     ]
   },
   {
@@ -7761,22 +7761,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「危」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"dangerous\".",
     "options": [
-      "long",
-      "outside",
-      "early; fast",
-      "dangerous"
+      "上",
+      "川",
+      "店",
+      "危"
     ],
     "correctIndex": 3,
     "kanji_id": "危",
     "source": "original",
     "explanation": "「危」 can mean “dangerous.”",
-    "distractor_ids": [
-      "長",
-      "外",
-      "早"
+    "distractor_words": [
+      "上",
+      "川",
+      "店"
     ]
   },
   {
@@ -7880,21 +7880,21 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「味」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"taste\".",
     "options": [
-      "to move",
-      "taste",
-      "late; slow",
-      "dark"
+      "赤",
+      "味",
+      "仕",
+      "遅"
     ],
     "correctIndex": 1,
     "kanji_id": "味",
     "source": "original",
     "explanation": "「味」 can mean “taste.”",
-    "distractor_ids": [
-      "暗",
-      "動",
+    "distractor_words": [
+      "赤",
+      "仕",
       "遅"
     ]
   },
@@ -7927,22 +7927,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「持」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to hold\".",
     "options": [
-      "long",
-      "grass",
-      "to hold",
-      "to move"
+      "早",
+      "動",
+      "持",
+      "入"
     ],
     "correctIndex": 2,
     "kanji_id": "持",
     "source": "original",
     "explanation": "「持」 can mean “to hold.”",
-    "distractor_ids": [
-      "長",
-      "草",
-      "動"
+    "distractor_words": [
+      "早",
+      "動",
+      "入"
     ]
   },
   {
@@ -7950,22 +7950,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「生」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"life; to live\".",
     "options": [
-      "small",
-      "outside",
-      "life; to live",
-      "to pour; to note"
+      "全",
+      "森",
+      "生",
+      "見"
     ],
     "correctIndex": 2,
     "kanji_id": "生",
     "source": "original",
     "explanation": "「生」 can mean “life; to live.”",
-    "distractor_ids": [
-      "外",
-      "小",
-      "注"
+    "distractor_words": [
+      "全",
+      "森",
+      "見"
     ]
   },
   {
@@ -7997,22 +7997,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「読」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to read\".",
     "options": [
-      "to read",
-      "to stand",
-      "taste",
-      "dangerous"
+      "読",
+      "座",
+      "薬",
+      "語"
     ],
     "correctIndex": 0,
     "kanji_id": "読",
     "source": "original",
     "explanation": "「読」 can mean “to read.”",
-    "distractor_ids": [
-      "味",
-      "立",
-      "危"
+    "distractor_words": [
+      "座",
+      "薬",
+      "語"
     ]
   },
   {
@@ -8020,22 +8020,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「体」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"body\".",
     "options": [
-      "life; to live",
-      "body",
-      "to come",
-      "sky"
+      "食",
+      "体",
+      "書",
+      "持"
     ],
     "correctIndex": 1,
     "kanji_id": "体",
     "source": "original",
     "explanation": "「体」 can mean “body.”",
-    "distractor_ids": [
-      "来",
-      "生",
-      "空"
+    "distractor_words": [
+      "食",
+      "書",
+      "持"
     ]
   },
   {
@@ -8091,22 +8091,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「田」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rice field\".",
     "options": [
-      "rice field",
-      "death; to die",
-      "to go out",
-      "to wait"
+      "田",
+      "高",
+      "飲",
+      "立"
     ],
     "correctIndex": 0,
     "kanji_id": "田",
     "source": "original",
     "explanation": "「田」 can mean “rice field.”",
-    "distractor_ids": [
-      "出",
-      "死",
-      "待"
+    "distractor_words": [
+      "高",
+      "飲",
+      "立"
     ]
   },
   {
@@ -8138,22 +8138,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「会」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"meeting\".",
     "options": [
-      "to write",
-      "foot; leg",
-      "grass",
-      "meeting"
+      "語",
+      "味",
+      "買",
+      "会"
     ],
     "correctIndex": 3,
     "kanji_id": "会",
     "source": "original",
     "explanation": "「会」 can mean “meeting.”",
-    "distractor_ids": [
-      "書",
-      "草",
-      "足"
+    "distractor_words": [
+      "語",
+      "味",
+      "買"
     ]
   },
   {
@@ -8257,22 +8257,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「全」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"all; whole\".",
     "options": [
-      "to sell",
-      "grass",
-      "all; whole",
-      "to stand"
+      "安",
+      "売",
+      "全",
+      "前"
     ],
     "correctIndex": 2,
     "kanji_id": "全",
     "source": "original",
     "explanation": "「全」 can mean “all; whole.”",
-    "distractor_ids": [
-      "立",
-      "草",
-      "売"
+    "distractor_words": [
+      "安",
+      "売",
+      "前"
     ]
   },
   {
@@ -8280,22 +8280,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「護」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to protect\".",
     "options": [
-      "place",
-      "to eat; food",
-      "early; fast",
-      "to protect"
+      "高",
+      "帰",
+      "会",
+      "護"
     ],
     "correctIndex": 3,
     "kanji_id": "護",
     "source": "original",
     "explanation": "「護」 can mean “to protect.”",
-    "distractor_ids": [
-      "食",
-      "早",
-      "場"
+    "distractor_words": [
+      "高",
+      "帰",
+      "会"
     ]
   },
   {
@@ -8351,22 +8351,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「高」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"tall; expensive\".",
     "options": [
-      "river",
-      "to go",
-      "tall; expensive",
-      "to return"
+      "待",
+      "飲",
+      "高",
+      "内"
     ],
     "correctIndex": 2,
     "kanji_id": "高",
     "source": "original",
     "explanation": "「高」 can mean “tall; expensive.”",
-    "distractor_ids": [
-      "帰",
-      "行",
-      "川"
+    "distractor_words": [
+      "待",
+      "飲",
+      "内"
     ]
   },
   {
@@ -8446,22 +8446,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「店」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"shop\".",
     "options": [
-      "to hear; listen",
-      "mouth",
-      "shop",
-      "to protect"
+      "帰",
+      "危",
+      "店",
+      "護"
     ],
     "correctIndex": 2,
     "kanji_id": "店",
     "source": "original",
     "explanation": "「店」 can mean “shop.”",
-    "distractor_ids": [
-      "口",
-      "護",
-      "聞"
+    "distractor_words": [
+      "帰",
+      "危",
+      "護"
     ]
   },
   {
@@ -8469,22 +8469,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「水」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"water\".",
     "options": [
-      "day; sun",
-      "new",
-      "small",
-      "water"
+      "車",
+      "使",
+      "動",
+      "水"
     ],
     "correctIndex": 3,
     "kanji_id": "水",
     "source": "original",
     "explanation": "「水」 can mean “water.”",
-    "distractor_ids": [
-      "日",
-      "小",
-      "新"
+    "distractor_words": [
+      "車",
+      "使",
+      "動"
     ]
   },
   {
@@ -8636,22 +8636,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「方」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"direction; person\".",
     "options": [
-      "to see",
-      "place",
-      "direction; person",
-      "long"
+      "薬",
+      "見",
+      "方",
+      "力"
     ],
     "correctIndex": 2,
     "kanji_id": "方",
     "source": "original",
     "explanation": "「方」 can mean “direction; person.”",
-    "distractor_ids": [
-      "所",
-      "長",
-      "見"
+    "distractor_words": [
+      "薬",
+      "見",
+      "力"
     ]
   },
   {
@@ -9211,22 +9211,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「森」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"forest\".",
     "options": [
-      "wind",
-      "long",
-      "water",
-      "forest"
+      "場",
+      "車",
+      "会",
+      "森"
     ],
     "correctIndex": 3,
     "kanji_id": "森",
     "source": "original",
     "explanation": "「森」 can mean “forest.”",
-    "distractor_ids": [
-      "長",
-      "水",
-      "風"
+    "distractor_words": [
+      "場",
+      "車",
+      "会"
     ]
   },
   {
@@ -9234,22 +9234,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「下」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"down; below\".",
     "options": [
-      "to watch over",
-      "to make",
-      "tall; expensive",
-      "down; below"
+      "来",
+      "使",
+      "場",
+      "下"
     ],
     "correctIndex": 3,
     "kanji_id": "下",
     "source": "original",
     "explanation": "「下」 can mean “down; below.”",
-    "distractor_ids": [
-      "作",
-      "高",
-      "看"
+    "distractor_words": [
+      "来",
+      "使",
+      "場"
     ]
   },
   {
@@ -9281,22 +9281,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「大」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"big\".",
     "options": [
-      "wind",
-      "hand",
-      "big",
-      "inside"
+      "休",
+      "立",
+      "大",
+      "体"
     ],
     "correctIndex": 2,
     "kanji_id": "大",
     "source": "original",
     "explanation": "「大」 can mean “big.”",
-    "distractor_ids": [
-      "手",
-      "内",
-      "風"
+    "distractor_words": [
+      "休",
+      "立",
+      "体"
     ]
   },
   {
@@ -9400,22 +9400,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「右」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"right\".",
     "options": [
-      "snow",
-      "to wait",
-      "right",
-      "to stand"
+      "外",
+      "前",
+      "右",
+      "車"
     ],
     "correctIndex": 2,
     "kanji_id": "右",
     "source": "original",
     "explanation": "「右」 can mean “right.”",
-    "distractor_ids": [
-      "雪",
-      "待",
-      "立"
+    "distractor_words": [
+      "外",
+      "前",
+      "車"
     ]
   },
   {
@@ -9687,22 +9687,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「足」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"foot; leg\".",
     "options": [
-      "hand",
-      "many",
-      "taste",
-      "foot; leg"
+      "待",
+      "空",
+      "白",
+      "足"
     ],
     "correctIndex": 3,
     "kanji_id": "足",
     "source": "original",
     "explanation": "「足」 can mean “foot; leg.”",
-    "distractor_ids": [
-      "味",
-      "多",
-      "手"
+    "distractor_words": [
+      "待",
+      "空",
+      "白"
     ]
   },
   {
@@ -9734,22 +9734,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「身」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"body; oneself\".",
     "options": [
-      "body; oneself",
-      "foot; leg",
-      "taste",
-      "to talk; story"
+      "身",
+      "明",
+      "暗",
+      "体"
     ],
     "correctIndex": 0,
     "kanji_id": "身",
     "source": "original",
     "explanation": "「身」 can mean “body; oneself.”",
-    "distractor_ids": [
-      "足",
-      "味",
-      "話"
+    "distractor_words": [
+      "明",
+      "暗",
+      "体"
     ]
   },
   {
@@ -10141,22 +10141,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「行」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to go\".",
     "options": [
-      "behind; after",
-      "left",
-      "to go",
-      "to write"
+      "体",
+      "生",
+      "行",
+      "死"
     ],
     "correctIndex": 2,
     "kanji_id": "行",
     "source": "original",
     "explanation": "「行」 can mean “to go.”",
-    "distractor_ids": [
-      "書",
-      "左",
-      "後"
+    "distractor_words": [
+      "体",
+      "生",
+      "死"
     ]
   },
   {
@@ -10188,22 +10188,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「早」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"early; fast\".",
     "options": [
-      "down; below",
-      "death; to die",
-      "life; to live",
-      "early; fast"
+      "走",
+      "後",
+      "赤",
+      "早"
     ],
     "correctIndex": 3,
     "kanji_id": "早",
     "source": "original",
     "explanation": "「早」 can mean “early; fast.”",
-    "distractor_ids": [
-      "下",
-      "生",
-      "死"
+    "distractor_words": [
+      "走",
+      "後",
+      "赤"
     ]
   },
   {
@@ -10643,22 +10643,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「休」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to rest\".",
     "options": [
-      "tree; wood",
-      "sky",
-      "early; fast",
-      "to rest"
+      "高",
+      "持",
+      "店",
+      "休"
     ],
     "correctIndex": 3,
     "kanji_id": "休",
     "source": "original",
     "explanation": "「休」 can mean “to rest.”",
-    "distractor_ids": [
-      "空",
-      "早",
-      "木"
+    "distractor_words": [
+      "高",
+      "持",
+      "店"
     ]
   },
   {
@@ -10810,22 +10810,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「事」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"thing; matter\".",
     "options": [
-      "to run",
-      "river",
-      "old",
-      "thing; matter"
+      "作",
+      "店",
+      "力",
+      "事"
     ],
     "correctIndex": 3,
     "kanji_id": "事",
     "source": "original",
     "explanation": "「事」 can mean “thing; matter.”",
-    "distractor_ids": [
-      "川",
-      "古",
-      "走"
+    "distractor_words": [
+      "作",
+      "店",
+      "力"
     ]
   },
   {
@@ -10833,22 +10833,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「使」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to use\".",
     "options": [
-      "heart; mind",
-      "to sit",
-      "all; whole",
-      "to use"
+      "口",
+      "仕",
+      "力",
+      "使"
     ],
     "correctIndex": 3,
     "kanji_id": "使",
     "source": "original",
     "explanation": "「使」 can mean “to use.”",
-    "distractor_ids": [
-      "心",
-      "全",
-      "座"
+    "distractor_words": [
+      "口",
+      "仕",
+      "力"
     ]
   },
   {
@@ -10856,22 +10856,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「食」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to eat; food\".",
     "options": [
-      "wind",
-      "to eat; food",
-      "illness",
-      "to hold"
+      "花",
+      "食",
+      "遅",
+      "場"
     ],
     "correctIndex": 1,
     "kanji_id": "食",
     "source": "original",
     "explanation": "「食」 can mean “to eat; food.”",
-    "distractor_ids": [
-      "持",
-      "風",
-      "病"
+    "distractor_words": [
+      "花",
+      "遅",
+      "場"
     ]
   },
   {
@@ -10927,22 +10927,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「手」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hand\".",
     "options": [
-      "illness",
-      "woods",
-      "many",
-      "hand"
+      "下",
+      "心",
+      "田",
+      "手"
     ],
     "correctIndex": 3,
     "kanji_id": "手",
     "source": "original",
     "explanation": "「手」 can mean “hand.”",
-    "distractor_ids": [
-      "多",
-      "林",
-      "病"
+    "distractor_words": [
+      "下",
+      "心",
+      "田"
     ]
   },
   {
@@ -11094,22 +11094,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「心」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"heart; mind\".",
     "options": [
-      "to walk",
-      "outside",
-      "ground; land",
-      "heart; mind"
+      "来",
+      "看",
+      "目",
+      "心"
     ],
     "correctIndex": 3,
     "kanji_id": "心",
     "source": "original",
     "explanation": "「心」 can mean “heart; mind.”",
-    "distractor_ids": [
-      "地",
-      "外",
-      "歩"
+    "distractor_words": [
+      "来",
+      "看",
+      "目"
     ]
   },
   {
@@ -11381,22 +11381,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「飲」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to drink\".",
     "options": [
-      "to drink",
-      "snow",
-      "mountain",
-      "to move"
+      "飲",
+      "森",
+      "多",
+      "耳"
     ],
     "correctIndex": 0,
     "kanji_id": "飲",
     "source": "original",
     "explanation": "「飲」 can mean “to drink.”",
-    "distractor_ids": [
-      "雪",
-      "動",
-      "山"
+    "distractor_words": [
+      "森",
+      "多",
+      "耳"
     ]
   },
   {
@@ -11428,22 +11428,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「薬」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"medicine\".",
     "options": [
-      "to read",
-      "inside",
-      "medicine",
-      "taste"
+      "車",
+      "上",
+      "薬",
+      "今"
     ],
     "correctIndex": 2,
     "kanji_id": "薬",
     "source": "original",
     "explanation": "「薬」 can mean “medicine.”",
-    "distractor_ids": [
-      "内",
-      "読",
-      "味"
+    "distractor_words": [
+      "車",
+      "上",
+      "今"
     ]
   },
   {
@@ -11451,22 +11451,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「入」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to enter\".",
     "options": [
-      "to enter",
-      "to go out",
-      "rain",
-      "to make"
+      "入",
+      "赤",
+      "話",
+      "買"
     ],
     "correctIndex": 0,
     "kanji_id": "入",
     "source": "original",
     "explanation": "「入」 can mean “to enter.”",
-    "distractor_ids": [
-      "出",
-      "雨",
-      "作"
+    "distractor_words": [
+      "赤",
+      "話",
+      "買"
     ]
   },
   {
@@ -11594,22 +11594,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「聞」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to hear; listen\".",
     "options": [
-      "early; fast",
-      "to hear; listen",
-      "shop",
-      "ground; land"
+      "全",
+      "聞",
+      "場",
+      "地"
     ],
     "correctIndex": 1,
     "kanji_id": "聞",
     "source": "original",
     "explanation": "「聞」 can mean “to hear; listen.”",
-    "distractor_ids": [
-      "地",
-      "早",
-      "店"
+    "distractor_words": [
+      "全",
+      "場",
+      "地"
     ]
   },
   {
@@ -11881,22 +11881,22 @@
     "exam": "SSW",
     "level": "SSW",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「買」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"to buy\".",
     "options": [
-      "to buy",
-      "to come",
-      "down; below",
-      "to return"
+      "買",
+      "死",
+      "木",
+      "青"
     ],
     "correctIndex": 0,
     "kanji_id": "買",
     "source": "original",
     "explanation": "「買」 can mean “to buy.”",
-    "distractor_ids": [
-      "下",
-      "帰",
-      "来"
+    "distractor_words": [
+      "死",
+      "木",
+      "青"
     ]
   }
 ]

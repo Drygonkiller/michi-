@@ -26,22 +26,22 @@
     "id": "jlpt-n5-kanji-002",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「火」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"fire\".",
     "options": [
-      "life",
-      "length",
-      "large",
-      "fire"
+      "時",
+      "人",
+      "国",
+      "火"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "火",
     "explanation": "「火」 can mean “fire.”",
-    "distractor_ids": [
-      "生",
-      "丈",
-      "大"
+    "distractor_words": [
+      "時",
+      "人",
+      "国"
     ]
   },
   {
@@ -94,66 +94,66 @@
     "id": "jlpt-n5-kanji-005",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「貼」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"paste\".",
     "options": [
-      "gold",
-      "friend",
-      "paste",
-      "time"
+      "土",
+      "子",
+      "貼",
+      "六"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "貼",
     "explanation": "「貼」 can mean “paste.”",
-    "distractor_ids": [
-      "金",
-      "友",
-      "時"
+    "distractor_words": [
+      "土",
+      "子",
+      "六"
     ]
   },
   {
     "id": "jlpt-n5-kanji-006",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「生」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"life\".",
     "options": [
-      "woman",
-      "life",
-      "fire",
-      "north"
+      "年",
+      "生",
+      "男",
+      "何"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "生",
     "explanation": "「生」 can mean “life.”",
-    "distractor_ids": [
-      "女",
-      "火",
-      "北"
+    "distractor_words": [
+      "年",
+      "男",
+      "何"
     ]
   },
   {
     "id": "jlpt-n5-kanji-007",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「二」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"two\".",
     "options": [
-      "two",
-      "ten thousand",
-      "ten",
-      "one"
+      "二",
+      "子",
+      "五",
+      "土"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "二",
     "explanation": "「二」 can mean “two.”",
-    "distractor_ids": [
-      "万",
-      "十",
-      "一"
+    "distractor_words": [
+      "子",
+      "五",
+      "土"
     ]
   },
   {
@@ -229,22 +229,22 @@
     "id": "jlpt-n5-kanji-011",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「外」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"outside\".",
     "options": [
-      "rain",
-      "come",
-      "rest",
-      "outside"
+      "左",
+      "名",
+      "日",
+      "外"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "外",
     "explanation": "「外」 can mean “outside.”",
-    "distractor_ids": [
-      "雨",
-      "来",
-      "休"
+    "distractor_words": [
+      "左",
+      "名",
+      "日"
     ]
   },
   {
@@ -343,22 +343,22 @@
     "id": "jlpt-n5-kanji-016",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「電」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"electricity\".",
     "options": [
-      "electricity",
-      "mother",
-      "father",
-      "month"
+      "電",
+      "男",
+      "六",
+      "出"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "電",
     "explanation": "「電」 can mean “electricity.”",
-    "distractor_ids": [
-      "母",
-      "父",
-      "月"
+    "distractor_words": [
+      "男",
+      "六",
+      "出"
     ]
   },
   {
@@ -664,22 +664,22 @@
     "id": "jlpt-n5-kanji-030",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「行」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"journey\".",
     "options": [
-      "tall",
-      "six",
-      "journey",
-      "south"
+      "六",
+      "食",
+      "行",
+      "月"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "行",
     "explanation": "「行」 can mean “journey.”",
-    "distractor_ids": [
-      "高",
+    "distractor_words": [
       "六",
-      "南"
+      "食",
+      "月"
     ]
   },
   {
@@ -755,22 +755,22 @@
     "id": "jlpt-n5-kanji-034",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「万」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"ten thousand\".",
     "options": [
-      "one",
-      "five",
-      "ten thousand",
-      "thousand"
+      "六",
+      "書",
+      "万",
+      "誰"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "万",
     "explanation": "「万」 can mean “ten thousand.”",
-    "distractor_ids": [
-      "一",
-      "五",
-      "千"
+    "distractor_words": [
+      "六",
+      "書",
+      "誰"
     ]
   },
   {
@@ -869,22 +869,22 @@
     "id": "jlpt-n5-kanji-039",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「金」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"gold\".",
     "options": [
-      "gold",
-      "hundred",
-      "talk",
-      "go out"
+      "金",
+      "何",
+      "千",
+      "今"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "金",
     "explanation": "「金」 can mean “gold.”",
-    "distractor_ids": [
-      "百",
-      "話",
-      "出"
+    "distractor_words": [
+      "何",
+      "千",
+      "今"
     ]
   },
   {
@@ -1052,22 +1052,22 @@
     "id": "jlpt-n5-kanji-047",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「三」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"three\".",
     "options": [
-      "three",
-      "ten thousand",
-      "nine",
-      "eight"
+      "三",
+      "入",
+      "七",
+      "子"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "三",
     "explanation": "「三」 can mean “three.”",
-    "distractor_ids": [
-      "万",
-      "九",
-      "八"
+    "distractor_words": [
+      "入",
+      "七",
+      "子"
     ]
   },
   {
@@ -1212,22 +1212,22 @@
     "id": "jlpt-n5-kanji-054",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「父」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"father\".",
     "options": [
-      "north",
-      "hundred",
-      "father",
-      "little"
+      "円",
+      "聞",
+      "父",
+      "毎"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "父",
     "explanation": "「父」 can mean “father.”",
-    "distractor_ids": [
-      "北",
-      "百",
-      "小"
+    "distractor_words": [
+      "円",
+      "聞",
+      "毎"
     ]
   },
   {
@@ -1257,22 +1257,22 @@
     "id": "jlpt-n5-kanji-056",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「六」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"six\".",
     "options": [
-      "ten",
-      "eight",
-      "six",
-      "hundred"
+      "中",
+      "万",
+      "六",
+      "今"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "六",
     "explanation": "「六」 can mean “six.”",
-    "distractor_ids": [
-      "十",
-      "八",
-      "百"
+    "distractor_words": [
+      "中",
+      "万",
+      "今"
     ]
   },
   {
@@ -1417,22 +1417,22 @@
     "id": "jlpt-n5-kanji-063",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「日」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"day\".",
     "options": [
-      "day",
-      "one",
-      "rest",
-      "water"
+      "日",
+      "誰",
+      "時",
+      "友"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "日",
     "explanation": "「日」 can mean “day.”",
-    "distractor_ids": [
-      "一",
-      "休",
-      "水"
+    "distractor_words": [
+      "誰",
+      "時",
+      "友"
     ]
   },
   {
@@ -1462,22 +1462,22 @@
     "id": "jlpt-n5-kanji-065",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「上」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"above\".",
     "options": [
-      "above",
-      "one",
-      "life",
-      "three"
+      "上",
+      "六",
+      "中",
+      "四"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "上",
     "explanation": "「上」 can mean “above.”",
-    "distractor_ids": [
-      "一",
-      "生",
-      "三"
+    "distractor_words": [
+      "六",
+      "中",
+      "四"
     ]
   },
   {
@@ -1737,22 +1737,22 @@
     "id": "jlpt-n5-kanji-077",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「学」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"study\".",
     "options": [
-      "long",
-      "hear",
-      "study",
-      "electricity"
+      "書",
+      "山",
+      "学",
+      "五"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "学",
     "explanation": "「学」 can mean “study.”",
-    "distractor_ids": [
-      "長",
-      "聞",
-      "電"
+    "distractor_words": [
+      "書",
+      "山",
+      "五"
     ]
   },
   {
@@ -1782,22 +1782,22 @@
     "id": "jlpt-n5-kanji-079",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「気」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"spirit\".",
     "options": [
-      "north",
-      "tall",
-      "spirit",
-      "three"
+      "校",
+      "山",
+      "気",
+      "下"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "気",
     "explanation": "「気」 can mean “spirit.”",
-    "distractor_ids": [
-      "北",
-      "高",
-      "三"
+    "distractor_words": [
+      "校",
+      "山",
+      "下"
     ]
   },
   {
@@ -1827,22 +1827,22 @@
     "id": "jlpt-n5-kanji-081",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「母」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"mother\".",
     "options": [
-      "mother",
-      "above",
-      "six",
-      "thousand"
+      "母",
+      "行",
+      "友",
+      "気"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "母",
     "explanation": "「母」 can mean “mother.”",
-    "distractor_ids": [
-      "上",
-      "六",
-      "千"
+    "distractor_words": [
+      "行",
+      "友",
+      "気"
     ]
   },
   {
@@ -1964,22 +1964,22 @@
     "id": "jlpt-n5-kanji-087",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「年」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"year\".",
     "options": [
-      "year",
-      "spirit",
-      "large",
-      "rain"
+      "年",
+      "金",
+      "五",
+      "午"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "年",
     "explanation": "「年」 can mean “year.”",
-    "distractor_ids": [
-      "気",
-      "大",
-      "雨"
+    "distractor_words": [
+      "金",
+      "五",
+      "午"
     ]
   },
   {
@@ -2078,22 +2078,22 @@
     "id": "jlpt-n5-kanji-092",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「分」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"segment\".",
     "options": [
-      "father",
-      "one",
-      "five",
-      "segment"
+      "誰",
+      "木",
+      "金",
+      "分"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "分",
     "explanation": "「分」 can mean “segment.”",
-    "distractor_ids": [
-      "父",
-      "一",
-      "五"
+    "distractor_words": [
+      "誰",
+      "木",
+      "金"
     ]
   },
   {
@@ -2238,22 +2238,22 @@
     "id": "jlpt-n5-kanji-099",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「西」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"west\".",
     "options": [
-      "north",
-      "west",
-      "south",
-      "east"
+      "十",
+      "西",
+      "聞",
+      "分"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "西",
     "explanation": "「西」 can mean “west.”",
-    "distractor_ids": [
-      "北",
-      "南",
-      "東"
+    "distractor_words": [
+      "十",
+      "聞",
+      "分"
     ]
   },
   {
@@ -2329,22 +2329,22 @@
     "id": "jlpt-n5-kanji-103",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「百」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hundred\".",
     "options": [
-      "hundred",
-      "five",
-      "nine",
-      "six"
+      "百",
+      "中",
+      "電",
+      "五"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "百",
     "explanation": "「百」 can mean “hundred.”",
-    "distractor_ids": [
-      "五",
-      "九",
-      "六"
+    "distractor_words": [
+      "中",
+      "電",
+      "五"
     ]
   },
   {
@@ -2397,44 +2397,44 @@
     "id": "jlpt-n5-kanji-106",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「友」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"friend\".",
     "options": [
-      "west",
-      "friend",
-      "white",
-      "little"
+      "三",
+      "友",
+      "校",
+      "日"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "友",
     "explanation": "「友」 can mean “friend.”",
-    "distractor_ids": [
-      "西",
-      "白",
-      "小"
+    "distractor_words": [
+      "三",
+      "校",
+      "日"
     ]
   },
   {
     "id": "jlpt-n5-kanji-107",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「白」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"white\".",
     "options": [
-      "name",
-      "tall",
-      "white",
-      "mountain"
+      "語",
+      "先",
+      "白",
+      "分"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "白",
     "explanation": "「白」 can mean “white.”",
-    "distractor_ids": [
-      "名",
-      "高",
-      "山"
+    "distractor_words": [
+      "語",
+      "先",
+      "分"
     ]
   },
   {
@@ -2487,22 +2487,22 @@
     "id": "jlpt-n5-kanji-110",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「今」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"now\".",
     "options": [
-      "seven",
-      "none",
-      "now",
-      "hear"
+      "生",
+      "木",
+      "今",
+      "左"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "今",
     "explanation": "「今」 can mean “now.”",
-    "distractor_ids": [
-      "七",
-      "無",
-      "聞"
+    "distractor_words": [
+      "生",
+      "木",
+      "左"
     ]
   },
   {
@@ -2670,22 +2670,22 @@
     "id": "jlpt-n5-kanji-118",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「一」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"one\".",
     "options": [
-      "one",
-      "three",
-      "thousand",
-      "six"
+      "一",
+      "時",
+      "火",
+      "七"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "一",
     "explanation": "「一」 can mean “one.”",
-    "distractor_ids": [
-      "三",
-      "千",
-      "六"
+    "distractor_words": [
+      "時",
+      "火",
+      "七"
     ]
   },
   {
@@ -2738,22 +2738,22 @@
     "id": "jlpt-n5-kanji-121",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「車」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"car\".",
     "options": [
-      "car",
-      "study",
-      "long",
-      "school"
+      "車",
+      "火",
+      "水",
+      "毎"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "車",
     "explanation": "「車」 can mean “car.”",
-    "distractor_ids": [
-      "学",
-      "長",
-      "校"
+    "distractor_words": [
+      "火",
+      "水",
+      "毎"
     ]
   },
   {
@@ -2829,22 +2829,22 @@
     "id": "jlpt-n5-kanji-125",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「子」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"child\".",
     "options": [
-      "who",
-      "nine",
-      "south",
-      "child"
+      "三",
+      "休",
+      "六",
+      "子"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "子",
     "explanation": "「子」 can mean “child.”",
-    "distractor_ids": [
-      "誰",
-      "九",
-      "南"
+    "distractor_words": [
+      "三",
+      "休",
+      "六"
     ]
   },
   {
@@ -2989,22 +2989,22 @@
     "id": "jlpt-n5-kanji-132",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「中」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"middle\".",
     "options": [
-      "name",
-      "three",
-      "month",
-      "middle"
+      "母",
+      "一",
+      "土",
+      "中"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "中",
     "explanation": "「中」 can mean “middle.”",
-    "distractor_ids": [
-      "名",
-      "三",
-      "月"
+    "distractor_words": [
+      "母",
+      "一",
+      "土"
     ]
   },
   {
@@ -3264,22 +3264,22 @@
     "id": "jlpt-n5-kanji-144",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「名」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"name\".",
     "options": [
-      "study",
-      "length",
-      "none",
-      "name"
+      "電",
+      "下",
+      "二",
+      "名"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "名",
     "explanation": "「名」 can mean “name.”",
-    "distractor_ids": [
-      "学",
-      "丈",
-      "無"
+    "distractor_words": [
+      "電",
+      "下",
+      "二"
     ]
   },
   {
@@ -3309,22 +3309,22 @@
     "id": "jlpt-n5-kanji-146",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「半」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"half\".",
     "options": [
-      "half",
-      "thousand",
-      "what",
-      "country"
+      "半",
+      "五",
+      "時",
+      "百"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "半",
     "explanation": "「半」 can mean “half.”",
-    "distractor_ids": [
-      "千",
-      "何",
-      "国"
+    "distractor_words": [
+      "五",
+      "時",
+      "百"
     ]
   },
   {
@@ -3446,22 +3446,22 @@
     "id": "jlpt-n5-kanji-152",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「大」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"large\".",
     "options": [
-      "large",
-      "eat",
-      "paste",
-      "two"
+      "大",
+      "二",
+      "山",
+      "気"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "大",
     "explanation": "「大」 can mean “large.”",
-    "distractor_ids": [
-      "食",
-      "貼",
-      "二"
+    "distractor_words": [
+      "二",
+      "山",
+      "気"
     ]
   },
   {
@@ -3491,22 +3491,22 @@
     "id": "jlpt-n5-kanji-154",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「左」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"left\".",
     "options": [
-      "left",
-      "language",
-      "four",
-      "sky"
+      "左",
+      "女",
+      "十",
+      "母"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "左",
     "explanation": "「左」 can mean “left.”",
-    "distractor_ids": [
-      "語",
-      "四",
-      "天"
+    "distractor_words": [
+      "女",
+      "十",
+      "母"
     ]
   },
   {
@@ -3628,44 +3628,44 @@
     "id": "jlpt-n5-kanji-160",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「八」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"eight\".",
     "options": [
-      "eight",
-      "thousand",
-      "ten",
-      "hundred"
+      "八",
+      "十",
+      "語",
+      "気"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "八",
     "explanation": "「八」 can mean “eight.”",
-    "distractor_ids": [
-      "千",
+    "distractor_words": [
       "十",
-      "百"
+      "語",
+      "気"
     ]
   },
   {
     "id": "jlpt-n5-kanji-161",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「先」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"ahead\".",
     "options": [
-      "year",
-      "segment",
-      "west",
-      "ahead"
+      "読",
+      "分",
+      "本",
+      "先"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "先",
     "explanation": "「先」 can mean “ahead.”",
-    "distractor_ids": [
-      "年",
+    "distractor_words": [
+      "読",
       "分",
-      "西"
+      "本"
     ]
   },
   {
@@ -4224,22 +4224,22 @@
     "id": "jlpt-n5-kanji-186",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「校」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"school\".",
     "options": [
-      "school",
-      "write",
-      "who",
-      "mother"
+      "校",
+      "十",
+      "上",
+      "読"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "校",
     "explanation": "「校」 can mean “school.”",
-    "distractor_ids": [
-      "書",
-      "誰",
-      "母"
+    "distractor_words": [
+      "十",
+      "上",
+      "読"
     ]
   },
   {
@@ -4476,22 +4476,22 @@
     "id": "jlpt-n5-kanji-197",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「語」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"language\".",
     "options": [
-      "behind",
-      "language",
-      "middle",
-      "sky"
+      "今",
+      "語",
+      "子",
+      "川"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "語",
     "explanation": "「語」 can mean “language.”",
-    "distractor_ids": [
-      "後",
-      "中",
-      "天"
+    "distractor_words": [
+      "今",
+      "子",
+      "川"
     ]
   },
   {
@@ -4751,22 +4751,22 @@
     "id": "jlpt-n5-kanji-209",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「入」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"enter\".",
     "options": [
-      "sky",
-      "east",
-      "enter",
-      "middle"
+      "土",
+      "気",
+      "入",
+      "南"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "入",
     "explanation": "「入」 can mean “enter.”",
-    "distractor_ids": [
-      "天",
-      "東",
-      "中"
+    "distractor_words": [
+      "土",
+      "気",
+      "南"
     ]
   },
   {
@@ -4842,22 +4842,22 @@
     "id": "jlpt-n5-kanji-213",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「千」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"thousand\".",
     "options": [
-      "five",
-      "thousand",
-      "seven",
-      "nine"
+      "今",
+      "千",
+      "前",
+      "貼"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "千",
     "explanation": "「千」 can mean “thousand.”",
-    "distractor_ids": [
-      "五",
-      "七",
-      "九"
+    "distractor_words": [
+      "今",
+      "前",
+      "貼"
     ]
   },
   {
@@ -5140,22 +5140,22 @@
     "id": "jlpt-n5-kanji-226",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「小」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"little\".",
     "options": [
-      "now",
-      "mountain",
-      "little",
-      "paste"
+      "食",
+      "万",
+      "小",
+      "火"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "小",
     "explanation": "「小」 can mean “little.”",
-    "distractor_ids": [
-      "今",
-      "山",
-      "貼"
+    "distractor_words": [
+      "食",
+      "万",
+      "火"
     ]
   },
   {
@@ -5185,22 +5185,22 @@
     "id": "jlpt-n5-kanji-228",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「男」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"male\".",
     "options": [
-      "study",
-      "male",
-      "one",
-      "journey"
+      "書",
+      "男",
+      "無",
+      "天"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "男",
     "explanation": "「男」 can mean “male.”",
-    "distractor_ids": [
-      "学",
-      "一",
-      "行"
+    "distractor_words": [
+      "書",
+      "無",
+      "天"
     ]
   },
   {
@@ -5805,44 +5805,44 @@
     "id": "jlpt-n5-kanji-255",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「高」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"tall\".",
     "options": [
-      "tall",
-      "below",
-      "hundred",
-      "three"
+      "高",
+      "何",
+      "外",
+      "大"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "高",
     "explanation": "「高」 can mean “tall.”",
-    "distractor_ids": [
-      "下",
-      "百",
-      "三"
+    "distractor_words": [
+      "何",
+      "外",
+      "大"
     ]
   },
   {
     "id": "jlpt-n5-kanji-256",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「東」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"east\".",
     "options": [
-      "west",
-      "east",
-      "south",
-      "north"
+      "後",
+      "東",
+      "国",
+      "九"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "東",
     "explanation": "「東」 can mean “east.”",
-    "distractor_ids": [
-      "西",
-      "南",
-      "北"
+    "distractor_words": [
+      "後",
+      "国",
+      "九"
     ]
   },
   {
@@ -6263,44 +6263,44 @@
     "id": "jlpt-n5-kanji-275",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「山」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"mountain\".",
     "options": [
-      "four",
-      "mountain",
-      "rain",
-      "friend"
+      "年",
+      "山",
+      "金",
+      "東"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "山",
     "explanation": "「山」 can mean “mountain.”",
-    "distractor_ids": [
-      "四",
-      "雨",
-      "友"
+    "distractor_words": [
+      "年",
+      "金",
+      "東"
     ]
   },
   {
     "id": "jlpt-n5-kanji-276",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「誰」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"who\".",
     "options": [
-      "who",
-      "read",
-      "book",
-      "length"
+      "誰",
+      "友",
+      "後",
+      "半"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "誰",
     "explanation": "「誰」 can mean “who.”",
-    "distractor_ids": [
-      "読",
-      "本",
-      "丈"
+    "distractor_words": [
+      "友",
+      "後",
+      "半"
     ]
   },
   {
@@ -6376,22 +6376,22 @@
     "id": "jlpt-n5-kanji-280",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「木」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"tree\".",
     "options": [
-      "circle",
-      "tree",
-      "segment",
-      "come"
+      "火",
+      "木",
+      "高",
+      "国"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "木",
     "explanation": "「木」 can mean “tree.”",
-    "distractor_ids": [
-      "円",
-      "分",
-      "来"
+    "distractor_words": [
+      "火",
+      "高",
+      "国"
     ]
   },
   {
@@ -6628,22 +6628,22 @@
     "id": "jlpt-n5-kanji-291",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「五」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"five\".",
     "options": [
-      "five",
-      "one",
-      "ten thousand",
-      "two"
+      "五",
+      "人",
+      "国",
+      "誰"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "五",
     "explanation": "「五」 can mean “five.”",
-    "distractor_ids": [
-      "一",
-      "万",
-      "二"
+    "distractor_words": [
+      "人",
+      "国",
+      "誰"
     ]
   },
   {
@@ -6742,44 +6742,44 @@
     "id": "jlpt-n5-kanji-296",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「月」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"month\".",
     "options": [
-      "month",
-      "length",
-      "woman",
-      "eat"
+      "月",
+      "休",
+      "高",
+      "校"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "月",
     "explanation": "「月」 can mean “month.”",
-    "distractor_ids": [
-      "丈",
-      "女",
-      "食"
+    "distractor_words": [
+      "休",
+      "高",
+      "校"
     ]
   },
   {
     "id": "jlpt-n5-kanji-297",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「出」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"go out\".",
     "options": [
-      "tall",
-      "go out",
-      "length",
-      "none"
+      "子",
+      "出",
+      "父",
+      "聞"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "出",
     "explanation": "「出」 can mean “go out.”",
-    "distractor_ids": [
-      "高",
-      "丈",
-      "無"
+    "distractor_words": [
+      "子",
+      "父",
+      "聞"
     ]
   },
   {
@@ -6809,22 +6809,22 @@
     "id": "jlpt-n5-kanji-299",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「川」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"river\".",
     "options": [
-      "woman",
-      "river",
-      "day",
-      "north"
+      "八",
+      "川",
+      "先",
+      "語"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "川",
     "explanation": "「川」 can mean “river.”",
-    "distractor_ids": [
-      "女",
-      "日",
-      "北"
+    "distractor_words": [
+      "八",
+      "先",
+      "語"
     ]
   },
   {
@@ -6992,22 +6992,22 @@
     "id": "jlpt-n5-kanji-307",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「天」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"sky\".",
     "options": [
-      "write",
-      "north",
-      "sky",
-      "ten"
+      "分",
+      "円",
+      "天",
+      "国"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "天",
     "explanation": "「天」 can mean “sky.”",
-    "distractor_ids": [
-      "書",
-      "北",
-      "十"
+    "distractor_words": [
+      "分",
+      "円",
+      "国"
     ]
   },
   {
@@ -7175,22 +7175,22 @@
     "id": "jlpt-n5-kanji-315",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「休」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rest\".",
     "options": [
-      "thousand",
-      "rest",
-      "north",
-      "circle"
+      "毎",
+      "休",
+      "半",
+      "国"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "休",
     "explanation": "「休」 can mean “rest.”",
-    "distractor_ids": [
-      "千",
-      "北",
-      "円"
+    "distractor_words": [
+      "毎",
+      "半",
+      "国"
     ]
   },
   {
@@ -7358,22 +7358,22 @@
     "id": "jlpt-n5-kanji-323",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「書」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"write\".",
     "options": [
-      "gold",
-      "write",
-      "south",
-      "middle"
+      "誰",
+      "書",
+      "食",
+      "円"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "書",
     "explanation": "「書」 can mean “write.”",
-    "distractor_ids": [
-      "金",
-      "南",
-      "中"
+    "distractor_words": [
+      "誰",
+      "食",
+      "円"
     ]
   },
   {
@@ -7495,22 +7495,22 @@
     "id": "jlpt-n5-kanji-329",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「九」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"nine\".",
     "options": [
-      "six",
-      "seven",
-      "nine",
-      "three"
+      "子",
+      "四",
+      "九",
+      "名"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "九",
     "explanation": "「九」 can mean “nine.”",
-    "distractor_ids": [
-      "六",
-      "七",
-      "三"
+    "distractor_words": [
+      "子",
+      "四",
+      "名"
     ]
   },
   {
@@ -7655,22 +7655,22 @@
     "id": "jlpt-n5-kanji-336",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「七」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"seven\".",
     "options": [
-      "hundred",
-      "seven",
-      "ten",
-      "thousand"
+      "名",
+      "七",
+      "聞",
+      "九"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "七",
     "explanation": "「七」 can mean “seven.”",
-    "distractor_ids": [
-      "百",
-      "十",
-      "千"
+    "distractor_words": [
+      "名",
+      "聞",
+      "九"
     ]
   },
   {
@@ -7815,22 +7815,22 @@
     "id": "jlpt-n5-kanji-343",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「下」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"below\".",
     "options": [
-      "thousand",
-      "journey",
-      "below",
-      "none"
+      "貼",
+      "中",
+      "下",
+      "何"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "下",
     "explanation": "「下」 can mean “below.”",
-    "distractor_ids": [
-      "千",
-      "行",
-      "無"
+    "distractor_words": [
+      "貼",
+      "中",
+      "何"
     ]
   },
   {
@@ -8044,66 +8044,66 @@
     "id": "jlpt-n5-kanji-353",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「円」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"circle\".",
     "options": [
-      "circle",
-      "book",
-      "eat",
-      "half"
+      "円",
+      "先",
+      "下",
+      "学"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "円",
     "explanation": "「円」 can mean “circle.”",
-    "distractor_ids": [
-      "本",
-      "食",
-      "半"
+    "distractor_words": [
+      "先",
+      "下",
+      "学"
     ]
   },
   {
     "id": "jlpt-n5-kanji-354",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「女」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"woman\".",
     "options": [
-      "come",
-      "above",
-      "woman",
-      "talk"
+      "後",
+      "南",
+      "女",
+      "誰"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "女",
     "explanation": "「女」 can mean “woman.”",
-    "distractor_ids": [
-      "来",
-      "上",
-      "話"
+    "distractor_words": [
+      "後",
+      "南",
+      "誰"
     ]
   },
   {
     "id": "jlpt-n5-kanji-355",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「見」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"see\".",
     "options": [
-      "water",
-      "woman",
-      "see",
-      "tall"
+      "生",
+      "火",
+      "見",
+      "校"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "見",
     "explanation": "「見」 can mean “see.”",
-    "distractor_ids": [
-      "水",
-      "女",
-      "高"
+    "distractor_words": [
+      "生",
+      "火",
+      "校"
     ]
   },
   {
@@ -8133,22 +8133,22 @@
     "id": "jlpt-n5-kanji-357",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「土」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"soil\".",
     "options": [
-      "study",
-      "soil",
-      "outside",
-      "paste"
+      "半",
+      "土",
+      "話",
+      "木"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "土",
     "explanation": "「土」 can mean “soil.”",
-    "distractor_ids": [
-      "学",
-      "外",
-      "貼"
+    "distractor_words": [
+      "半",
+      "話",
+      "木"
     ]
   },
   {
@@ -8247,22 +8247,22 @@
     "id": "jlpt-n5-kanji-362",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「国」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"country\".",
     "options": [
-      "ahead",
-      "country",
-      "language",
-      "outside"
+      "分",
+      "国",
+      "白",
+      "半"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "国",
     "explanation": "「国」 can mean “country.”",
-    "distractor_ids": [
-      "先",
-      "語",
-      "外"
+    "distractor_words": [
+      "分",
+      "白",
+      "半"
     ]
   },
   {
@@ -8292,22 +8292,22 @@
     "id": "jlpt-n5-kanji-364",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「聞」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"hear\".",
     "options": [
-      "time",
-      "hear",
-      "right",
-      "father"
+      "南",
+      "聞",
+      "西",
+      "八"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "聞",
     "explanation": "「聞」 can mean “hear.”",
-    "distractor_ids": [
-      "時",
-      "右",
-      "父"
+    "distractor_words": [
+      "南",
+      "西",
+      "八"
     ]
   },
   {
@@ -8406,22 +8406,22 @@
     "id": "jlpt-n5-kanji-369",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「四」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"four\".",
     "options": [
-      "three",
-      "ten",
-      "four",
-      "six"
+      "火",
+      "半",
+      "四",
+      "人"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "四",
     "explanation": "「四」 can mean “four.”",
-    "distractor_ids": [
-      "三",
-      "十",
-      "六"
+    "distractor_words": [
+      "火",
+      "半",
+      "人"
     ]
   },
   {
@@ -8773,22 +8773,22 @@
     "id": "jlpt-n5-kanji-385",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「長」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"long\".",
     "options": [
-      "long",
-      "day",
-      "car",
-      "fire"
+      "長",
+      "学",
+      "外",
+      "電"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "長",
     "explanation": "「長」 can mean “long.”",
-    "distractor_ids": [
-      "日",
-      "車",
-      "火"
+    "distractor_words": [
+      "学",
+      "外",
+      "電"
     ]
   },
   {
@@ -8864,22 +8864,22 @@
     "id": "jlpt-n5-kanji-389",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「間」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"interval\".",
     "options": [
-      "water",
-      "what",
-      "interval",
-      "write"
+      "友",
+      "気",
+      "間",
+      "前"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "間",
     "explanation": "「間」 can mean “interval.”",
-    "distractor_ids": [
-      "水",
-      "何",
-      "書"
+    "distractor_words": [
+      "友",
+      "気",
+      "前"
     ]
   },
   {
@@ -8955,22 +8955,22 @@
     "id": "jlpt-n5-kanji-393",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「丈」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"length\".",
     "options": [
-      "woman",
-      "length",
-      "sky",
-      "come"
+      "車",
+      "丈",
+      "南",
+      "貼"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "丈",
     "explanation": "「丈」 can mean “length.”",
-    "distractor_ids": [
-      "女",
-      "天",
-      "来"
+    "distractor_words": [
+      "車",
+      "南",
+      "貼"
     ]
   },
   {
@@ -9046,22 +9046,22 @@
     "id": "jlpt-n5-kanji-397",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「後」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"behind\".",
     "options": [
-      "tree",
-      "behind",
-      "three",
-      "now"
+      "何",
+      "後",
+      "聞",
+      "百"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "後",
     "explanation": "「後」 can mean “behind.”",
-    "distractor_ids": [
-      "木",
-      "三",
-      "今"
+    "distractor_words": [
+      "何",
+      "聞",
+      "百"
     ]
   },
   {
@@ -9091,22 +9091,22 @@
     "id": "jlpt-n5-kanji-399",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「十」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"ten\".",
     "options": [
-      "one",
-      "ten thousand",
-      "seven",
-      "ten"
+      "千",
+      "名",
+      "聞",
+      "十"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "十",
     "explanation": "「十」 can mean “ten.”",
-    "distractor_ids": [
-      "一",
-      "万",
-      "七"
+    "distractor_words": [
+      "千",
+      "名",
+      "聞"
     ]
   },
   {
@@ -9320,44 +9320,44 @@
     "id": "jlpt-n5-kanji-409",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「北」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"north\".",
     "options": [
-      "north",
-      "south",
-      "west",
-      "east"
+      "北",
+      "校",
+      "六",
+      "無"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "北",
     "explanation": "「北」 can mean “north.”",
-    "distractor_ids": [
-      "南",
-      "西",
-      "東"
+    "distractor_words": [
+      "校",
+      "六",
+      "無"
     ]
   },
   {
     "id": "jlpt-n5-kanji-410",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「無」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"none\".",
     "options": [
-      "right",
-      "now",
-      "in front",
-      "none"
+      "名",
+      "国",
+      "千",
+      "無"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "無",
     "explanation": "「無」 can mean “none.”",
-    "distractor_ids": [
-      "右",
-      "今",
-      "前"
+    "distractor_words": [
+      "名",
+      "国",
+      "千"
     ]
   },
   {
@@ -9525,22 +9525,22 @@
     "id": "jlpt-n5-kanji-418",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「本」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"book\".",
     "options": [
-      "fire",
-      "none",
-      "write",
-      "book"
+      "西",
+      "土",
+      "南",
+      "本"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "本",
     "explanation": "「本」 can mean “book.”",
-    "distractor_ids": [
-      "火",
-      "無",
-      "書"
+    "distractor_words": [
+      "西",
+      "土",
+      "南"
     ]
   },
   {
@@ -9570,22 +9570,22 @@
     "id": "jlpt-n5-kanji-420",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「食」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"eat\".",
     "options": [
-      "car",
-      "none",
-      "river",
-      "eat"
+      "国",
+      "無",
+      "話",
+      "食"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "食",
     "explanation": "「食」 can mean “eat.”",
-    "distractor_ids": [
-      "車",
+    "distractor_words": [
+      "国",
       "無",
-      "川"
+      "話"
     ]
   },
   {
@@ -9914,22 +9914,22 @@
     "id": "jlpt-n5-kanji-435",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「毎」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"every\".",
     "options": [
-      "nine",
-      "one",
-      "every",
-      "little"
+      "名",
+      "語",
+      "毎",
+      "下"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "毎",
     "explanation": "「毎」 can mean “every.”",
-    "distractor_ids": [
-      "九",
-      "一",
-      "小"
+    "distractor_words": [
+      "名",
+      "語",
+      "下"
     ]
   },
   {
@@ -9982,22 +9982,22 @@
     "id": "jlpt-n5-kanji-438",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「読」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"read\".",
     "options": [
-      "spirit",
-      "length",
-      "sky",
-      "read"
+      "来",
+      "話",
+      "小",
+      "読"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "読",
     "explanation": "「読」 can mean “read.”",
-    "distractor_ids": [
-      "気",
-      "丈",
-      "天"
+    "distractor_words": [
+      "来",
+      "話",
+      "小"
     ]
   },
   {
@@ -10073,22 +10073,22 @@
     "id": "jlpt-n5-kanji-442",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「雨」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"rain\".",
     "options": [
-      "car",
-      "rain",
-      "river",
-      "east"
+      "語",
+      "雨",
+      "名",
+      "北"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "雨",
     "explanation": "「雨」 can mean “rain.”",
-    "distractor_ids": [
-      "車",
-      "川",
-      "東"
+    "distractor_words": [
+      "語",
+      "名",
+      "北"
     ]
   },
   {
@@ -10141,22 +10141,22 @@
     "id": "jlpt-n5-kanji-445",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「時」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"time\".",
     "options": [
-      "ten thousand",
-      "time",
-      "rest",
-      "mountain"
+      "左",
+      "時",
+      "出",
+      "長"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "時",
     "explanation": "「時」 can mean “time.”",
-    "distractor_ids": [
-      "万",
-      "休",
-      "山"
+    "distractor_words": [
+      "左",
+      "出",
+      "長"
     ]
   },
   {
@@ -10232,22 +10232,22 @@
     "id": "jlpt-n5-kanji-449",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「南」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"south\".",
     "options": [
-      "east",
-      "south",
-      "north",
-      "west"
+      "気",
+      "南",
+      "貼",
+      "後"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "南",
     "explanation": "「南」 can mean “south.”",
-    "distractor_ids": [
-      "東",
-      "北",
-      "西"
+    "distractor_words": [
+      "気",
+      "貼",
+      "後"
     ]
   },
   {
@@ -10300,22 +10300,22 @@
     "id": "jlpt-n5-kanji-452",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「話」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"talk\".",
     "options": [
-      "month",
-      "two",
-      "time",
-      "talk"
+      "年",
+      "外",
+      "生",
+      "話"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "話",
     "explanation": "「話」 can mean “talk.”",
-    "distractor_ids": [
-      "月",
-      "二",
-      "時"
+    "distractor_words": [
+      "年",
+      "外",
+      "生"
     ]
   },
   {
@@ -10598,44 +10598,44 @@
     "id": "jlpt-n5-kanji-465",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「人」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"person\".",
     "options": [
-      "person",
-      "half",
-      "car",
-      "interval"
+      "人",
+      "入",
+      "誰",
+      "女"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "人",
     "explanation": "「人」 can mean “person.”",
-    "distractor_ids": [
-      "半",
-      "車",
-      "間"
+    "distractor_words": [
+      "入",
+      "誰",
+      "女"
     ]
   },
   {
     "id": "jlpt-n5-kanji-466",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「何」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"what\".",
     "options": [
-      "what",
-      "above",
-      "hear",
-      "name"
+      "何",
+      "火",
+      "書",
+      "国"
     ],
     "correctIndex": 0,
     "source": "OpenJLPT",
     "openjlpt_id": "何",
     "explanation": "「何」 can mean “what.”",
-    "distractor_ids": [
-      "上",
-      "聞",
-      "名"
+    "distractor_words": [
+      "火",
+      "書",
+      "国"
     ]
   },
   {
@@ -10711,22 +10711,22 @@
     "id": "jlpt-n5-kanji-470",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「午」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"noon\".",
     "options": [
-      "tall",
-      "nine",
-      "noon",
-      "six"
+      "金",
+      "車",
+      "午",
+      "木"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "午",
     "explanation": "「午」 can mean “noon.”",
-    "distractor_ids": [
-      "高",
-      "九",
-      "六"
+    "distractor_words": [
+      "金",
+      "車",
+      "木"
     ]
   },
   {
@@ -10871,22 +10871,22 @@
     "id": "jlpt-n5-kanji-477",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「水」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"water\".",
     "options": [
-      "talk",
-      "little",
-      "in front",
-      "water"
+      "雨",
+      "万",
+      "西",
+      "水"
     ],
     "correctIndex": 3,
     "source": "OpenJLPT",
     "openjlpt_id": "水",
     "explanation": "「水」 can mean “water.”",
-    "distractor_ids": [
-      "話",
-      "小",
-      "前"
+    "distractor_words": [
+      "雨",
+      "万",
+      "西"
     ]
   },
   {
@@ -10916,22 +10916,22 @@
     "id": "jlpt-n5-kanji-479",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「右」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"right\".",
     "options": [
-      "west",
-      "go out",
-      "right",
-      "six"
+      "母",
+      "金",
+      "右",
+      "土"
     ],
     "correctIndex": 2,
     "source": "OpenJLPT",
     "openjlpt_id": "右",
     "explanation": "「右」 can mean “right.”",
-    "distractor_ids": [
-      "西",
-      "出",
-      "六"
+    "distractor_words": [
+      "母",
+      "金",
+      "土"
     ]
   },
   {
@@ -11122,21 +11122,21 @@
     "id": "jlpt-n5-kanji-488",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「来」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"come\".",
     "options": [
-      "three",
-      "come",
-      "above",
-      "name"
+      "千",
+      "来",
+      "分",
+      "名"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "来",
     "explanation": "「来」 can mean “come.”",
-    "distractor_ids": [
-      "三",
-      "上",
+    "distractor_words": [
+      "千",
+      "分",
       "名"
     ]
   },
@@ -11397,22 +11397,22 @@
     "id": "jlpt-n5-kanji-500",
     "level": "N5",
     "section": "kanji",
-    "type": "meaning",
-    "prompt": "Which English meaning is listed for 「前」?",
+    "type": "meaning_to_kanji",
+    "prompt": "Choose the kanji for \"in front\".",
     "options": [
-      "time",
-      "in front",
-      "mother",
-      "nine"
+      "車",
+      "前",
+      "学",
+      "八"
     ],
     "correctIndex": 1,
     "source": "OpenJLPT",
     "openjlpt_id": "前",
     "explanation": "「前」 can mean “in front.”",
-    "distractor_ids": [
-      "時",
-      "母",
-      "九"
+    "distractor_words": [
+      "車",
+      "学",
+      "八"
     ]
   }
 ]
